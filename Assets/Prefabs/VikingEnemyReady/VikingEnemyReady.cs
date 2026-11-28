@@ -46,7 +46,10 @@ public class VikingEnemyReady : MonoBehaviour
     public float flashDuration = 0.12f;
 
     [Header("Artifact Visual")]
-    [SerializeField] private Color horusEnemyColor =
+    [SerializeField] private Color sunAmuletEnemyColor =
+        new Color(1f, 0.75f, 0.15f);
+
+    [SerializeField] private Color eyeOfHorusEnemyColor =
         new Color(1f, 0.2f, 0.2f);
 
     [Header("Death Effect")]
@@ -59,11 +62,15 @@ public class VikingEnemyReady : MonoBehaviour
     private SpriteRenderer sr;
     private BoxCollider2D box;
 
+    private SpriteRenderer[] allSpriteRenderers;
+    private Color[] defaultColors;
+
     private bool attacking;
     private bool dead;
     private bool chasingPlayer;
 
     private bool hasEyeOfHorus;
+    private bool hasSunAmulet;
 
     private float cooldown;
 
@@ -73,7 +80,11 @@ public class VikingEnemyReady : MonoBehaviour
     private Coroutine deathCoroutine;
 
     private Sprite[] currentAnimation;
-    private Color originalColor;
+
+    private Color artifactColor = Color.white;
+    private bool hasArtifactColor;
+
+    // ---------- INITIALIZATION ----------
 
     private void Awake()
     {
@@ -83,41 +94,88 @@ public class VikingEnemyReady : MonoBehaviour
 
         currentHealth = maxHealth;
 
-        originalColor = sr.color;
-
         rb.freezeRotation = true;
 
-        // Check selected Egyptian artifact
-        GameProgressManager progress =
-            GameProgressManager.Instance;
+        // Save original colors of THIS enemy only.
+        allSpriteRenderers =
+            GetComponentsInChildren<SpriteRenderer>(true);
 
-        hasEyeOfHorus =
-            progress != null &&
-            progress.EgyptChoice ==
-            EgyptArtifactChoice.EyeOfHorus;
+        defaultColors =
+            new Color[allSpriteRenderers.Length];
 
-        // Eye of Horus: red Vikings
-        if (hasEyeOfHorus)
+        for (int i = 0; i < allSpriteRenderers.Length; i++)
         {
-            originalColor = horusEnemyColor;
-            sr.color = originalColor;
-
-            Debug.Log("EYE OF HORUS: Red Viking activated!");
+            defaultColors[i] = allSpriteRenderers[i].color;
         }
-        else
-        {
-            // Amulet of Ra: normal Viking appearance
-            sr.color = originalColor;
 
-            Debug.Log("Viking appearance: Normal");
-        }
+        // Do not read GameProgressManager here.
+        // EnemySpawner will send the artifact choice.
 
         Play(idle);
 
         Debug.Log("Viking created. HP: " + currentHealth);
     }
 
-    // ---------- Targets ----------
+    // ---------- ARTIFACT CHOICE ----------
+
+    public void SetArtifactChoice(EgyptArtifactChoice choice)
+    {
+        hasEyeOfHorus =
+            choice == EgyptArtifactChoice.EyeOfHorus;
+
+        hasSunAmulet =
+            choice == EgyptArtifactChoice.SunAmuletOfRa;
+
+        if (hasSunAmulet)
+        {
+            // Sun Amulet = GOLDEN enemies.
+            artifactColor = sunAmuletEnemyColor;
+            hasArtifactColor = true;
+
+            Debug.Log("SUN AMULET: GOLDEN ENEMIES!");
+        }
+        else if (hasEyeOfHorus)
+        {
+            // Eye of Horus = RED enemies.
+            artifactColor = eyeOfHorusEnemyColor;
+            hasArtifactColor = true;
+
+            Debug.Log("EYE OF HORUS: RED ENEMIES!");
+        }
+        else
+        {
+            hasArtifactColor = false;
+
+            Debug.Log("NO ARTIFACT: ORIGINAL ENEMY COLORS.");
+        }
+
+        ApplyArtifactColor();
+    }
+
+    // ---------- APPLY ENEMY COLOR ----------
+
+    private void ApplyArtifactColor()
+    {
+        if (allSpriteRenderers == null)
+            return;
+
+        for (int i = 0; i < allSpriteRenderers.Length; i++)
+        {
+            if (allSpriteRenderers[i] == null)
+                continue;
+
+            if (hasArtifactColor)
+            {
+                allSpriteRenderers[i].color = artifactColor;
+            }
+            else
+            {
+                allSpriteRenderers[i].color = defaultColors[i];
+            }
+        }
+    }
+
+    // ---------- TARGETS ----------
 
     public void SetTargets(
         Transform gateTarget,
@@ -261,7 +319,7 @@ public class VikingEnemyReady : MonoBehaviour
         }
     }
 
-    // ---------- Viking Attack ----------
+    // ---------- VIKING ATTACK ----------
 
     private IEnumerator AttackRoutine()
     {
@@ -283,12 +341,11 @@ public class VikingEnemyReady : MonoBehaviour
         {
             int damage;
 
-            // Eye of Horus: 15-20 damage
+            // Eye of Horus: 15-20 damage.
             if (hasEyeOfHorus)
             {
                 damage = Random.Range(15, 21);
             }
-            // Amulet of Ra: 5-10 damage
             else
             {
                 damage = Random.Range(5, 11);
@@ -344,7 +401,7 @@ public class VikingEnemyReady : MonoBehaviour
         Play(walk);
     }
 
-    // ---------- Receive Damage ----------
+    // ---------- RECEIVE DAMAGE ----------
 
     public void TakeDamage(int damage)
     {
@@ -352,9 +409,7 @@ public class VikingEnemyReady : MonoBehaviour
             return;
 
         if (GameAudioManager.Instance != null)
-        {
             GameAudioManager.Instance.PlayVikingGrunt();
-        }
 
         currentHealth = Mathf.Max(
             0,
@@ -381,62 +436,61 @@ public class VikingEnemyReady : MonoBehaviour
 
     private IEnumerator DamageFlash()
     {
-        sr.color = damageColor;
+        foreach (SpriteRenderer renderer in allSpriteRenderers)
+        {
+            if (renderer != null)
+                renderer.color = damageColor;
+        }
 
         yield return new WaitForSeconds(flashDuration);
 
         if (!dead)
-            sr.color = originalColor;
+            ApplyArtifactColor();
 
         flashCoroutine = null;
     }
 
-    // ---------- Death ----------
+    // ---------- DEATH ----------
 
-   
-        private void Die()
+    private void Die()
+    {
+        if (dead)
+            return;
+
+        dead = true;
+        attacking = false;
+
+        StopMovement();
+
+        if (attackCoroutine != null)
         {
-            if (dead)
-                return;
-
-            dead = true;
-            attacking = false;
-
-            StopMovement();
-
-            if (attackCoroutine != null)
-            {
-                StopCoroutine(attackCoroutine);
-                attackCoroutine = null;
-            }
-
-            if (animationCoroutine != null)
-            {
-                StopCoroutine(animationCoroutine);
-                animationCoroutine = null;
-            }
-
-            if (flashCoroutine != null)
-            {
-                StopCoroutine(flashCoroutine);
-                flashCoroutine = null;
-            }
-
-            // Disable all colliders
-            Collider2D[] colliders =
-                GetComponentsInChildren<Collider2D>();
-
-            foreach (Collider2D col in colliders)
-                col.enabled = false;
-
-            // Play original death animation
-            deathCoroutine = StartCoroutine(DeathRoutine());
-
-            Debug.Log("Viking died! Playing death animation.");
+            StopCoroutine(attackCoroutine);
+            attackCoroutine = null;
         }
 
+        if (animationCoroutine != null)
+        {
+            StopCoroutine(animationCoroutine);
+            animationCoroutine = null;
+        }
 
-    
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+            flashCoroutine = null;
+        }
+
+        Collider2D[] colliders =
+            GetComponentsInChildren<Collider2D>();
+
+        foreach (Collider2D col in colliders)
+            col.enabled = false;
+
+        deathCoroutine = StartCoroutine(DeathRoutine());
+
+        Debug.Log("Viking died! Playing death animation.");
+    }
+
     private IEnumerator DeathRoutine()
     {
         if (death == null || death.Length == 0)
@@ -448,7 +502,6 @@ public class VikingEnemyReady : MonoBehaviour
 
         float frameTime = 1f / Mathf.Max(fps, 1f);
 
-        // Play every death frame exactly once
         foreach (Sprite frame in death)
         {
             if (frame != null)
@@ -457,7 +510,6 @@ public class VikingEnemyReady : MonoBehaviour
             yield return new WaitForSeconds(frameTime);
         }
 
-        // Keep the final death frame visible
         if (death[death.Length - 1] != null)
             sr.sprite = death[death.Length - 1];
 
@@ -466,8 +518,7 @@ public class VikingEnemyReady : MonoBehaviour
         Destroy(gameObject);
     }
 
-
-    // ---------- Movement ----------
+    // ---------- MOVEMENT ----------
 
     private void StopMovement()
     {
@@ -480,7 +531,7 @@ public class VikingEnemyReady : MonoBehaviour
         sr.flipX = position.x < transform.position.x;
     }
 
-    // ---------- Animation ----------
+    // ---------- ANIMATION ----------
 
     private void Play(Sprite[] frames)
     {
@@ -517,7 +568,7 @@ public class VikingEnemyReady : MonoBehaviour
         }
     }
 
-    // ---------- Gameplay State ----------
+    // ---------- GAMEPLAY STATE ----------
 
     private bool GameplayActive
     {

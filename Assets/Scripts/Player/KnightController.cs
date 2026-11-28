@@ -89,6 +89,11 @@ public class KnightController : MonoBehaviour
             Debug.LogError("PlayerSpawnPoint is not assigned!");
         }
 
+        // ALWAYS START WITH ORIGINAL COLOR
+
+        if (sr != null)
+            sr.color = originalColor;
+
         // ARTIFACT BONUSES
 
         if (GameProgressManager.Instance != null)
@@ -105,15 +110,37 @@ public class KnightController : MonoBehaviour
             else if (GameProgressManager.Instance.EgyptChoice ==
                      EgyptArtifactChoice.EyeOfHorus)
             {
-                if (sr != null)
-                    sr.color = horusAuraColor;
-
-                Debug.Log("EYE OF HORUS ACTIVE! Red aura enabled!");
+                Debug.Log(
+                    "EYE OF HORUS ACTIVE! Waiting for battle."
+                );
             }
             else
             {
                 Debug.Log("No artifact selected.");
             }
+        }
+    }
+
+    // ACTIVATE EYE OF HORUS VISUAL WHEN BATTLE STARTS
+
+    public void ActivateArtifactVisual()
+    {
+        if (sr == null ||
+            GameProgressManager.Instance == null)
+            return;
+
+        if (GameProgressManager.Instance.EgyptChoice ==
+            EgyptArtifactChoice.EyeOfHorus)
+        {
+            sr.color = horusAuraColor;
+
+            Debug.Log(
+                "EYE OF HORUS RED AURA ACTIVATED!"
+            );
+        }
+        else
+        {
+            sr.color = originalColor;
         }
     }
 

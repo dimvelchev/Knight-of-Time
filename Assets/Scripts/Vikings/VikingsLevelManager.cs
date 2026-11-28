@@ -21,6 +21,9 @@ public class VikingsLevelManager : MonoBehaviour
     [Header("Intro References")]
     [SerializeField] private MonoBehaviour playerMovement;
 
+    [Header("Artifact HUD")]
+    [SerializeField] private ArtifactHUD artifactHUD;
+
     [Header("Result Panels")]
     [SerializeField] private GameObject victoryPanel;
     [SerializeField] private GameObject villageCapturedPanel;
@@ -69,23 +72,24 @@ public class VikingsLevelManager : MonoBehaviour
             playerMovement.enabled = false;
     }
 
-    
-        private void Start()
-        {
-            // Start music immediately when the level loads.
-            if (GameAudioManager.Instance != null)
-            {
-                GameAudioManager.Instance.PlayVikingsMusic();
-            }
+    private void Start()
+    {
+        if (GameAudioManager.Instance != null)
+            GameAudioManager.Instance.PlayVikingsMusic();
 
-            // Keep gameplay disabled during intro.
-            if (currentState == LevelState.Intro)
-            {
+        if (currentState == LevelState.Intro)
+        {
+            if (enemySpawner != null)
                 enemySpawner.StopSpawning();
+
+            if (countdownTimer != null)
                 countdownTimer.StopCountdown();
-            }
         }
 
+        // Show selected artifact in HUD
+        if (artifactHUD != null)
+            artifactHUD.UpdateArtifactIcon();
+    }
 
     // ---------- Start Gameplay ----------
 
@@ -96,17 +100,42 @@ public class VikingsLevelManager : MonoBehaviour
 
         currentState = LevelState.Playing;
 
-
+        // Enable player movement
         if (playerMovement != null)
             playerMovement.enabled = true;
+
+        // Read selected Egyptian artifact
+        EgyptArtifactChoice choice =
+            EgyptArtifactChoice.None;
+
+        if (GameProgressManager.Instance != null)
+        {
+            choice = GameProgressManager.Instance.EgyptChoice;
+        }
+        else
+        {
+            Debug.LogWarning(
+                "GameProgressManager not found!"
+            );
+        }
+
+        // Configure enemy spawning
+        if (enemySpawner != null)
+        {
+            enemySpawner.SetArtifactChoice(choice);
+            enemySpawner.StartSpawning();
+        }
+
+        // IMPORTANT:
+        // Knight is NOT recolored by artifacts.
+        // Only enemies receive artifact colors.
 
         if (countdownTimer != null)
             countdownTimer.StartCountdown();
 
-        if (enemySpawner != null)
-            enemySpawner.StartSpawning();
-
-        Debug.Log("Viking Level: Gameplay Started!");
+        Debug.Log(
+            "Viking Level Started! Artifact: " + choice
+        );
     }
 
     // ---------- Victory ----------
@@ -116,7 +145,6 @@ public class VikingsLevelManager : MonoBehaviour
         if (!IsPlaying)
             return;
 
-        // Existing armor system
         VikingArmorProgress.GiveArmorToPlayer();
 
         Debug.Log(
@@ -124,7 +152,6 @@ public class VikingsLevelManager : MonoBehaviour
             VikingArmorProgress.CurrentOwner
         );
 
-        // Save result in GameProgressManager
         if (GameProgressManager.Instance != null)
         {
             GameProgressManager.Instance.MarkVillageDefended();
@@ -146,7 +173,6 @@ public class VikingsLevelManager : MonoBehaviour
         if (!IsPlaying)
             return;
 
-        // Existing armor system
         VikingArmorProgress.GiveArmorToBoss();
 
         Debug.Log(
@@ -154,7 +180,6 @@ public class VikingsLevelManager : MonoBehaviour
             VikingArmorProgress.CurrentOwner
         );
 
-        // Save result in GameProgressManager
         if (GameProgressManager.Instance != null)
         {
             GameProgressManager.Instance.MarkVillageCaptured();
@@ -175,9 +200,6 @@ public class VikingsLevelManager : MonoBehaviour
     {
         if (!IsPlaying)
             return;
-
-        // No armor ownership changes on Game Over.
-        // The village result is also left unchanged.
 
         EndLevel(LevelState.GameOver);
     }
@@ -203,17 +225,11 @@ public class VikingsLevelManager : MonoBehaviour
         GameObject resultPanel = null;
 
         if (currentState == LevelState.Victory)
-        {
             resultPanel = victoryPanel;
-        }
         else if (currentState == LevelState.VillageCaptured)
-        {
             resultPanel = villageCapturedPanel;
-        }
         else if (currentState == LevelState.GameOver)
-        {
             resultPanel = gameOverPanel;
-        }
 
         if (resultPanel != null)
         {
@@ -222,9 +238,7 @@ public class VikingsLevelManager : MonoBehaviour
         }
 
         if (GameAudioManager.Instance != null)
-        {
             GameAudioManager.Instance.StopMusic();
-        }
 
         Time.timeScale = 0f;
         gamePaused = true;
@@ -255,9 +269,7 @@ public class VikingsLevelManager : MonoBehaviour
 
         Vector3 finalScale = Vector3.one;
 
-        rect.localScale =
-            finalScale * startScale;
-
+        rect.localScale = finalScale * startScale;
         canvasGroup.alpha = 0f;
 
         float elapsed = 0f;
@@ -330,9 +342,7 @@ public class VikingsLevelManager : MonoBehaviour
     private void OnDestroy()
     {
         if (countdownTimer != null)
-        {
             countdownTimer.OnTimeExpired.RemoveListener(Victory);
-        }
 
         if (gamePaused)
             Time.timeScale = 1f;

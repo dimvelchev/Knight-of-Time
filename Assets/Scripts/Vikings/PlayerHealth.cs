@@ -2,7 +2,6 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
 
 [RequireComponent(typeof(KnightController))]
 public class PlayerHealth : MonoBehaviour
@@ -26,6 +25,7 @@ public class PlayerHealth : MonoBehaviour
     [Header("Resurrection Visual")]
     [SerializeField] private ParticleSystem reviveGlow;
     [SerializeField] private float reviveDuration = 1.2f;
+    [SerializeField] private float invisibleDuration = 0.45f;
 
     private bool reviveUsed;
 
@@ -35,8 +35,8 @@ public class PlayerHealth : MonoBehaviour
     private KnightController controller;
     private SpriteRenderer sr;
 
-    private Color originalColor;
     private Coroutine flashRoutine;
+    private Coroutine reviveRoutine;
 
     private bool dead;
 
@@ -50,9 +50,6 @@ public class PlayerHealth : MonoBehaviour
 
         currentHealth = maxHealth;
 
-        if (sr != null)
-            originalColor = sr.color;
-
         if (levelManager == null)
         {
             levelManager =
@@ -64,6 +61,8 @@ public class PlayerHealth : MonoBehaviour
     {
         UpdateHUD();
     }
+
+    // ---------- TAKE DAMAGE ----------
 
     public void TakeDamage(int amount)
     {
@@ -98,43 +97,29 @@ public class PlayerHealth : MonoBehaviour
             if (flashRoutine != null)
                 StopCoroutine(flashRoutine);
 
-            flashRoutine =
-                StartCoroutine(DamageFlash());
+            flashRoutine = StartCoroutine(DamageFlash());
         }
     }
 
-    private IEnumerator ResurrectionEffect()
-    {
-        // Hide Knight immediately
-        if (sr != null)
-            sr.enabled = false;
-
-        // Start golden glow
-        if (reviveGlow != null)
-            reviveGlow.Play();
-
-        // Wait while Knight is invisible
-        yield return new WaitForSeconds(reviveDuration);
-
-        // Show the original Knight again
-        if (sr != null)
-            sr.enabled = true;
-
-        if (reviveGlow != null)
-            reviveGlow.Stop();
-    }
+    // ---------- DAMAGE FLASH ----------
 
     private IEnumerator DamageFlash()
     {
+        // Remember the color currently used by Knight.
+        // This preserves the Eye of Horus aura.
+        Color previousColor = sr.color;
+
         sr.color = damageColor;
 
-        yield return new WaitForSeconds(
-            flashDuration
-        );
+        yield return new WaitForSeconds(flashDuration);
 
-        sr.color = originalColor;
+        if (sr != null)
+            sr.color = previousColor;
+
         flashRoutine = null;
     }
+
+    // ---------- HEAL ----------
 
     public void Heal(int amount)
     {
@@ -148,6 +133,8 @@ public class PlayerHealth : MonoBehaviour
 
         UpdateHUD();
     }
+
+    // ---------- HUD ----------
 
     private void UpdateHUD()
     {
@@ -172,13 +159,12 @@ public class PlayerHealth : MonoBehaviour
         if (dead)
             return;
 
-        // Check Eye of Horus
         bool hasEyeOfHorus =
             GameProgressManager.Instance != null &&
             GameProgressManager.Instance.EgyptChoice ==
             EgyptArtifactChoice.EyeOfHorus;
 
-        // One-time resurrection
+        // Eye of Horus allows ONE resurrection.
         if (hasEyeOfHorus && !reviveUsed)
         {
             reviveUsed = true;
@@ -187,7 +173,8 @@ public class PlayerHealth : MonoBehaviour
                 reviveHealth,
                 maxHealth
             );
-            StartCoroutine(ResurrectionEffect());
+
+            UpdateHUD();
 
             if (flashRoutine != null)
             {
@@ -195,10 +182,8 @@ public class PlayerHealth : MonoBehaviour
                 flashRoutine = null;
             }
 
-            if (sr != null)
-                sr.color = originalColor;
-
-            UpdateHUD();
+            reviveRoutine =
+                StartCoroutine(ResurrectionEffect());
 
             Debug.Log(
                 "EYE OF HORUS ACTIVATED! Knight revived with " +
@@ -208,11 +193,14 @@ public class PlayerHealth : MonoBehaviour
             return;
         }
 
-        // Normal death
+        // Normal Game Over
         dead = true;
 
         if (flashRoutine != null)
+        {
             StopCoroutine(flashRoutine);
+            flashRoutine = null;
+        }
 
         if (sr != null)
             sr.color = damageColor;
@@ -223,6 +211,44 @@ public class PlayerHealth : MonoBehaviour
 
         if (levelManager != null)
             levelManager.GameOver();
+    }
+
+    // ---------- RESURRECTION EFFECT ----------
+
+    private IEnumerator ResurrectionEffect()
+    {
+        Debug.Log("Golden resurrection started!");
+
+        // Hide Knight briefly.
+        if (sr != null)
+            sr.enabled = false;
+
+        // Start golden particles.
+        if (reviveGlow != null)
+        {
+            reviveGlow.Stop(
+                true,
+                ParticleSystemStopBehavior.StopEmittingAndClear
+            );
+
+            reviveGlow.Play();
+        }
+
+        // Short magical disappearance.
+        yield return new WaitForSeconds(invisibleDuration);
+
+        // Knight appears again with 50 HP.
+        if (sr != null)
+            sr.enabled = true;
+
+        // Do NOT change sr.color here.
+        // This preserves the Eye of Horus red aura.
+
+        Debug.Log("Knight returned with " + currentHealth + " HP!");
+
+        // Particles continue and fade naturally.
+        // Do not stop them immediately.
+        reviveRoutine = null;
     }
 
     // ---------- TESTS ----------

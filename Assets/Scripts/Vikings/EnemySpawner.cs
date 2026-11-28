@@ -22,8 +22,10 @@ public class EnemySpawner : MonoBehaviour
     [SerializeField] private float minInterval = 1.5f;
     [SerializeField] private float difficultyDuration = 120f;
 
-    [Header("Revive Artifact")]
-    [SerializeField] private bool hasReviveArtifact;
+    [Header("Artifact Settings")]
+    [SerializeField] private bool hasSpawnRateArtifact;
+
+    private EgyptArtifactChoice selectedArtifact;
 
     private float elapsedTime;
     private float spawnTimer;
@@ -48,15 +50,16 @@ public class EnemySpawner : MonoBehaviour
             progress
         );
 
-        // Revive Artifact doubles spawn frequency.
-        if (hasReviveArtifact)
-        {
+        // Sun Amulet of Ra: twice as many enemies.
+        if (hasSpawnRateArtifact)
             currentInterval *= 0.5f;
-        }
 
         float requiredTime = firstSpawn
             ? firstSpawnDelay
             : currentInterval;
+
+        if (firstSpawn && hasSpawnRateArtifact)
+            requiredTime *= 0.5f;
 
         if (spawnTimer >= requiredTime)
         {
@@ -67,13 +70,17 @@ public class EnemySpawner : MonoBehaviour
         }
     }
 
+    // ---------- SPAWN ENEMY ----------
+
     private void SpawnEnemy()
     {
         if (enemyPrefab == null ||
             gateTarget == null ||
             playerTarget == null)
         {
-            Debug.LogWarning("EnemySpawner: Missing references!");
+            Debug.LogWarning(
+                "EnemySpawner: Missing references!"
+            );
             return;
         }
 
@@ -81,7 +88,9 @@ public class EnemySpawner : MonoBehaviour
 
         if (spawnPoint == null)
         {
-            Debug.LogWarning("EnemySpawner: No spawn points assigned!");
+            Debug.LogWarning(
+                "EnemySpawner: No spawn points assigned!"
+            );
             return;
         }
 
@@ -91,15 +100,13 @@ public class EnemySpawner : MonoBehaviour
             Quaternion.identity
         );
 
-        // Use the new AI script.
-        // Do NOT add VikingEnemyMovement!
-
         VikingEnemyReady enemyAI =
             enemy.GetComponent<VikingEnemyReady>();
 
         if (enemyAI == null)
         {
-            enemyAI = enemy.GetComponentInChildren<VikingEnemyReady>();
+            enemyAI =
+                enemy.GetComponentInChildren<VikingEnemyReady>();
         }
 
         if (enemyAI == null)
@@ -112,20 +119,48 @@ public class EnemySpawner : MonoBehaviour
             return;
         }
 
+        // Send artifact choice directly to the enemy.
+        enemyAI.SetArtifactChoice(selectedArtifact);
+
+        // Set movement targets.
         enemyAI.SetTargets(gateTarget, playerTarget);
 
-        Debug.Log("Viking spawned at: " + spawnPoint.name);
+        Debug.Log(
+            "Viking spawned: " + spawnPoint.name +
+            " | Artifact: " + selectedArtifact
+        );
     }
+
+    // ---------- ARTIFACT ----------
+
+    public void SetArtifactChoice(EgyptArtifactChoice choice)
+    {
+        selectedArtifact = choice;
+
+        hasSpawnRateArtifact =
+            choice == EgyptArtifactChoice.SunAmuletOfRa;
+
+        Debug.Log(
+            "SPAWNER ARTIFACT: " + selectedArtifact
+        );
+
+        Debug.Log(
+            "Extra spawn rate: " +
+            (hasSpawnRateArtifact ? "ACTIVE" : "INACTIVE")
+        );
+    }
+
+    // ---------- SPAWN POINTS ----------
 
     private Transform GetSpawnPoint()
     {
-        bool useCenter = Random.value < centerSpawnChance;
+        bool useCenter =
+            Random.value < centerSpawnChance;
 
         Transform[] selectedPoints = useCenter
             ? centerSpawnPoints
             : sideSpawnPoints;
 
-        // Fallback to the other group if the selected group is empty.
         if (!HasValidPoints(selectedPoints))
         {
             selectedPoints = useCenter
@@ -134,9 +169,7 @@ public class EnemySpawner : MonoBehaviour
         }
 
         if (HasValidPoints(selectedPoints))
-        {
             return GetRandomValidPoint(selectedPoints);
-        }
 
         return null;
     }
@@ -172,15 +205,7 @@ public class EnemySpawner : MonoBehaviour
         return null;
     }
 
-    public void SetReviveArtifactOwned(bool owned)
-    {
-        hasReviveArtifact = owned;
-
-        Debug.Log(
-            "Revive Artifact: " +
-            (owned ? "ACTIVE" : "INACTIVE")
-        );
-    }
+    // ---------- START / STOP ----------
 
     public void StartSpawning()
     {
