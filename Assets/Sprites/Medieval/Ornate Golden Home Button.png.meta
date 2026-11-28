@@ -1,0 +1,795 @@
+fileFormatVersion: 2
+guid: 511026dcf925230418a9a0f4f8528ef6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -43543739112396876
+    second: Ornate Golden Home Button_0
+  - first:
+      213: 954607195584681466
+    second: Ornate Golden Home Button_1
+  - first:
+      213: -2778568631423453317
+    second: Ornate Golden Home Button_2
+  - first:
+      213: -2016284639734148560
+    second: Ornate Golden Home Button_3
+  - first:
+      213: 7784013430277287777
+    second: Ornate Golden Home Button_4
+  - first:
+      213: 7156805265756566784
+    second: Ornate Golden Home Button_5
+  - first:
+      213: 7550792370049213716
+    second: Ornate Golden Home Button_6
+  - first:
+      213: 2730276252868634925
+    second: Ornate Golden Home Button_7
+  - first:
+      213: 918010966266640688
+    second: Ornate Golden Home Button_8
+  - first:
+      213: -1273510087826202697
+    second: Ornate Golden Home Button_9
+  - first:
+      213: 3275564892301502407
+    second: Ornate Golden Home Button_10
+  - first:
+      213: 3544107743602057742
+    second: Ornate Golden Home Button_11
+  - first:
+      213: 2063084013530651841
+    second: Ornate Golden Home Button_12
+  - first:
+      213: 5244788236904478626
+    second: Ornate Golden Home Button_13
+  - first:
+      213: -4894265268698975913
+    second: Ornate Golden Home Button_14
+  - first:
+      213: 3009047084468988515
+    second: Ornate Golden Home Button_15
+  - first:
+      213: -8378301058369759353
+    second: Ornate Golden Home Button_16
+  - first:
+      213: -7246748771950612267
+    second: Ornate Golden Home Button_17
+  - first:
+      213: -9045720993457555739
+    second: Ornate Golden Home Button_18
+  - first:
+      213: -3623103787073907077
+    second: Ornate Golden Home Button_19
+  - first:
+      213: 7826695901138725812
+    second: Ornate Golden Home Button_20
+  - first:
+      213: 912136276738245715
+    second: Ornate Golden Home Button_21
+  - first:
+      213: -5793868705730506964
+    second: Ornate Golden Home Button_22
+  - first:
+      213: -42630524306173324
+    second: Ornate Golden Home Button_23
+  - first:
+      213: -1908499396019050312
+    second: Ornate Golden Home Button_24
+  - first:
+      213: 3682506520447849816
+    second: Ornate Golden Home Button_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 716
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b76302333d456ff0800000000000000
+      internalID: -43543739112396876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_1
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 682
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af55bd8cf227f3d00800000000000000
+      internalID: 954607195584681466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_2
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 607
+        width: 159
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7736fb1d8a8079d0800000000000000
+      internalID: -2778568631423453317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_3
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 672
+        width: 50
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032d19a8dc7b404e0800000000000000
+      internalID: -2016284639734148560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_4
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 689
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16f2c8e29fe560c60800000000000000
+      internalID: 7784013430277287777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_5
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 683
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005b0188874125360800000000000000
+      internalID: 7156805265756566784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_6
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 602
+        width: 92
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 415638d97adc9c860800000000000000
+      internalID: 7550792370049213716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_7
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 620
+        width: 104
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d296bee49c3e3e520800000000000000
+      internalID: 2730276252868634925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_8
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 592
+        width: 200
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0397c382c1e6dbc00800000000000000
+      internalID: 918010966266640688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_9
+      rect:
+        serializedVersion: 2
+        x: 1522
+        y: 687
+        width: 70
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf1e3d8255935ee0800000000000000
+      internalID: -1273510087826202697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_10
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 677
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c72f543ae4257d20800000000000000
+      internalID: 3275564892301502407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 546
+        width: 82
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e02ac1f17333f2130800000000000000
+      internalID: 3544107743602057742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_12
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 608
+        width: 36
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc1848cafb81ac10800000000000000
+      internalID: 2063084013530651841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_13
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 620
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7b6d60d1b39c840800000000000000
+      internalID: 5244788236904478626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_14
+      rect:
+        serializedVersion: 2
+        x: 2106
+        y: 618
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7517aa64ba3141cb0800000000000000
+      internalID: -4894265268698975913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_15
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 546
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36ae236716842c920800000000000000
+      internalID: 3009047084468988515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_16
+      rect:
+        serializedVersion: 2
+        x: 2128
+        y: 331
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787579ad39b4abb80800000000000000
+      internalID: -8378301058369759353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0b26703606e6b90800000000000000
+      internalID: -7246748771950612267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_18
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 49
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e63ba7cea4277280800000000000000
+      internalID: -9045720993457555739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_19
+      rect:
+        serializedVersion: 2
+        x: 1520
+        y: 49
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76561b3d4628bdc0800000000000000
+      internalID: -3623103787073907077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_20
+      rect:
+        serializedVersion: 2
+        x: 1681
+        y: 21
+        width: 38
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb216854720e9c60800000000000000
+      internalID: 7826695901138725812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_21
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 48
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3540bb96c1f88ac00800000000000000
+      internalID: 912136276738245715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_22
+      rect:
+        serializedVersion: 2
+        x: 1351
+        y: 49
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f4eaffb1b089fa0800000000000000
+      internalID: -5793868705730506964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_23
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 29
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472542693cb886ff0800000000000000
+      internalID: -42630524306173324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_24
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 30
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b8ac3639e5a385e0800000000000000
+      internalID: -1908499396019050312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ornate Golden Home Button_25
+      rect:
+        serializedVersion: 2
+        x: 2089
+        y: 21
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8559a5a6b24ea1330800000000000000
+      internalID: 3682506520447849816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ornate Golden Home Button_0: -43543739112396876
+      Ornate Golden Home Button_1: 954607195584681466
+      Ornate Golden Home Button_10: 3275564892301502407
+      Ornate Golden Home Button_11: 3544107743602057742
+      Ornate Golden Home Button_12: 2063084013530651841
+      Ornate Golden Home Button_13: 5244788236904478626
+      Ornate Golden Home Button_14: -4894265268698975913
+      Ornate Golden Home Button_15: 3009047084468988515
+      Ornate Golden Home Button_16: -8378301058369759353
+      Ornate Golden Home Button_17: -7246748771950612267
+      Ornate Golden Home Button_18: -9045720993457555739
+      Ornate Golden Home Button_19: -3623103787073907077
+      Ornate Golden Home Button_2: -2778568631423453317
+      Ornate Golden Home Button_20: 7826695901138725812
+      Ornate Golden Home Button_21: 912136276738245715
+      Ornate Golden Home Button_22: -5793868705730506964
+      Ornate Golden Home Button_23: -42630524306173324
+      Ornate Golden Home Button_24: -1908499396019050312
+      Ornate Golden Home Button_25: 3682506520447849816
+      Ornate Golden Home Button_3: -2016284639734148560
+      Ornate Golden Home Button_4: 7784013430277287777
+      Ornate Golden Home Button_5: 7156805265756566784
+      Ornate Golden Home Button_6: 7550792370049213716
+      Ornate Golden Home Button_7: 2730276252868634925
+      Ornate Golden Home Button_8: 918010966266640688
+      Ornate Golden Home Button_9: -1273510087826202697
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

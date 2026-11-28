@@ -686,7 +686,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &5391623120559193698
 RectTransform:
   m_ObjectHideFlags: 0
@@ -730,10 +730,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e42e1c07c2905bd4c896f4b46335587f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
-  pausePanel: {fileID: 8158256982986788258}
-  controlsPanel: {fileID: 5834653717186098908}
-  settingsPanel: {fileID: 5016890779097745497}
-  mainMenuScene: MainMenu
+  pauseMenu: {fileID: 0}
+  levelManager: {fileID: 0}
 --- !u!1 &7830304652281438615
 GameObject:
   m_ObjectHideFlags: 0
@@ -1177,17 +1175,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a8062ea54ad7a6d4bbd2ae2696aa8e51, type: 3}
---- !u!114 &5016890779097745497 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 5155647235893911900, guid: a8062ea54ad7a6d4bbd2ae2696aa8e51, type: 3}
-  m_PrefabInstance: {fileID: 149492132252723461}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8732540cbeb27df43a3c7f7543ed8310, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ControlsPanelController
 --- !u!224 &6399662897957192729 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 6540125178672704796, guid: a8062ea54ad7a6d4bbd2ae2696aa8e51, type: 3}
@@ -1299,14 +1286,3 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5502288482502102538, guid: 403369374d7b39a4d89b4fedac6a233f, type: 3}
   m_PrefabInstance: {fileID: 265921099855051672}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5834653717186098908 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6001160237148409156, guid: 403369374d7b39a4d89b4fedac6a233f, type: 3}
-  m_PrefabInstance: {fileID: 265921099855051672}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8732540cbeb27df43a3c7f7543ed8310, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ControlsPanelController

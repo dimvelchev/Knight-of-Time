@@ -1,154 +1,91 @@
-using System.Collections;
+
 using UnityEngine;
-using UnityEngine.SceneManagement;
+
+#if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
+#endif
 
 public class PauseMenuController : MonoBehaviour
 {
-    [Header("Panels")]
-    [SerializeField] private ControlsPanelController pausePanel;
-    [SerializeField] private ControlsPanelController controlsPanel;
-    [SerializeField] private ControlsPanelController settingsPanel;
+    [Header("Pause Menu")]
+    [SerializeField] private GameObject pauseMenu;
 
-    [Header("Scene Settings")]
-    [SerializeField] private string mainMenuScene = "MainMenu";
+    [Header("Level Manager")]
+    [SerializeField] private VikingsLevelManager levelManager;
 
-    public static bool IsPaused { get; private set; }
+    private bool isPaused;
 
-    private bool isTransitioning;
-    private float previousTimeScale = 1f;
+    public bool IsPaused => isPaused;
 
-    private void Awake()
+    private void Start()
     {
-        pausePanel.gameObject.SetActive(false);
-        controlsPanel.gameObject.SetActive(false);
-        settingsPanel.gameObject.SetActive(false);
+        isPaused = false;
+
+        if (pauseMenu != null)
+            pauseMenu.SetActive(false);
+
+        Time.timeScale = 1f;
     }
 
     private void Update()
     {
-        if (isTransitioning)
-            return;
-
-        if (Keyboard.current != null &&
-            Keyboard.current.escapeKey.wasPressedThisFrame)
+        if (EscapePressed())
         {
-            if (settingsPanel.gameObject.activeSelf)
-            {
-                settingsPanel.ClosePanel();
-            }
-            else if (controlsPanel.gameObject.activeSelf)
-            {
-                controlsPanel.ClosePanel();
-            }
-            else if (IsPaused)
-            {
-                ContinueGame();
-            }
-            else
-            {
-                PauseGame();
-            }
+            TogglePause();
         }
     }
+
+    private bool EscapePressed()
+    {
+#if ENABLE_INPUT_SYSTEM
+        return Keyboard.current != null &&
+               Keyboard.current.escapeKey.wasPressedThisFrame;
+#else
+        return Input.GetKeyDown(KeyCode.Escape);
+#endif
+    }
+
+    public void TogglePause()
+    {
+        if (levelManager != null &&
+            !levelManager.IsPlaying)
+            return;
+
+        if (isPaused)
+            ResumeGame();
+        else
+            PauseGame();
+    }
+
 
     public void PauseGame()
     {
-        if (IsPaused || isTransitioning)
+        if (isPaused || pauseMenu == null)
             return;
 
-        previousTimeScale = Time.timeScale;
-        IsPaused = true;
+        if (pauseMenu.transform.parent != null)
+            pauseMenu.transform.parent.SetAsLastSibling();
+
+        pauseMenu.SetActive(true);
+
+        isPaused = true;
         Time.timeScale = 0f;
 
-        pausePanel.OpenPanel();
+        Debug.Log("GAME PAUSED");
     }
 
-    public void ContinueGame()
+
+    public void ResumeGame()
     {
-        if (!IsPaused || isTransitioning)
+        if (!isPaused)
             return;
 
-        if (controlsPanel.gameObject.activeSelf ||
-            settingsPanel.gameObject.activeSelf)
-            return;
+        isPaused = false;
 
-        StartCoroutine(ResumeAfterAnimation());
-    }
+        pauseMenu.SetActive(false);
 
-    private IEnumerator ResumeAfterAnimation()
-    {
-        isTransitioning = true;
-
-        pausePanel.ClosePanel();
-
-        yield return new WaitUntil(
-            () => !pausePanel.gameObject.activeSelf
-        );
-
-        Time.timeScale = previousTimeScale;
-        IsPaused = false;
-        isTransitioning = false;
-    }
-
-    public void OpenControls()
-    {
-        if (!IsPaused || isTransitioning)
-            return;
-
-        if (controlsPanel.gameObject.activeSelf ||
-            settingsPanel.gameObject.activeSelf)
-            return;
-
-        controlsPanel.OpenPanel();
-    }
-
-    public void OpenSettings()
-    {
-        if (!IsPaused || isTransitioning)
-            return;
-
-        if (controlsPanel.gameObject.activeSelf ||
-            settingsPanel.gameObject.activeSelf)
-            return;
-
-        settingsPanel.OpenPanel();
-    }
-
-    public void ExitToMainMenu()
-    {
-        if (!IsPaused || isTransitioning)
-            return;
-
-        if (controlsPanel.gameObject.activeSelf ||
-            settingsPanel.gameObject.activeSelf)
-            return;
-
-        StartCoroutine(ExitAfterAnimation());
-    }
-
-    private IEnumerator ExitAfterAnimation()
-    {
-        isTransitioning = true;
-
-        pausePanel.ClosePanel();
-
-        yield return new WaitUntil(
-            () => !pausePanel.gameObject.activeSelf
-        );
-
-        IsPaused = false;
         Time.timeScale = 1f;
 
-        SceneManager.LoadScene(mainMenuScene);
-    }
-
-    private void OnDestroy()
-    {
-        if (IsPaused)
-        {
-            Time.timeScale = previousTimeScale;
-            IsPaused = false;
-        }
+        Debug.Log("Game Resumed!");
     }
 }

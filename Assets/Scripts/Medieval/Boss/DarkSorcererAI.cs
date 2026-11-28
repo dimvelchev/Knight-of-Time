@@ -62,6 +62,12 @@ public class DarkSorcererAI : MonoBehaviour
     [Header("Player Damage")]
     public string damageMethod = "TakeDamage";
 
+    [Header("Damage Flash")]
+    [SerializeField] private Color damageFlashColor =
+        new Color(1f, 0.2f, 0.2f);
+
+    [SerializeField] private float damageFlashDuration = 0.12f;
+
     [Header("Death")]
     public GameObject deathEffect;
     public float destroyDelay = 1f;
@@ -84,6 +90,9 @@ public class DarkSorcererAI : MonoBehaviour
 
     private bool healthBarWarningShown;
 
+    private Color originalSpriteColor;
+    private Coroutine damageFlashCoroutine;
+
     private readonly List<GameObject> summonedKnights =
         new List<GameObject>();
 
@@ -94,6 +103,9 @@ public class DarkSorcererAI : MonoBehaviour
         animator = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         body = GetComponent<Rigidbody2D>();
+
+        if (spriteRenderer != null)
+            originalSpriteColor = spriteRenderer.color;
 
         maxHealth = Mathf.Max(1, maxHealth);
         currentHealth = maxHealth;
@@ -147,8 +159,6 @@ public class DarkSorcererAI : MonoBehaviour
 
         if (Time.time >= nextActionTime)
         {
-            // SUMMON AT PHASE 3
-
             if (currentPhase == 3 &&
                 !hasSummonedKnights &&
                 blackKnightPrefab != null &&
@@ -159,8 +169,6 @@ public class DarkSorcererAI : MonoBehaviour
                 StartCoroutine(SummonKnights());
                 return;
             }
-
-            // RANGED MAGIC ATTACK
 
             if (distance <= castRange &&
                 magicProjectilePrefab != null &&
@@ -261,6 +269,9 @@ public class DarkSorcererAI : MonoBehaviour
 
         if (body != null)
             body.linearVelocity = Vector2.zero;
+
+        if (spriteRenderer != null && !isDead)
+            spriteRenderer.color = originalSpriteColor;
     }
 
     // PLAYER DETECTION
@@ -464,7 +475,7 @@ public class DarkSorcererAI : MonoBehaviour
         EndAbility();
     }
 
-    // HEALTH BAR - UNIVERSAL HEALTH BAR
+    // HEALTH BAR
 
     private void UpdateHealthBar()
     {
@@ -504,6 +515,14 @@ public class DarkSorcererAI : MonoBehaviour
             currentHealth - damage
         );
 
+        if (spriteRenderer != null)
+        {
+            if (damageFlashCoroutine != null)
+                StopCoroutine(damageFlashCoroutine);
+
+            damageFlashCoroutine = StartCoroutine(DamageFlash());
+        }
+
         UpdateHealthBar();
 
         Debug.Log(
@@ -518,6 +537,23 @@ public class DarkSorcererAI : MonoBehaviour
         }
 
         UpdatePhase();
+    }
+
+    // RED HIT EFFECT
+
+    private IEnumerator DamageFlash()
+    {
+        if (spriteRenderer == null)
+            yield break;
+
+        spriteRenderer.color = damageFlashColor;
+
+        yield return new WaitForSeconds(damageFlashDuration);
+
+        if (spriteRenderer != null && !isDead)
+            spriteRenderer.color = originalSpriteColor;
+
+        damageFlashCoroutine = null;
     }
 
     // HEAL

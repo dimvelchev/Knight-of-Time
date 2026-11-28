@@ -1,7 +1,9 @@
+
 using UnityEngine;
 
 public class VikingGateTrigger : MonoBehaviour
 {
+    [Header("References")]
     [SerializeField] private VikingsLevelManager levelManager;
 
     private bool captured;
@@ -24,12 +26,21 @@ public class VikingGateTrigger : MonoBehaviour
         if (!levelManager.IsPlaying)
             return;
 
+        // Never allow the player to capture the village.
+        KnightController player =
+            other.GetComponentInParent<KnightController>();
+
+        if (player != null)
+            return;
+
+        // Only Vikings can capture the village.
         VikingEnemyReady enemy =
             other.GetComponentInParent<VikingEnemyReady>();
 
         if (enemy == null)
             return;
 
+        // Ignore disabled enemy colliders.
         Collider2D enemyCollider =
             enemy.GetComponent<Collider2D>();
 
@@ -38,7 +49,7 @@ public class VikingGateTrigger : MonoBehaviour
 
         captured = true;
 
-        Debug.Log("Village Captured!");
+        Debug.Log("VIKING REACHED GATE! VILLAGE CAPTURED!");
 
         levelManager.VillageCaptured();
     }
