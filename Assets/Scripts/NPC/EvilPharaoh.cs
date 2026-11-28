@@ -1,32 +1,33 @@
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
+
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
 #endif
 
-// Злият фараон (ниво 3). Появява се САМО ако пъзелът в ниво 1 не е решен от първия път
-// (GameProgress.PuzzleFailedFirstTry) и само веднъж. Взима HP на рицаря и изчезва.
-// Скрит е, докато не се появи:
-//   Level Start  - в началото на нивото (след Delay секунди)
-//   Knight Near  - когато рицарят се приближи на Near Distance
-//   Manual       - само от код: GetComponent<EvilPharaoh>().Appear();
-// Появява се, текстът излиза буква по буква в кутия долу на екрана,
-// E или Space: показва целия ред / минава на следващия. После изчезва.
-//
-// На обекта трябват: SpriteRenderer и Animator (EvilPharaoh_Idle, EvilPharaoh_Talk).
+// Злият фараон (ниво 3).
+// Появява се само ако пъзелът в ниво 1 не е решен от първия път.
+// Появява се само веднъж.
+
 public class EvilPharaoh : MonoBehaviour
 {
-    public enum When { LevelStart, KnightNear, Manual }
+    public enum When
+    {
+        LevelStart,
+        KnightNear,
+        Manual
+    }
 
     [Header("Условие")]
-    public bool onlyIfPuzzleFailed = true;      // появява се само ако пъзелът в ниво 1 не е решен от първия път
-    public bool testAlwaysAppear = false;       // за тест на ниво 3 без да минаваш ниво 1
+    public bool onlyIfPuzzleFailed = true;
+    public bool testAlwaysAppear = false;
 
     [Header("Наказание")]
-    public int hpToTake = 2;                    // колко живота взима
-    public bool canKill = false;                // ако е false, оставя рицаря поне с 1 живот
+    public int hpToTake = 2;
+    public bool canKill = false;
 
     [Header("Кога се появява")]
     public When appearWhen = When.KnightNear;
@@ -35,16 +36,21 @@ public class EvilPharaoh : MonoBehaviour
 
     [Header("Съобщение")]
     public string speakerName = "Злият фараон";
+
     [TextArea(2, 4)]
-    public string[] lines = { "Глупав рицарю... времето принадлежи на мен!" };
+    public string[] lines =
+    {
+        "Глупав рицарю... времето принадлежи на мен!"
+    };
+
     public float charsPerSecond = 40f;
-    public float autoNextAfter = 0f;            // 0 = чака E; иначе минава сам след толкова секунди
+    public float autoNextAfter = 0f;
     public bool freezeKnight = true;
 
     [Header("Появяване / изчезване")]
     public bool disappearAfter = true;
     public float fadeTime = 0.6f;
-    public Color appearTint = new Color(0.7f, 0.4f, 1f);   // лилав блясък при появата
+    public Color appearTint = new Color(0.7f, 0.4f, 1f);
 
     [Header("Кутията с текста")]
     public int fontSize = 32;
@@ -58,210 +64,403 @@ public class EvilPharaoh : MonoBehaviour
     [Header("Събития")]
     public UnityEvent onFinished;
 
-    SpriteRenderer sr;
-    Animator anim;
-    KnightController knight;
-    GameObject ui;
-    Text nameText, lineText;
-    bool appeared;
+    private SpriteRenderer sr;
+    private Animator anim;
+    private KnightController knight;
 
-    void Awake()
+    private GameObject ui;
+    private Text nameText;
+    private Text lineText;
+
+    private bool appeared;
+
+    private void Awake()
     {
         sr = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
-        sr.enabled = false;
+
+        if (sr != null)
+            sr.enabled = false;
+
         BuildUI();
     }
 
-    void Start()
+    private void Start()
     {
-        bool shouldCome = testAlwaysAppear ||
-                          ((!onlyIfPuzzleFailed || GameProgress.PuzzleFailedFirstTry) && !GameProgress.EvilPharaohDone);
+        bool shouldCome =
+            testAlwaysAppear ||
+            (
+                (!onlyIfPuzzleFailed ||
+                 GameProgress.PuzzleFailedFirstTry)
+                && !GameProgress.EvilPharaohDone
+            );
+
         if (!shouldCome)
         {
-            Destroy(gameObject);                // този път няма да се появи
+            Destroy(gameObject);
             return;
         }
 
         knight = FindAnyObjectByType<KnightController>();
-        if (appearWhen == When.LevelStart) Invoke(nameof(Appear), delay);
+
+        if (appearWhen == When.LevelStart)
+            Invoke(nameof(Appear), delay);
     }
 
-    void Update()
+    private void Update()
     {
-        if (appeared || appearWhen != When.KnightNear || knight == null) return;
-        if (Vector2.Distance(knight.transform.position, transform.position) <= nearDistance)
+        if (appeared ||
+            appearWhen != When.KnightNear ||
+            knight == null)
+            return;
+
+        if (Vector2.Distance(
+            knight.transform.position,
+            transform.position) <= nearDistance)
+        {
             Appear();
+        }
     }
 
-    void OnDestroy()
+    private void OnDestroy()
     {
-        if (ui != null) Destroy(ui);
+        if (ui != null)
+            Destroy(ui);
     }
 
     public void Appear()
     {
-        if (appeared) return;
+        if (appeared)
+            return;
+
         appeared = true;
-        GameProgress.EvilPharaohDone = true;    // само веднъж
+
+        GameProgress.EvilPharaohDone = true;
+
         StartCoroutine(Run());
     }
 
-    IEnumerator Run()
+    private IEnumerator Run()
     {
-        if (freezeKnight && knight != null) knight.CanControl = false;
+        if (freezeKnight && knight != null)
+            knight.CanControl = false;
 
-        // поява: от прозрачно и лилаво към нормално
+        // Поява
         sr.enabled = true;
+
         PlayAnim(idleState);
+
         for (float t = 0; t < fadeTime; t += Time.deltaTime)
         {
             float k = t / fadeTime;
-            sr.color = Color.Lerp(new Color(appearTint.r, appearTint.g, appearTint.b, 0f), Color.white, k);
+
+            sr.color = Color.Lerp(
+                new Color(
+                    appearTint.r,
+                    appearTint.g,
+                    appearTint.b,
+                    0f
+                ),
+                Color.white,
+                k
+            );
+
             yield return null;
         }
+
         sr.color = Color.white;
 
         nameText.text = speakerName;
+
         ui.SetActive(true);
 
+        // Диалог
         foreach (var line in lines)
         {
             PlayAnim(talkState);
+
             yield return Type(line);
+
             PlayAnim(idleState);
 
             yield return null;
+
             if (autoNextAfter > 0f)
             {
-                for (float t = 0; t < autoNextAfter && !NextPressed(); t += Time.deltaTime)
+                for (
+                    float t = 0;
+                    t < autoNextAfter && !NextPressed();
+                    t += Time.deltaTime
+                )
+                {
                     yield return null;
+                }
             }
             else
             {
-                while (!NextPressed()) yield return null;
+                while (!NextPressed())
+                    yield return null;
             }
         }
 
         ui.SetActive(false);
 
-        // взима живот на рицаря
-        var health = knight != null ? knight.GetComponent<KnightHealth>() : null;
+        // ---------- ВЗИМА ЖИВОТ ОТ РИЦАРЯ ----------
+
+        var health = knight != null
+            ? knight.GetComponent<KnightHealth>()
+            : null;
+
         if (health != null && hpToTake > 0)
         {
-            int amount = canKill ? hpToTake : Mathf.Min(hpToTake, health.Hp - 1);
-            if (amount > 0) health.TakeDamage(amount);
+            // ПОПРАВКА: използваме CurrentHealth,
+            // защото това е правилното име в KnightHealth.
+
+            int amount = canKill
+                ? hpToTake
+                : Mathf.Min(
+                    hpToTake,
+                    health.CurrentHealth - 1
+                );
+
+            if (amount > 0)
+                health.TakeDamage(amount);
+
             yield return new WaitForSeconds(0.4f);
         }
+
+        // ---------- ИЗЧЕЗВАНЕ ----------
 
         if (disappearAfter)
         {
             for (float t = 0; t < fadeTime; t += Time.deltaTime)
             {
-                sr.color = Color.Lerp(Color.white, new Color(appearTint.r, appearTint.g, appearTint.b, 0f), t / fadeTime);
+                sr.color = Color.Lerp(
+                    Color.white,
+                    new Color(
+                        appearTint.r,
+                        appearTint.g,
+                        appearTint.b,
+                        0f
+                    ),
+                    t / fadeTime
+                );
+
                 yield return null;
             }
+
             sr.enabled = false;
         }
 
-        if (freezeKnight && knight != null) knight.CanControl = true;
+        if (freezeKnight && knight != null)
+            knight.CanControl = true;
+
         onFinished?.Invoke();
     }
 
-    // текстът излиза буква по буква; E показва целия ред веднага
-    IEnumerator Type(string line)
+    // ---------- ДИАЛОГ ----------
+
+    private IEnumerator Type(string line)
     {
         lineText.text = "";
+
         yield return null;
+
         float shown = 0f;
+
         while (shown < line.Length)
         {
-            if (NextPressed()) break;
+            if (NextPressed())
+                break;
+
             shown += charsPerSecond * Time.deltaTime;
-            lineText.text = line.Substring(0, Mathf.Min(line.Length, (int)shown));
+
+            lineText.text = line.Substring(
+                0,
+                Mathf.Min(line.Length, (int)shown)
+            );
+
             yield return null;
         }
+
         lineText.text = line;
     }
 
-    void PlayAnim(string state)
+    private void PlayAnim(string state)
     {
-        if (anim != null) anim.Play(state);
+        if (anim != null)
+            anim.Play(state);
     }
 
-    bool NextPressed()
+    private bool NextPressed()
     {
 #if ENABLE_INPUT_SYSTEM
+
         var kb = Keyboard.current;
-        return kb != null && (kb.eKey.wasPressedThisFrame || kb.spaceKey.wasPressedThisFrame);
+
+        return kb != null &&
+            (
+                kb.eKey.wasPressedThisFrame ||
+                kb.spaceKey.wasPressedThisFrame
+            );
+
 #else
-        return Input.GetKeyDown(KeyCode.E) || Input.GetKeyDown(KeyCode.Space);
+
+        return Input.GetKeyDown(KeyCode.E) ||
+               Input.GetKeyDown(KeyCode.Space);
+
 #endif
     }
 
-    // ---------- кутията долу на екрана (създава се сама) ----------
+    // ---------- ИНТЕРФЕЙС ----------
 
-    void BuildUI()
+    private void BuildUI()
     {
         ui = new GameObject("EvilPharaoh_Dialogue");
+
         var canvas = ui.AddComponent<Canvas>();
+
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.sortingOrder = 200;
+
         var scaler = ui.AddComponent<CanvasScaler>();
-        scaler.uiScaleMode = CanvasScaler.ScaleMode.ScaleWithScreenSize;
-        scaler.referenceResolution = new Vector2(1920, 1080);
+
+        scaler.uiScaleMode =
+            CanvasScaler.ScaleMode.ScaleWithScreenSize;
+
+        scaler.referenceResolution =
+            new Vector2(1920, 1080);
+
         scaler.matchWidthOrHeight = 0.5f;
 
-        var border = NewImage("Box", ui.transform, Color.black);
+        var border = NewImage(
+            "Box",
+            ui.transform,
+            Color.black
+        );
+
         var brt = border.rectTransform;
+
         brt.anchorMin = new Vector2(0.15f, 0.04f);
         brt.anchorMax = new Vector2(0.85f, 0.26f);
+
         brt.offsetMin = brt.offsetMax = Vector2.zero;
 
-        var fill = NewImage("Fill", border.transform, boxColor);
-        Stretch(fill.rectTransform, 6f, 6f, 6f, 6f);
+        var fill = NewImage(
+            "Fill",
+            border.transform,
+            boxColor
+        );
 
-        nameText = NewText("Name", fill.transform, nameColor, fontSize + 2, TextAnchor.UpperLeft);
-        Stretch(nameText.rectTransform, 28f, 28f, 14f, 0f);
+        Stretch(
+            fill.rectTransform,
+            6f, 6f, 6f, 6f
+        );
 
-        lineText = NewText("Line", fill.transform, Color.white, fontSize, TextAnchor.UpperLeft);
-        Stretch(lineText.rectTransform, 28f, 28f, 64f, 20f);
+        nameText = NewText(
+            "Name",
+            fill.transform,
+            nameColor,
+            fontSize + 2,
+            TextAnchor.UpperLeft
+        );
 
-        var hint = NewText("Hint", fill.transform, new Color(1f, 1f, 1f, 0.6f), fontSize - 8, TextAnchor.LowerRight);
+        Stretch(
+            nameText.rectTransform,
+            28f, 28f, 14f, 0f
+        );
+
+        lineText = NewText(
+            "Line",
+            fill.transform,
+            Color.white,
+            fontSize,
+            TextAnchor.UpperLeft
+        );
+
+        Stretch(
+            lineText.rectTransform,
+            28f, 28f, 64f, 20f
+        );
+
+        var hint = NewText(
+            "Hint",
+            fill.transform,
+            new Color(1f, 1f, 1f, 0.6f),
+            fontSize - 8,
+            TextAnchor.LowerRight
+        );
+
         hint.text = "[E]";
-        Stretch(hint.rectTransform, 16f, 16f, 10f, 10f);
+
+        Stretch(
+            hint.rectTransform,
+            16f, 16f, 10f, 10f
+        );
 
         ui.SetActive(false);
     }
 
-    static Image NewImage(string name, Transform parent, Color color)
+    private static Image NewImage(
+        string name,
+        Transform parent,
+        Color color)
     {
-        var go = new GameObject(name, typeof(RectTransform));
+        var go = new GameObject(
+            name,
+            typeof(RectTransform)
+        );
+
         go.transform.SetParent(parent, false);
+
         var img = go.AddComponent<Image>();
+
         img.color = color;
+
         return img;
     }
 
-    static Text NewText(string name, Transform parent, Color color, int size, TextAnchor anchor)
+    private static Text NewText(
+        string name,
+        Transform parent,
+        Color color,
+        int size,
+        TextAnchor anchor)
     {
-        var go = new GameObject(name, typeof(RectTransform));
+        var go = new GameObject(
+            name,
+            typeof(RectTransform)
+        );
+
         go.transform.SetParent(parent, false);
+
         var t = go.AddComponent<Text>();
-        t.font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+
+        t.font = Resources.GetBuiltinResource<Font>(
+            "LegacyRuntime.ttf"
+        );
+
         t.fontSize = size;
         t.color = color;
         t.alignment = anchor;
+
         t.horizontalOverflow = HorizontalWrapMode.Wrap;
         t.verticalOverflow = VerticalWrapMode.Overflow;
+
         return t;
     }
 
     // left, right, top, bottom
-    static void Stretch(RectTransform rt, float l, float r, float t, float b)
+    private static void Stretch(
+        RectTransform rt,
+        float l,
+        float r,
+        float t,
+        float b)
     {
         rt.anchorMin = Vector2.zero;
         rt.anchorMax = Vector2.one;
+
         rt.offsetMin = new Vector2(l, b);
         rt.offsetMax = new Vector2(-r, -t);
     }
