@@ -57,23 +57,23 @@ public class PauseMenuController : MonoBehaviour
             PauseGame();
     }
 
+
     public void PauseGame()
     {
-        if (isPaused)
+        if (isPaused || pauseMenu == null)
             return;
 
-        if (levelManager != null &&
-            !levelManager.IsPlaying)
-            return;
-
-        isPaused = true;
+        if (pauseMenu.transform.parent != null)
+            pauseMenu.transform.parent.SetAsLastSibling();
 
         pauseMenu.SetActive(true);
 
+        isPaused = true;
         Time.timeScale = 0f;
 
-        Debug.Log("Game Paused!");
+        Debug.Log("GAME PAUSED");
     }
+
 
     public void ResumeGame()
     {
