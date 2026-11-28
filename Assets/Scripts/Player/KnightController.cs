@@ -16,7 +16,7 @@ public class KnightController : MonoBehaviour
     [Header("Attack")]
     public float hitDelay = 0.17f;
     public float attackCooldown = 0.5f;
-    public float attackRange = 0.6f;
+    public float attackRange = 0.8f;
     public Vector2 hitOffset = new Vector2(0.6f, 0.6f);
     public int damage = 1;
     public LayerMask enemyLayers;
@@ -24,17 +24,17 @@ public class KnightController : MonoBehaviour
     [Header("Interact")]
     public float interactRange = 1f;
 
-    Rigidbody2D rb;
-    Animator anim;
-    SpriteRenderer sr;
+    private Rigidbody2D rb;
+    private Animator anim;
+    private SpriteRenderer sr;
 
-    Vector2 input;
-    Vector2 facingDirection = Vector2.right;
-    Vector2 attackDirection = Vector2.right;
+    private Vector2 input;
+    private Vector2 facingDirection = Vector2.right;
+    private Vector2 attackDirection = Vector2.right;
 
-    bool attacking;
-    bool dead;
-    bool canControl = true;
+    private bool attacking;
+    private bool dead;
+    private bool canControl = true;
 
     public bool IsDead => dead;
 
@@ -50,7 +50,7 @@ public class KnightController : MonoBehaviour
         }
     }
 
-    void Awake()
+    private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
@@ -60,7 +60,7 @@ public class KnightController : MonoBehaviour
         rb.freezeRotation = true;
     }
 
-    void Update()
+    private void Update()
     {
         input = Vector2.zero;
 
@@ -69,26 +69,20 @@ public class KnightController : MonoBehaviour
             input = ReadMove();
 
             if (input != Vector2.zero)
-            {
                 UpdateFacingDirection();
-            }
 
             if (AttackPressed() && !attacking)
-            {
                 StartCoroutine(Attack());
-            }
 
             if (InteractPressed() && !attacking)
-            {
                 Interact();
-            }
         }
 
         if (anim != null)
             anim.SetFloat("Speed", input.sqrMagnitude);
     }
 
-    void FixedUpdate()
+    private void FixedUpdate()
     {
         rb.linearVelocity =
             !CanControl
@@ -96,7 +90,7 @@ public class KnightController : MonoBehaviour
             : input * moveSpeed;
     }
 
-    void UpdateFacingDirection()
+    private void UpdateFacingDirection()
     {
         if (Mathf.Abs(input.x) >= Mathf.Abs(input.y))
         {
@@ -117,7 +111,7 @@ public class KnightController : MonoBehaviour
 
     // ---------- Movement Input ----------
 
-    Vector2 ReadMove()
+    private Vector2 ReadMove()
     {
         Vector2 v = Vector2.zero;
 
@@ -127,43 +121,35 @@ public class KnightController : MonoBehaviour
         if (kb == null)
             return v;
 
-        if (kb.wKey.isPressed ||
-            kb.upArrowKey.isPressed)
+        if (kb.wKey.isPressed || kb.upArrowKey.isPressed)
             v.y += 1;
 
-        if (kb.sKey.isPressed ||
-            kb.downArrowKey.isPressed)
+        if (kb.sKey.isPressed || kb.downArrowKey.isPressed)
             v.y -= 1;
 
-        if (kb.dKey.isPressed ||
-            kb.rightArrowKey.isPressed)
+        if (kb.dKey.isPressed || kb.rightArrowKey.isPressed)
             v.x += 1;
 
-        if (kb.aKey.isPressed ||
-            kb.leftArrowKey.isPressed)
+        if (kb.aKey.isPressed || kb.leftArrowKey.isPressed)
             v.x -= 1;
 #else
-        if (Input.GetKey(KeyCode.W) ||
-            Input.GetKey(KeyCode.UpArrow))
+        if (Input.GetKey(KeyCode.W) || Input.GetKey(KeyCode.UpArrow))
             v.y += 1;
 
-        if (Input.GetKey(KeyCode.S) ||
-            Input.GetKey(KeyCode.DownArrow))
+        if (Input.GetKey(KeyCode.S) || Input.GetKey(KeyCode.DownArrow))
             v.y -= 1;
 
-        if (Input.GetKey(KeyCode.D) ||
-            Input.GetKey(KeyCode.RightArrow))
+        if (Input.GetKey(KeyCode.D) || Input.GetKey(KeyCode.RightArrow))
             v.x += 1;
 
-        if (Input.GetKey(KeyCode.A) ||
-            Input.GetKey(KeyCode.LeftArrow))
+        if (Input.GetKey(KeyCode.A) || Input.GetKey(KeyCode.LeftArrow))
             v.x -= 1;
 #endif
 
         return v.normalized;
     }
 
-    bool AttackPressed()
+    private bool AttackPressed()
     {
 #if ENABLE_INPUT_SYSTEM
         return Keyboard.current != null &&
@@ -173,7 +159,7 @@ public class KnightController : MonoBehaviour
 #endif
     }
 
-    bool InteractPressed()
+    private bool InteractPressed()
     {
 #if ENABLE_INPUT_SYSTEM
         return Keyboard.current != null &&
@@ -185,7 +171,7 @@ public class KnightController : MonoBehaviour
 
     // ---------- Attack ----------
 
-    IEnumerator Attack()
+    private IEnumerator Attack()
     {
         attacking = true;
         attackDirection = facingDirection;
@@ -200,30 +186,36 @@ public class KnightController : MonoBehaviour
             Collider2D[] hits =
                 Physics2D.OverlapCircleAll(
                     HitPoint(),
-                    attackRange,
-                    enemyLayers
+                    attackRange
                 );
 
-            HashSet<GameObject> damagedEnemies =
-                new HashSet<GameObject>();
+            HashSet<VikingEnemyReady> damagedEnemies =
+                new HashSet<VikingEnemyReady>();
 
             foreach (Collider2D hit in hits)
             {
-                GameObject enemy =
-                    hit.attachedRigidbody != null
-                    ? hit.attachedRigidbody.gameObject
-                    : hit.gameObject;
+                VikingEnemyReady enemy =
+                    hit.GetComponentInParent<VikingEnemyReady>();
 
-                if (enemy == gameObject)
+                if (enemy == null)
+                    enemy = hit.GetComponentInChildren<VikingEnemyReady>();
+
+                if (enemy == null)
+                    continue;
+
+                if (enemy.transform == transform ||
+                    enemy.transform.IsChildOf(transform) ||
+                    transform.IsChildOf(enemy.transform))
                     continue;
 
                 if (damagedEnemies.Add(enemy))
                 {
-                    enemy.SendMessage(
-                        "TakeDamage",
-                        damage,
-                        SendMessageOptions.DontRequireReceiver
+                    Debug.Log(
+                        "KNIGHT HIT: " + enemy.name +
+                        " | Damage: " + damage
                     );
+
+                    enemy.TakeDamage(damage);
                 }
             }
         }
@@ -235,7 +227,7 @@ public class KnightController : MonoBehaviour
         attacking = false;
     }
 
-    Vector2 HitPoint()
+    private Vector2 HitPoint()
     {
         Vector2 direction = attacking
             ? attackDirection
@@ -251,7 +243,7 @@ public class KnightController : MonoBehaviour
 
     // ---------- Interaction ----------
 
-    void Interact()
+    private void Interact()
     {
         IInteractable nearest = null;
         float best = float.MaxValue;
@@ -310,28 +302,31 @@ public class KnightController : MonoBehaviour
         Debug.Log("Knight died!");
     }
 
-    void OnDisable()
+    private void OnDisable()
     {
         StopMovement();
     }
 
     // ---------- Gizmos ----------
 
-    void OnDrawGizmosSelected()
+    private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.red;
+
         Gizmos.DrawWireSphere(
             HitPoint(),
             attackRange
         );
 
         Gizmos.color = Color.yellow;
+
         Gizmos.DrawLine(
             transform.position,
             HitPoint()
         );
 
         Gizmos.color = Color.cyan;
+
         Gizmos.DrawWireSphere(
             transform.position,
             interactRange
