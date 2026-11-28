@@ -1,0 +1,1367 @@
+fileFormatVersion: 2
+guid: 731401c7d109fbf438084ee448a6c00c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3725839887074960012
+    second: Dupka1_0
+  - first:
+      213: -73511164834321530
+    second: Dupka1_1
+  - first:
+      213: -1723377547068263377
+    second: Dupka1_2
+  - first:
+      213: -5195712816201701312
+    second: Dupka1_3
+  - first:
+      213: 5972689761700324737
+    second: Dupka1_4
+  - first:
+      213: -1876711567183895819
+    second: Dupka1_5
+  - first:
+      213: 519990733848129795
+    second: Dupka1_6
+  - first:
+      213: 5458041116181181196
+    second: Dupka1_7
+  - first:
+      213: -1651156144113140989
+    second: Dupka1_8
+  - first:
+      213: -4483692048017090198
+    second: Dupka1_9
+  - first:
+      213: 7269897461089290145
+    second: Dupka1_10
+  - first:
+      213: -3160296351806457032
+    second: Dupka1_11
+  - first:
+      213: 548715806840194526
+    second: Dupka1_12
+  - first:
+      213: 760870949372550992
+    second: Dupka1_13
+  - first:
+      213: 6355565229336083541
+    second: Dupka1_14
+  - first:
+      213: 6390562206517609476
+    second: Dupka1_15
+  - first:
+      213: -111495784213423842
+    second: Dupka1_16
+  - first:
+      213: -2846896576620143769
+    second: Dupka1_17
+  - first:
+      213: -8512152169045163283
+    second: Dupka1_18
+  - first:
+      213: 7613798092574398212
+    second: Dupka1_19
+  - first:
+      213: 5364065873870721210
+    second: Dupka1_20
+  - first:
+      213: -1356015053554580455
+    second: Dupka1_21
+  - first:
+      213: 753902426854399206
+    second: Dupka1_22
+  - first:
+      213: -9107383588523156375
+    second: Dupka1_23
+  - first:
+      213: -8719956415671965485
+    second: Dupka1_24
+  - first:
+      213: -4463996312331715545
+    second: Dupka1_25
+  - first:
+      213: -8325522471730397408
+    second: Dupka1_26
+  - first:
+      213: 6680122185523436828
+    second: Dupka1_27
+  - first:
+      213: -7353951952036981595
+    second: Dupka1_28
+  - first:
+      213: 418303656560637436
+    second: Dupka1_29
+  - first:
+      213: -3749384311422553662
+    second: Dupka1_30
+  - first:
+      213: -3001087523694352434
+    second: Dupka1_31
+  - first:
+      213: 8555133379209771477
+    second: Dupka1_32
+  - first:
+      213: -6134378058936300901
+    second: Dupka1_33
+  - first:
+      213: 5952062791947420260
+    second: Dupka1_34
+  - first:
+      213: -8268784594656849885
+    second: Dupka1_35
+  - first:
+      213: 8282654556334360728
+    second: Dupka1_36
+  - first:
+      213: 141963683692368136
+    second: Dupka1_37
+  - first:
+      213: 8387707005537061496
+    second: Dupka1_38
+  - first:
+      213: -538983135495589514
+    second: Dupka1_39
+  - first:
+      213: -5839644630196167168
+    second: Dupka1_40
+  - first:
+      213: 7101427006740141866
+    second: Dupka1_41
+  - first:
+      213: 8391740969166090444
+    second: Dupka1_42
+  - first:
+      213: -4576418269444083301
+    second: Dupka1_43
+  - first:
+      213: -6446805636689977908
+    second: Dupka1_44
+  - first:
+      213: -6909220775473618198
+    second: Dupka1_45
+  - first:
+      213: -9193107327250190478
+    second: Dupka1_46
+  - first:
+      213: -3718285159519331583
+    second: Dupka1_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dupka1_0
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1195
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c82a51f03a7d4b330800000000000000
+      internalID: 3725839887074960012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_1
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 1179
+        width: 85
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b660d2cf5dafef0800000000000000
+      internalID: -73511164834321530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_2
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1179
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24bc1570455518e0800000000000000
+      internalID: -1723377547068263377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_3
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 1201
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0486a53c8be15e7b0800000000000000
+      internalID: -5195712816201701312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_4
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 1211
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185a2cf81b143e250800000000000000
+      internalID: 5972689761700324737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_5
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1154
+        width: 44
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2232cd5c494f5e0800000000000000
+      internalID: -1876711567183895819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_6
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 1187
+        width: 65
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 301338141d0673700800000000000000
+      internalID: 519990733848129795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_7
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1171
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03b47b2a7bdebb40800000000000000
+      internalID: 5458041116181181196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_8
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 1197
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30bbe613c3ae519e0800000000000000
+      internalID: -1651156144113140989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_9
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1122
+        width: 98
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6992b386d9b6c1c0800000000000000
+      internalID: -4483692048017090198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_10
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1166
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7cdb9293dd3e460800000000000000
+      internalID: 7269897461089290145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_11
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 1212
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bfc95463f5424d0800000000000000
+      internalID: -3160296351806457032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_12
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 1154
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed50a5d7e1e6d9700800000000000000
+      internalID: 548715806840194526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_13
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1193
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fd341e8182f8a00800000000000000
+      internalID: 760870949372550992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_14
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1182
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cb66127e0833850800000000000000
+      internalID: 6355565229336083541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1022
+        width: 55
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 404c48ad776dfa850800000000000000
+      internalID: 6390562206517609476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_16
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1146
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19510ccc23e37ef0800000000000000
+      internalID: -111495784213423842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_17
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1112
+        width: 60
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76bd746a5aacd78d0800000000000000
+      internalID: -2846896576620143769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_18
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1173
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de20ef993b2ced980800000000000000
+      internalID: -8512152169045163283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_19
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 1148
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 407917b8605a9a960800000000000000
+      internalID: 7613798092574398212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_20
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 1141
+        width: 42
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab01cd30e7df07a40800000000000000
+      internalID: 5364065873870721210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_21
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1116
+        width: 86
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9140cc64e777e2de0800000000000000
+      internalID: -1356015053554580455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_22
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1153
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec16fb4346667a00800000000000000
+      internalID: 753902426854399206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_23
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1127
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cdad411e21c9180800000000000000
+      internalID: -9107383588523156375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_24
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1122
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8ebfa17dd7cf680800000000000000
+      internalID: -8719956415671965485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_25
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1156
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c70d45103bc02c0800000000000000
+      internalID: -4463996312331715545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_26
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 1126
+        width: 10
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f3af62c6dc57c80800000000000000
+      internalID: -8325522471730397408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_27
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1138
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d94542cbf84bc50800000000000000
+      internalID: 6680122185523436828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_28
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1148
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a49b8b99a381f990800000000000000
+      internalID: -7353951952036981595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_29
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 1110
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf53b8995fc1ec500800000000000000
+      internalID: 418303656560637436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_30
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1108
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c17c3775d287fbc0800000000000000
+      internalID: -3749384311422553662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_31
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1120
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec767523ccef956d0800000000000000
+      internalID: -3001087523694352434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1239
+        height: 1092
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d9b2e93b70f9b670800000000000000
+      internalID: 8555133379209771477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_33
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 899
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ac62f18af4edaa0800000000000000
+      internalID: -6134378058936300901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_34
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 837
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46288dae299f99250800000000000000
+      internalID: 5952062791947420260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_35
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 654
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320914798306f3d80800000000000000
+      internalID: -8268784594656849885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_36
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 618
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89884938f66e1f270800000000000000
+      internalID: 8282654556334360728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_37
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8015d79d73b58f100800000000000000
+      internalID: 141963683692368136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_38
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 106
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87a8711e41f176470800000000000000
+      internalID: 8387707005537061496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_39
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 96
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 671fbd4a1b52588f0800000000000000
+      internalID: -538983135495589514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_40
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 88
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ed3aa062a65fea0800000000000000
+      internalID: -5839644630196167168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_41
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 63
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a279c17dc365d8260800000000000000
+      internalID: 7101427006740141866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_42
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 45
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0bc3a33f3757470800000000000000
+      internalID: 8391740969166090444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_43
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 43
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b917d22b4db4d70c0800000000000000
+      internalID: -4576418269444083301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_44
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 31
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd9b191e685886a0800000000000000
+      internalID: -6446805636689977908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_45
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 37
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae26523bf448d10a0800000000000000
+      internalID: -6909220775473618198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_46
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 31
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f2631d7958b6080800000000000000
+      internalID: -9193107327250190478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dupka1_47
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 15
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b5e35095ff56cc0800000000000000
+      internalID: -3718285159519331583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dupka1_0: 3725839887074960012
+      Dupka1_1: -73511164834321530
+      Dupka1_10: 7269897461089290145
+      Dupka1_11: -3160296351806457032
+      Dupka1_12: 548715806840194526
+      Dupka1_13: 760870949372550992
+      Dupka1_14: 6355565229336083541
+      Dupka1_15: 6390562206517609476
+      Dupka1_16: -111495784213423842
+      Dupka1_17: -2846896576620143769
+      Dupka1_18: -8512152169045163283
+      Dupka1_19: 7613798092574398212
+      Dupka1_2: -1723377547068263377
+      Dupka1_20: 5364065873870721210
+      Dupka1_21: -1356015053554580455
+      Dupka1_22: 753902426854399206
+      Dupka1_23: -9107383588523156375
+      Dupka1_24: -8719956415671965485
+      Dupka1_25: -4463996312331715545
+      Dupka1_26: -8325522471730397408
+      Dupka1_27: 6680122185523436828
+      Dupka1_28: -7353951952036981595
+      Dupka1_29: 418303656560637436
+      Dupka1_3: -5195712816201701312
+      Dupka1_30: -3749384311422553662
+      Dupka1_31: -3001087523694352434
+      Dupka1_32: 8555133379209771477
+      Dupka1_33: -6134378058936300901
+      Dupka1_34: 5952062791947420260
+      Dupka1_35: -8268784594656849885
+      Dupka1_36: 8282654556334360728
+      Dupka1_37: 141963683692368136
+      Dupka1_38: 8387707005537061496
+      Dupka1_39: -538983135495589514
+      Dupka1_4: 5972689761700324737
+      Dupka1_40: -5839644630196167168
+      Dupka1_41: 7101427006740141866
+      Dupka1_42: 8391740969166090444
+      Dupka1_43: -4576418269444083301
+      Dupka1_44: -6446805636689977908
+      Dupka1_45: -6909220775473618198
+      Dupka1_46: -9193107327250190478
+      Dupka1_47: -3718285159519331583
+      Dupka1_5: -1876711567183895819
+      Dupka1_6: 519990733848129795
+      Dupka1_7: 5458041116181181196
+      Dupka1_8: -1651156144113140989
+      Dupka1_9: -4483692048017090198
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

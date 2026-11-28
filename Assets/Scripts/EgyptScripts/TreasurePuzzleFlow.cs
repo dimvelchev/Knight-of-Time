@@ -268,58 +268,89 @@ public class TreasurePuzzleFlow : MonoBehaviour
 
 
 
+
     private IEnumerator SuccessSequence()
     {
         sequenceRunning = true;
 
-        // Freeze the knight
+        // Freeze knight
         FreezeKnight(true);
 
         // Close puzzle
         if (puzzlePanel != null)
             puzzlePanel.SetActive(false);
 
-        // Save successful result
-        PlayerPrefs.SetInt("Egypt_ElixirBottleBroken", 0);
-        PlayerPrefs.SetInt("Egypt_SerumCollected", 1);
-        PlayerPrefs.SetInt("Egypt_TreasurePuzzleCompleted", 1);
-        PlayerPrefs.Save();
-
-        if (GameProgressManager.Instance != null)
-            GameProgressManager.Instance.MarkSerumCollected();
+        Debug.Log("PUZZLE SOLVED - OPENING DOOR!");
 
         // Open treasure door
         if (treasureDoor != null)
-        {
             treasureDoor.OpenDoor();
-        }
-        else
-        {
-            Debug.LogError("Treasure Door is missing!");
-            yield break;
-        }
 
-        // Wait exactly 2 seconds
-        yield return new WaitForSecondsRealtime(2f);
+        // Wait for door animation
+        yield return new WaitForSecondsRealtime(doorOpeningDuration);
 
         // Disable door collider
         if (doorCollider != null)
             doorCollider.enabled = false;
 
-        // Hide Knight
-        if (knight != null)
-        {
-            knight.gameObject.SetActive(false);
-            Debug.Log("KNIGHT HIDDEN!");
-        }
+        // Wait another 2 seconds
+        yield return new WaitForSecondsRealtime(2f);
 
-        // Show victory panel
+
+        // HIDE KNIGHT
+        if (knight != null)
+            knight.gameObject.SetActive(false);
+
+        // SHOW VICTORY PANEL
         if (victoryPanel != null)
         {
             victoryPanel.SetActive(true);
-            Debug.Log("VICTORY PANEL SHOWN!");
+            victoryPanel.transform.SetAsLastSibling();
+
+            // Restore CanvasGroup visibility if present
+            CanvasGroup[] groups =
+                victoryPanel.GetComponentsInChildren<CanvasGroup>(true);
+
+            foreach (CanvasGroup group in groups)
+            {
+                group.alpha = 1f;
+                group.interactable = true;
+                group.blocksRaycasts = true;
+            }
+
+            Canvas parentCanvas =
+                victoryPanel.GetComponentInParent<Canvas>(true);
+
+            if (parentCanvas == null)
+            {
+                Debug.LogError(
+                    "VICTORY PANEL IS NOT INSIDE A CANVAS!"
+                );
+            }
+            else
+            {
+                Debug.Log(
+                    "VICTORY CANVAS: " +
+                    parentCanvas.name +
+                    " | Active: " +
+                    parentCanvas.gameObject.activeInHierarchy
+                );
+            }
+
+            Debug.Log(
+                "VICTORY PANEL SHOWN! Active: " +
+                victoryPanel.activeInHierarchy
+            );
         }
+        else
+        {
+            Debug.LogError("VICTORY PANEL IS NOT ASSIGNED!");
+        }
+
+        sequenceRunning = false;
+
     }
+
 
 
 

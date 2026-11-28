@@ -457,14 +457,16 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     // =====================================
 
 
+
     private IEnumerator SolvePuzzle()
     {
-        if (IsSolved)
+        if (IsSolved || hasEnded)
             yield break;
 
-        // Immediately stop the timer
+        // STOP TIMER IMMEDIATELY
         IsSolved = true;
         isPlaying = false;
+        hasEnded = true;
 
         UpdateVisuals();
 
@@ -474,9 +476,24 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
         yield return new WaitForSecondsRealtime(0.3f);
 
-        // Start the success sequence
+        // DIRECTLY START TREASURE SUCCESS SEQUENCE
+        if (treasurePuzzleFlow != null)
+        {
+            Debug.Log("STARTING TREASURE VICTORY SEQUENCE!");
+
+            treasurePuzzleFlow.OnPuzzleSolved();
+        }
+        else
+        {
+            Debug.LogError(
+                "TreasurePuzzleFlow is NOT assigned in EgyptEnergyPuzzle!"
+            );
+        }
+
+        // Preserve other UnityEvent listeners
         onPuzzleSolved?.Invoke();
     }
+
 
 
     // =====================================
