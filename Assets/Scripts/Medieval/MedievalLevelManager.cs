@@ -27,6 +27,10 @@ public class MedievalLevelManager : MonoBehaviour
     [Header("Scene Settings")]
     [SerializeField] private string nextSceneName = "";
 
+    [SerializeField] private string firstLevelSceneName = "EgyptLevel";
+
+    [SerializeField] private string mainMenuSceneName = "MainMenu";
+
     [Header("Popup Animation")]
     [SerializeField] private float popupDuration = 0.4f;
     [SerializeField] private float startScale = 0.7f;
@@ -51,7 +55,6 @@ public class MedievalLevelManager : MonoBehaviour
 
     private void Awake()
     {
-        // Do NOT freeze time here.
         Time.timeScale = 1f;
 
         gamePaused = false;
@@ -66,8 +69,9 @@ public class MedievalLevelManager : MonoBehaviour
         if (gameOverPanel != null)
             gameOverPanel.SetActive(false);
 
-        // Disable all gameplay scripts.
         originalStates.Clear();
+
+        // Disable gameplay scripts
 
         if (gameplayScripts != null)
         {
@@ -83,7 +87,8 @@ public class MedievalLevelManager : MonoBehaviour
             }
         }
 
-        // Disable player.
+        // Disable player
+
         if (playerMovement != null)
         {
             if (!originalStates.ContainsKey(playerMovement))
@@ -95,7 +100,8 @@ public class MedievalLevelManager : MonoBehaviour
             playerMovement.enabled = false;
         }
 
-        // Disable boss.
+        // Disable boss
+
         if (boss != null)
         {
             if (!originalStates.ContainsKey(boss))
@@ -134,11 +140,11 @@ public class MedievalLevelManager : MonoBehaviour
         levelStarted = true;
         introStarted = false;
 
-        // Start gameplay immediately.
         Time.timeScale = 1f;
         gamePaused = false;
 
-        // Restore gameplay scripts.
+        // Restore gameplay scripts
+
         foreach (KeyValuePair<MonoBehaviour, bool> entry
             in originalStates)
         {
@@ -146,11 +152,9 @@ public class MedievalLevelManager : MonoBehaviour
                 entry.Key.enabled = entry.Value;
         }
 
-        // Enable player.
         if (playerMovement != null)
             playerMovement.enabled = true;
 
-        // Enable boss.
         if (boss != null)
             boss.enabled = true;
 
@@ -293,19 +297,55 @@ public class MedievalLevelManager : MonoBehaviour
         group.alpha = 1f;
     }
 
-    // RETRY
+    // PLAY AGAIN - RESTART FROM FIRST LEVEL
 
     public void RetryLevel()
     {
         Time.timeScale = 1f;
         gamePaused = false;
 
+        if (string.IsNullOrEmpty(firstLevelSceneName))
+        {
+            Debug.LogError(
+                "First Level Scene Name is empty!"
+            );
+            return;
+        }
+
+        SceneManager.LoadScene(firstLevelSceneName);
+    }
+
+    // RESTART CURRENT LEVEL (OPTIONAL)
+
+    public void RestartCurrentLevel()
+    {
+        Time.timeScale = 1f;
+        gamePaused = false;
+
         SceneManager.LoadScene(
-            SceneManager.GetActiveScene().name
+            SceneManager.GetActiveScene().buildIndex
         );
     }
 
-    // CONTINUE
+    // HOME - MAIN MENU
+
+    public void GoToMainMenu()
+    {
+        Time.timeScale = 1f;
+        gamePaused = false;
+
+        if (string.IsNullOrEmpty(mainMenuSceneName))
+        {
+            Debug.LogError(
+                "Main Menu Scene Name is empty!"
+            );
+            return;
+        }
+
+        SceneManager.LoadScene(mainMenuSceneName);
+    }
+
+    // CONTINUE TO NEXT LEVEL
 
     public void ContinueToNextLevel()
     {

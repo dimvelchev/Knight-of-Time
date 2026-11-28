@@ -2,6 +2,7 @@
 using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 #if ENABLE_INPUT_SYSTEM
 using UnityEngine.InputSystem;
@@ -20,6 +21,10 @@ public class MedievalIntroDialogue : MonoBehaviour
     [Header("Dialogue Settings")]
     [SerializeField] private float typingSpeed = 0.035f;
     [SerializeField] private string fairyName = "FAIRY";
+
+    [Header("Scene Navigation")]
+    [SerializeField] private string mainMenuSceneName = "MainMenu";
+    [SerializeField] private string firstLevelSceneName = "";
 
     [Header("Story")]
     [TextArea(3, 5)]
@@ -50,8 +55,6 @@ public class MedievalIntroDialogue : MonoBehaviour
 
     private void Awake()
     {
-        // If this script is on the panel itself,
-        // do not deactivate its own GameObject.
         if (dialoguePanel != null &&
             dialoguePanel != gameObject)
         {
@@ -71,15 +74,10 @@ public class MedievalIntroDialogue : MonoBehaviour
 
         if (ContinuePressed())
         {
-            // Enter during typing completes the current line.
             if (isTyping)
-            {
                 CompleteCurrentLine();
-            }
             else
-            {
                 NextLine();
-            }
         }
     }
 
@@ -207,11 +205,8 @@ public class MedievalIntroDialogue : MonoBehaviour
 
         Debug.Log("FAIRY DIALOGUE FINISHED!");
 
-        // Start battle immediately after final Enter.
         if (levelManager != null)
-        {
             levelManager.StartLevel();
-        }
     }
 
     // INPUT
@@ -232,5 +227,46 @@ public class MedievalIntroDialogue : MonoBehaviour
                Input.GetKeyDown(KeyCode.E) ||
                Input.GetKeyDown(KeyCode.Space);
 #endif
+    }
+
+    // =====================================
+    // SCENE NAVIGATION
+    // =====================================
+
+    // 1. GO TO MAIN MENU
+
+    public void GoToMainMenu()
+    {
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(mainMenuSceneName);
+    }
+
+    // 2. RESTART GAME FROM FIRST LEVEL
+
+    public void RestartGameFromBeginning()
+    {
+        if (string.IsNullOrEmpty(firstLevelSceneName))
+        {
+            Debug.LogError(
+                "First Level Scene Name is empty!"
+            );
+            return;
+        }
+
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(firstLevelSceneName);
+    }
+
+    // 3. RETRY CURRENT LEVEL
+
+    public void RetryCurrentLevel()
+    {
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene(
+            SceneManager.GetActiveScene().buildIndex
+        );
     }
 }

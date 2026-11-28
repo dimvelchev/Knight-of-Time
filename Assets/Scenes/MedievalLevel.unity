@@ -197,6 +197,27 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.2, y: 3}
   m_EdgeRadius: 0
+--- !u!1 &5512939 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 300, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+  m_PrefabInstance: {fileID: 690792941}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5512944
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5512939}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ecce532cb1f3df479ce209dbcb32fcc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonHover
+  hoverScale: 1.08
+  animationSpeed: 12
+  hoverColor: {r: 1, g: 1, b: 1, a: 1}
+  pressedColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1 &94976463
 GameObject:
   m_ObjectHideFlags: 0
@@ -232,7 +253,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0, y: 20}
+  m_AnchoredPosition: {x: 0, y: -8}
   m_SizeDelta: {x: 1700, y: 570}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!114 &94976465
@@ -461,6 +482,26 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 122488139}
   m_CullTransparentMesh: 1
+--- !u!1 &144397993 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 300, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+  m_PrefabInstance: {fileID: 1320785227}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &144397998
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 144397993}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d901fec8f56e6874092c9bc0bcca411f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonHoverEffect
+  hoverScale: 1.05
+  pressedScale: 0.95
+  animationSpeed: 15
 --- !u!1 &145655182
 GameObject:
   m_ObjectHideFlags: 0
@@ -737,15 +778,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.8366401
+      value: 1.3333089
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.6746051
+      value: 1.2156796
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2.864296
+      value: 2.0793357
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -777,11 +818,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 492
+      value: 617
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -774
+      value: -909
       objectReference: {fileID: 0}
     - target: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1870,6 +1911,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: 7ff84ada8aa63774d81add5bc2b7ac1c, type: 3}
+    - target: {fileID: 304, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1839172421}
+    - target: {fileID: 304, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: RestartGameFromBeginning
+      objectReference: {fileID: 0}
+    - target: {fileID: 304, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: MedievalIntroDialogue, Assembly-CSharp
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -1879,7 +1932,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 201, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1568205061}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 300, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5512944}
   m_SourcePrefab: {fileID: 100100000, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
 --- !u!224 &690792942 stripped
 RectTransform:
@@ -1891,17 +1947,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 201, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
   m_PrefabInstance: {fileID: 690792941}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &690792944 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 104, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
-  m_PrefabInstance: {fileID: 690792941}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1659601953}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 84928ded575a4d9dba02babc5a86f00d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &694946171
 GameObject:
   m_ObjectHideFlags: 0
@@ -3058,7 +3103,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 200, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2110820993}
+    - targetCorrespondingSourceObject: {fileID: 300, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 144397998}
   m_SourcePrefab: {fileID: 100100000, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
 --- !u!224 &1320785228 stripped
 RectTransform:
@@ -3142,6 +3193,7 @@ GameObject:
   - component: {fileID: 1568205064}
   - component: {fileID: 1568205063}
   - component: {fileID: 1568205062}
+  - component: {fileID: 1568205065}
   m_Layer: 5
   m_Name: HomeButton
   m_TagString: Untagged
@@ -3212,9 +3264,9 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 690792944}
-        m_TargetAssemblyTypeName: GameOverRetry, Assembly-CSharp
-        m_MethodName: Retry
+      - m_Target: {fileID: 1839172421}
+        m_TargetAssemblyTypeName: MedievalIntroDialogue, Assembly-CSharp
+        m_MethodName: GoToMainMenu
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -3262,6 +3314,22 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1568205060}
   m_CullTransparentMesh: 1
+--- !u!114 &1568205065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1568205060}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ecce532cb1f3df479ce209dbcb32fcc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIButtonHover
+  hoverScale: 1.08
+  animationSpeed: 12
+  hoverColor: {r: 1, g: 1, b: 1, a: 1}
+  pressedColor: {r: 1, g: 1, b: 1, a: 1}
 --- !u!1 &1601931733
 GameObject:
   m_ObjectHideFlags: 0
@@ -4274,6 +4342,8 @@ MonoBehaviour:
   levelManager: {fileID: 1839172422}
   typingSpeed: 0.035
   fairyName: FAIRY
+  mainMenuSceneName: MainMenu
+  firstLevelSceneName: MainMenu
   dialogueLines:
   - Welcome, Knight! We have arrived in the medieval age.
   - A powerful Dark Sorcerer has taken control of this kingdom.
@@ -4300,6 +4370,8 @@ MonoBehaviour:
   boss: {fileID: 1119274495}
   gameplayScripts: []
   nextSceneName: 
+  firstLevelSceneName: EgyptLevel
+  mainMenuSceneName: MainMenu
   popupDuration: 0.4
   startScale: 0.7
   overshootScale: 1.08
@@ -4502,6 +4574,78 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &2110820989 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 200, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+  m_PrefabInstance: {fileID: 1320785227}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2110820991 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 203, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+  m_PrefabInstance: {fileID: 1320785227}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2110820989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &2110820993
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2110820989}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
+  m_Navigation:
+    m_Mode: 3
+    m_WrapAround: 0
+    m_SelectOnUp: {fileID: 0}
+    m_SelectOnDown: {fileID: 0}
+    m_SelectOnLeft: {fileID: 0}
+    m_SelectOnRight: {fileID: 0}
+  m_Transition: 1
+  m_Colors:
+    m_NormalColor: {r: 1, g: 1, b: 1, a: 1}
+    m_HighlightedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_PressedColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 1}
+    m_SelectedColor: {r: 0.9607843, g: 0.9607843, b: 0.9607843, a: 1}
+    m_DisabledColor: {r: 0.78431374, g: 0.78431374, b: 0.78431374, a: 0.5019608}
+    m_ColorMultiplier: 1
+    m_FadeDuration: 0.1
+  m_SpriteState:
+    m_HighlightedSprite: {fileID: 0}
+    m_PressedSprite: {fileID: 0}
+    m_SelectedSprite: {fileID: 0}
+    m_DisabledSprite: {fileID: 0}
+  m_AnimationTriggers:
+    m_NormalTrigger: Normal
+    m_HighlightedTrigger: Highlighted
+    m_PressedTrigger: Pressed
+    m_SelectedTrigger: Selected
+    m_DisabledTrigger: Disabled
+  m_Interactable: 1
+  m_TargetGraphic: {fileID: 2110820991}
+  m_OnClick:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 1839172422}
+        m_TargetAssemblyTypeName: MedievalLevelManager, Assembly-CSharp
+        m_MethodName: RetryLevel
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!224 &2133641592 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 101, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
