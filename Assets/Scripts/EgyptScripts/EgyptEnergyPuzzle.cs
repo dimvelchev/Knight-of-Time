@@ -3,7 +3,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Events;
 using TMPro;
-using System.Collections;
 using System.Collections.Generic;
 
 public class EgyptEnergyPuzzle : MonoBehaviour
@@ -33,12 +32,12 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
     [Header("Gameplay")]
     [SerializeField] private KnightController knight;
-    [SerializeField] private EgyptDoorController treasureDoor;
-    [SerializeField] private Collider2D doorCollider;
-    [SerializeField] private float doorOpeningDuration = 1.5f;
     [SerializeField] private float timeLimit = 60f;
 
-    [Header("Butterfly Effect")]
+    [Header("Treasure Flow")]
+    [SerializeField] private TreasurePuzzleFlow treasurePuzzleFlow;
+
+    [Header("Events")]
     [SerializeField] private UnityEvent onWrongAttempt;
     [SerializeField] private UnityEvent onPuzzleSolved;
 
@@ -46,6 +45,7 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     public bool IsSolved { get; private set; }
 
     private bool isPlaying;
+    private bool hasEnded;
     private float timeLeft;
 
     private enum TileType
@@ -84,6 +84,7 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
     private int[] rotations = new int[9];
     private bool[] powered = new bool[9];
+
     private Image[] tileImages = new Image[9];
     private Button[] tileButtons = new Button[9];
 
@@ -98,9 +99,15 @@ public class EgyptEnergyPuzzle : MonoBehaviour
             puzzlePanel.SetActive(false);
     }
 
+    private void OnDestroy()
+    {
+        if (unlockButton != null)
+            unlockButton.onClick.RemoveListener(CheckSolution);
+    }
+
     private void Update()
     {
-        if (!isPlaying || IsSolved || timeLimit <= 0)
+        if (!isPlaying || IsSolved || hasEnded || timeLimit <= 0)
             return;
 
         timeLeft -= Time.unscaledDeltaTime;
@@ -109,60 +116,29 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         UpdateTimer();
 
         if (timeLeft <= 0)
-            WrongAttempt(true);
+            TimeExpired();
     }
 
-    private void GenerateGrid()
-    {
-        for (int i = 0; i < 9; i++)
-        {
-            int index = i;
-
-            GameObject tile = new GameObject(
-                "Tile" + i,
-                typeof(RectTransform),
-                typeof(Image),
-                typeof(Button)
-            );
-
-            tile.transform.SetParent(puzzleGrid, false);
-
-            Image image = tile.GetComponent<Image>();
-            image.sprite = GetSprite(i, false);
-            image.preserveAspect = true;
-
-            Button button = tile.GetComponent<Button>();
-            button.targetGraphic = image;
-            button.transition =
-                Selectable.Transition.None;
-
-            tileImages[i] = image;
-            tileButtons[i] = button;
-
-            button.onClick.AddListener(
-                () => RotateTile(index)
-            );
-        }
-    }
+    // =====================================
+    // OPEN PUZZLE
+    // =====================================
 
     [ContextMenu("Open Puzzle")]
     public void OpenPuzzle()
     {
-        if (!Application.isPlaying || IsSolved || isPlaying)
+        if (!Application.isPlaying || IsSolved ||
+            isPlaying || hasEnded)
             return;
+
+        if (puzzlePanel == null)
+        {
+            Debug.LogError("Puzzle Panel is missing!");
+            return;
+        }
 
         puzzlePanel.SetActive(true);
 
-        if (knight != null)
-        {
-            knight.CanControl = false;
-
-            Rigidbody2D rb =
-                knight.GetComponent<Rigidbody2D>();
-
-            if (rb != null)
-                rb.linearVelocity = Vector2.zero;
-        }
+        FreezeKnight();
 
         System.Array.Copy(
             initialRotations,
@@ -176,11 +152,63 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         SetResult("");
         UpdateTimer();
         UpdateEnergy();
+
+        Debug.Log("EGYPT ENERGY PUZZLE STARTED!");
     }
+
+    private void FreezeKnight()
+    {
+        if (knight == null)
+            return;
+
+        knight.CanControl = false;
+
+        Rigidbody2D rb =
+            knight.GetComponent<Rigidbody2D>();
+
+        if (rb != null)
+            rb.linearVelocity = Vector2.zero;
+    }
+
+    // =====================================
+    // TIMER FAILURE
+    // =====================================
+
+    private void TimeExpired()
+    {
+        if (!isPlaying || hasEnded || IsSolved)
+            return;
+
+        isPlaying = false;
+        hasEnded = true;
+
+        ElixirBroken = true;
+
+        SetResult("Time is up! The elixir has shattered!");
+
+        UpdateVisuals();
+
+        Debug.Log("PUZZLE FAILED - TIME EXPIRED!");
+
+        if (treasurePuzzleFlow != null)
+        {
+            treasurePuzzleFlow.OnPuzzleTimeExpired();
+        }
+        else
+        {
+            Debug.LogError(
+                "TreasurePuzzleFlow is not assigned!"
+            );
+        }
+    }
+
+    // =====================================
+    // TILE ROTATION
+    // =====================================
 
     private void RotateTile(int index)
     {
-        if (!isPlaying || IsSolved)
+        if (!isPlaying || IsSolved || hasEnded)
             return;
 
         if (index == 0 || index == 8)
@@ -219,9 +247,15 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         return false;
     }
 
+    // =====================================
+    // ENERGY CONNECTION
+    // =====================================
+
     private void UpdateEnergy()
     {
-        System.Array.Clear(powered, 0, powered.Length);
+        System.Array.Clear(
+            powered, 0, powered.Length
+        );
 
         Queue<int> queue = new Queue<int>();
 
@@ -232,8 +266,6 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         {
             int current = queue.Dequeue();
 
-            // The final tile receives energy
-            // but does not distribute it.
             if (current == 8)
                 continue;
 
@@ -259,7 +291,8 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
                 int next = nextRow * 3 + nextCol;
 
-                int opposite = (direction + 2) % 4;
+                int opposite =
+                    (direction + 2) % 4;
 
                 if (powered[next])
                     continue;
@@ -275,10 +308,18 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         UpdateVisuals();
     }
 
+    // =====================================
+    // VISUALS
+    // =====================================
+
     private void UpdateVisuals()
     {
         for (int i = 0; i < 9; i++)
         {
+            if (tileImages[i] == null ||
+                tileButtons[i] == null)
+                continue;
+
             tileImages[i].sprite =
                 GetSprite(i, powered[i]);
 
@@ -312,12 +353,54 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         return null;
     }
 
+    private void GenerateGrid()
+    {
+        if (puzzleGrid == null)
+        {
+            Debug.LogError("Puzzle Grid is missing!");
+            return;
+        }
+
+        for (int i = 0; i < 9; i++)
+        {
+            int index = i;
+
+            GameObject tile = new GameObject(
+                "Tile" + i,
+                typeof(RectTransform),
+                typeof(Image),
+                typeof(Button)
+            );
+
+            tile.transform.SetParent(puzzleGrid, false);
+
+            Image image = tile.GetComponent<Image>();
+            image.sprite = GetSprite(i, false);
+            image.preserveAspect = true;
+
+            Button button = tile.GetComponent<Button>();
+            button.targetGraphic = image;
+            button.transition =
+                Selectable.Transition.None;
+
+            tileImages[i] = image;
+            tileButtons[i] = button;
+
+            button.onClick.AddListener(
+                () => RotateTile(index)
+            );
+        }
+    }
+
+    // =====================================
+    // CHECK SOLUTION
+    // =====================================
+
     public void CheckSolution()
     {
-        if (!isPlaying || IsSolved)
+        if (!isPlaying || IsSolved || hasEnded)
             return;
 
-        // All nine tiles must receive energy.
         bool allPowered = true;
 
         for (int i = 0; i < 9; i++)
@@ -331,66 +414,71 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
         if (allPowered)
         {
-            StartCoroutine(SolvePuzzle());
+            SolvePuzzle();
         }
         else
         {
-            WrongAttempt(false);
+            WrongAttempt();
         }
     }
 
-    private void WrongAttempt(bool timeout)
+    private void WrongAttempt()
     {
-        ElixirBroken = true;
+        SetResult("Wrong connection! Try again!");
 
-        SetResult(timeout
-            ? "Time is up! The elixir has shattered!"
-            : "Wrong connection! The elixir has shattered!");
-
-        if (timeLimit > 0)
-            timeLeft = timeLimit;
-
-        UpdateTimer();
+        // A wrong connection does NOT break the bottle.
+        // The timer continues running.
 
         onWrongAttempt?.Invoke();
+
+        Debug.Log("Wrong puzzle connection!");
     }
 
-    private IEnumerator SolvePuzzle()
+    // =====================================
+    // SUCCESS
+    // =====================================
+
+    private void SolvePuzzle()
     {
+        if (hasEnded || IsSolved)
+            return;
+
         IsSolved = true;
+        hasEnded = true;
         isPlaying = false;
 
         UpdateVisuals();
+
         SetResult("The treasure is unlocked!");
 
-        yield return new WaitForSecondsRealtime(0.8f);
+        Debug.Log("TREASURE PUZZLE SOLVED!");
 
-        puzzlePanel.SetActive(false);
-
-        if (treasureDoor != null)
-            treasureDoor.OpenDoor();
-
-        yield return new WaitForSecondsRealtime(
-            doorOpeningDuration
-        );
-
-        if (doorCollider != null)
-            doorCollider.enabled = false;
-
-        if (knight != null)
-            knight.CanControl = true;
+        if (treasurePuzzleFlow != null)
+        {
+            treasurePuzzleFlow.OnPuzzleSolved();
+        }
+        else
+        {
+            Debug.LogError(
+                "TreasurePuzzleFlow is not assigned!"
+            );
+        }
 
         onPuzzleSolved?.Invoke();
     }
 
+    // =====================================
+    // UI
+    // =====================================
+
     private void UpdateTimer()
     {
-        if (timerText != null)
-        {
-            timerText.text = timeLimit > 0
-                ? Mathf.CeilToInt(timeLeft) + "s"
-                : "";
-        }
+        if (timerText == null)
+            return;
+
+        timerText.text = timeLimit > 0
+            ? Mathf.CeilToInt(timeLeft) + "s"
+            : "";
     }
 
     private void SetResult(string message)
