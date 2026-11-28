@@ -24,12 +24,17 @@ public class DialogueManager : MonoBehaviour
     [SerializeField] private float typingSpeed = 0.025f;
     [SerializeField] private bool autoStart = true;
 
+    [Header("Knight")]
+    [SerializeField] private KnightController knight;
+
     [Header("Events")]
     public UnityEvent OnDialogueFinished = new UnityEvent();
 
     private int currentIndex;
     private bool isTyping;
     private bool isDialogueActive;
+    private bool knightWasControllable;
+
     private Coroutine typingCoroutine;
 
     private void Start()
@@ -40,25 +45,25 @@ public class DialogueManager : MonoBehaviour
             StartDialogue();
     }
 
-        private void Update()
+    private void Update()
     {
         if (!isDialogueActive)
             return;
 
-    #if ENABLE_INPUT_SYSTEM
+#if ENABLE_INPUT_SYSTEM
         if (Keyboard.current != null &&
             (Keyboard.current.enterKey.wasPressedThisFrame ||
-            Keyboard.current.numpadEnterKey.wasPressedThisFrame))
+             Keyboard.current.numpadEnterKey.wasPressedThisFrame))
         {
             NextSentence();
         }
-    #elif ENABLE_LEGACY_INPUT_MANAGER
+#elif ENABLE_LEGACY_INPUT_MANAGER
         if (Input.GetKeyDown(KeyCode.Return) ||
             Input.GetKeyDown(KeyCode.KeypadEnter))
         {
             NextSentence();
         }
-    #endif
+#endif
     }
 
     public void StartDialogue()
@@ -74,6 +79,13 @@ public class DialogueManager : MonoBehaviour
 
         currentIndex = 0;
         isDialogueActive = true;
+
+        // Disable knight movement during dialogue
+        if (knight != null)
+        {
+            knightWasControllable = knight.CanControl;
+            knight.CanControl = false;
+        }
 
         dialoguePanel.SetActive(true);
         speakerName.text = speaker;
@@ -156,6 +168,12 @@ public class DialogueManager : MonoBehaviour
         isDialogueActive = false;
 
         dialoguePanel.SetActive(false);
+
+        // Restore knight movement
+        if (knight != null)
+        {
+            knight.CanControl = knightWasControllable;
+        }
 
         OnDialogueFinished.Invoke();
     }
