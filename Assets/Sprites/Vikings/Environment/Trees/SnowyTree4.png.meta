@@ -1,0 +1,2524 @@
+fileFormatVersion: 2
+guid: b5663af25cac85f4ebe18a63ec4756b4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4335151254795434113
+    second: SnowyTree4_0
+  - first:
+      213: -7728859496068142680
+    second: SnowyTree4_1
+  - first:
+      213: 5404134692089869295
+    second: SnowyTree4_2
+  - first:
+      213: 4583545131931354231
+    second: SnowyTree4_3
+  - first:
+      213: -8156781160648075
+    second: SnowyTree4_4
+  - first:
+      213: -5933335387547268107
+    second: SnowyTree4_5
+  - first:
+      213: 7978757611212579651
+    second: SnowyTree4_6
+  - first:
+      213: 4066361160146291190
+    second: SnowyTree4_7
+  - first:
+      213: 8406276511690523045
+    second: SnowyTree4_8
+  - first:
+      213: 2605496739958445282
+    second: SnowyTree4_9
+  - first:
+      213: 5479753077238005611
+    second: SnowyTree4_10
+  - first:
+      213: 3168740690022050740
+    second: SnowyTree4_11
+  - first:
+      213: 5171245020489573119
+    second: SnowyTree4_12
+  - first:
+      213: 5400276807055212479
+    second: SnowyTree4_13
+  - first:
+      213: 3265339101240031316
+    second: SnowyTree4_14
+  - first:
+      213: 2046487999229276232
+    second: SnowyTree4_15
+  - first:
+      213: 1916451862216206445
+    second: SnowyTree4_16
+  - first:
+      213: 5462943759861713988
+    second: SnowyTree4_17
+  - first:
+      213: -8959984342756823273
+    second: SnowyTree4_18
+  - first:
+      213: 2641540221119096316
+    second: SnowyTree4_19
+  - first:
+      213: -3652645892271265745
+    second: SnowyTree4_20
+  - first:
+      213: -5400566275296411082
+    second: SnowyTree4_21
+  - first:
+      213: -5481181710134870316
+    second: SnowyTree4_22
+  - first:
+      213: 8308538539854306898
+    second: SnowyTree4_23
+  - first:
+      213: 2653925564969503181
+    second: SnowyTree4_24
+  - first:
+      213: -557364891877257031
+    second: SnowyTree4_25
+  - first:
+      213: -6668729861362400447
+    second: SnowyTree4_26
+  - first:
+      213: 6874899906020136500
+    second: SnowyTree4_27
+  - first:
+      213: 6024100135123508416
+    second: SnowyTree4_28
+  - first:
+      213: 8325107005921461973
+    second: SnowyTree4_29
+  - first:
+      213: -937553322639493027
+    second: SnowyTree4_30
+  - first:
+      213: 1844042209562163836
+    second: SnowyTree4_31
+  - first:
+      213: -8741043906605282211
+    second: SnowyTree4_32
+  - first:
+      213: 2473347155467456085
+    second: SnowyTree4_33
+  - first:
+      213: 9141172720148267958
+    second: SnowyTree4_34
+  - first:
+      213: 3510110494608757143
+    second: SnowyTree4_35
+  - first:
+      213: 4873868049781175753
+    second: SnowyTree4_36
+  - first:
+      213: 6434691774268807583
+    second: SnowyTree4_37
+  - first:
+      213: -3453928322500357475
+    second: SnowyTree4_38
+  - first:
+      213: -3812575815249609925
+    second: SnowyTree4_39
+  - first:
+      213: -2521192557061448577
+    second: SnowyTree4_40
+  - first:
+      213: -2243334550895751264
+    second: SnowyTree4_41
+  - first:
+      213: 3222226307356567789
+    second: SnowyTree4_42
+  - first:
+      213: -8682845973522695825
+    second: SnowyTree4_43
+  - first:
+      213: 7372679452311088864
+    second: SnowyTree4_44
+  - first:
+      213: -5875202945556537055
+    second: SnowyTree4_45
+  - first:
+      213: -1912348005876005171
+    second: SnowyTree4_46
+  - first:
+      213: 6398735063354527158
+    second: SnowyTree4_47
+  - first:
+      213: 526723685187902386
+    second: SnowyTree4_48
+  - first:
+      213: 9016927676665919929
+    second: SnowyTree4_49
+  - first:
+      213: -6474782129615814746
+    second: SnowyTree4_50
+  - first:
+      213: -4242092875588743001
+    second: SnowyTree4_51
+  - first:
+      213: 5882769675099980823
+    second: SnowyTree4_52
+  - first:
+      213: -2498163412457957160
+    second: SnowyTree4_53
+  - first:
+      213: -2482955520617680203
+    second: SnowyTree4_54
+  - first:
+      213: 3122447606351615852
+    second: SnowyTree4_55
+  - first:
+      213: 8096140620909862250
+    second: SnowyTree4_56
+  - first:
+      213: 6342713198755120528
+    second: SnowyTree4_57
+  - first:
+      213: 3516036058476014644
+    second: SnowyTree4_58
+  - first:
+      213: -7007849275873165778
+    second: SnowyTree4_59
+  - first:
+      213: 5775357630623361326
+    second: SnowyTree4_60
+  - first:
+      213: -4381880592782846593
+    second: SnowyTree4_61
+  - first:
+      213: -5474436411857207557
+    second: SnowyTree4_62
+  - first:
+      213: -8072177952988103137
+    second: SnowyTree4_63
+  - first:
+      213: -7658746819343085340
+    second: SnowyTree4_64
+  - first:
+      213: 1814851463477457866
+    second: SnowyTree4_65
+  - first:
+      213: 7242886106711944257
+    second: SnowyTree4_66
+  - first:
+      213: 3754000381736616581
+    second: SnowyTree4_67
+  - first:
+      213: -5403970053837152667
+    second: SnowyTree4_68
+  - first:
+      213: -7914778909605337659
+    second: SnowyTree4_69
+  - first:
+      213: -1097944391783311579
+    second: SnowyTree4_70
+  - first:
+      213: 7168620097415851062
+    second: SnowyTree4_71
+  - first:
+      213: 7138464418655732834
+    second: SnowyTree4_72
+  - first:
+      213: -7811947151698511095
+    second: SnowyTree4_73
+  - first:
+      213: -8292007945844122542
+    second: SnowyTree4_74
+  - first:
+      213: -7808302762929211621
+    second: SnowyTree4_75
+  - first:
+      213: 1887964797795126045
+    second: SnowyTree4_76
+  - first:
+      213: 4603107973316368586
+    second: SnowyTree4_77
+  - first:
+      213: -8908111282528215277
+    second: SnowyTree4_78
+  - first:
+      213: 1975093676985361837
+    second: SnowyTree4_79
+  - first:
+      213: 7375712887380504170
+    second: SnowyTree4_80
+  - first:
+      213: -9000579325484303465
+    second: SnowyTree4_81
+  - first:
+      213: 8281656736994172986
+    second: SnowyTree4_82
+  - first:
+      213: -8684326362148336748
+    second: SnowyTree4_83
+  - first:
+      213: -6938567485277052045
+    second: SnowyTree4_84
+  - first:
+      213: -2501437864008976889
+    second: SnowyTree4_85
+  - first:
+      213: 8803635685961163998
+    second: SnowyTree4_86
+  - first:
+      213: -9019144030072435128
+    second: SnowyTree4_87
+  - first:
+      213: 2862110419554927827
+    second: SnowyTree4_88
+  - first:
+      213: 5891246412939076436
+    second: SnowyTree4_89
+  - first:
+      213: -8654680489726566709
+    second: SnowyTree4_90
+  - first:
+      213: -162438354119660857
+    second: SnowyTree4_91
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SnowyTree4_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1214
+        width: 508
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77445207e276d3c0800000000000000
+      internalID: -4335151254795434113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_1
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1276
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a924f1dc339db490800000000000000
+      internalID: -7728859496068142680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_2
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1297
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3b160ced75ffa40800000000000000
+      internalID: 5404134692089869295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_3
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1198
+        width: 100
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7744db843060c9f30800000000000000
+      internalID: 4583545131931354231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_4
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 1276
+        width: 138
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 572b864637503eff0800000000000000
+      internalID: -8156781160648075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_5
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 1326
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb8df3b6ee88ada0800000000000000
+      internalID: -5933335387547268107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_6
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 1264
+        width: 137
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343254d26cd3abe60800000000000000
+      internalID: 7978757611212579651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_7
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 1291
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f907fe3eed9e6830800000000000000
+      internalID: 4066361160146291190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_8
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1169
+        width: 109
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a10603f2f719a470800000000000000
+      internalID: 8406276511690523045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_9
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1251
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e459a00b75982420800000000000000
+      internalID: 2605496739958445282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_10
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1240
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fff99046efb0c40800000000000000
+      internalID: 5479753077238005611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb271e6ed0a9fb20800000000000000
+      internalID: 3168740690022050740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_12
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 1163
+        width: 34
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2e9cc92f3f3c740800000000000000
+      internalID: 5171245020489573119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_13
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1214
+        width: 20
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbf7e45e423a1fa40800000000000000
+      internalID: 5400276807055212479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_14
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1206
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458fa90bc90d05d20800000000000000
+      internalID: 3265339101240031316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_15
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 999
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84039271ef5966c10800000000000000
+      internalID: 2046487999229276232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_16
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 972
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d68688c90da989a10800000000000000
+      internalID: 1916451862216206445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_17
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 870
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c8e7ad76640db40800000000000000
+      internalID: 5462943759861713988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_18
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 718
+        width: 41
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71feae856bdb7a380800000000000000
+      internalID: -8959984342756823273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_19
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 755
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5e5bbe5d2a8a420800000000000000
+      internalID: 2641540221119096316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 709
+        width: 7
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28a1ecd9e13f4dc0800000000000000
+      internalID: -3652645892271265745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_21
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 723
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 632c00706955d05b0800000000000000
+      internalID: -5400566275296411082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_22
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 691
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4defa02764eeee3b0800000000000000
+      internalID: -5481181710134870316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_23
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 707
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e98ae08cbdd4370800000000000000
+      internalID: 8308538539854306898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_24
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 691
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9c5508d33a4d420800000000000000
+      internalID: 2653925564969503181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_25
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 689
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0d1697597d348f0800000000000000
+      internalID: -557364891877257031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_26
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 659
+        width: 28
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14344760689e373a0800000000000000
+      internalID: -6668729861362400447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_27
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 660
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43652bc2a0d886f50800000000000000
+      internalID: 6874899906020136500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_28
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 657
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc5b65e727e99350800000000000000
+      internalID: 6024100135123508416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_29
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 663
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d6801da6b8b88370800000000000000
+      internalID: 8325107005921461973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_30
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 666
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58f51e68342df2f0800000000000000
+      internalID: -937553322639493027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_31
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 642
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7a77c39e9a579910800000000000000
+      internalID: 1844042209562163836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_32
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 631
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c03b401e291b680800000000000000
+      internalID: -8741043906605282211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_33
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 633
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e4cdf2228135220800000000000000
+      internalID: 2473347155467456085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 554
+        width: 6
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3cdee2828fbde70800000000000000
+      internalID: 9141172720148267958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_35
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 602
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7919681c5ea66b030800000000000000
+      internalID: 3510110494608757143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_36
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 580
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5355d1b2573a340800000000000000
+      internalID: 4873868049781175753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_37
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 540
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f999b64831e9c4950800000000000000
+      internalID: 6434691774268807583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_38
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 546
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9294b98d7e2110d0800000000000000
+      internalID: -3453928322500357475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_39
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 524
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3b3dc4fe72071bc0800000000000000
+      internalID: -3812575815249609925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_40
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 546
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c5ef92abce20dd0800000000000000
+      internalID: -2521192557061448577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_41
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 503
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af8f759c131ed0e0800000000000000
+      internalID: -2243334550895751264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_42
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 511
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de828e321c5a7bc20800000000000000
+      internalID: 3222226307356567789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_43
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 415
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69bfbc3795508780800000000000000
+      internalID: -8682845973522695825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_44
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 472
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eee2d556e4015660800000000000000
+      internalID: 7372679452311088864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_45
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 427
+        width: 21
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12126c69c06177ea0800000000000000
+      internalID: -5875202945556537055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_46
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 436
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc685d6ee99f575e0800000000000000
+      internalID: -1912348005876005171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_47
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 453
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd451f53afdcc850800000000000000
+      internalID: 6398735063354527158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_48
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 417
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbd866a66c4f4700800000000000000
+      internalID: 526723685187902386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_49
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 385
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b97f0db2ff822d70800000000000000
+      internalID: 9016927676665919929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_50
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 385
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afb33e35f3f426a0800000000000000
+      internalID: -6474782129615814746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_51
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 382
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a05156510f0125c0800000000000000
+      internalID: -4242092875588743001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_52
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 343
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71446cbe9dbc3a150800000000000000
+      internalID: 5882769675099980823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_53
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 323
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8d099bc9db45dd0800000000000000
+      internalID: -2498163412457957160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_54
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 270
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b2fc78fb15ca8dd0800000000000000
+      internalID: -2482955520617680203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_55
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 276
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c675b56fd89255b20800000000000000
+      internalID: 3122447606351615852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_56
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 188
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d51f0eff44b5070800000000000000
+      internalID: 8096140620909862250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_57
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 160
+        width: 51
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0950bf39c08d50850800000000000000
+      internalID: 6342713198755120528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_58
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 192
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43c6dea9a287bc030800000000000000
+      internalID: 3516036058476014644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_59
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 136
+        width: 76
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ef918763e1fbe90800000000000000
+      internalID: -7007849275873165778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_60
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 142
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29a5287a21362050800000000000000
+      internalID: 5775357630623361326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_61
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 178
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75100b21de6033c0800000000000000
+      internalID: -4381880592782846593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_62
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 160
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe79c59615e604b0800000000000000
+      internalID: -5474436411857207557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_63
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e77648becd9ff80800000000000000
+      internalID: -8072177952988103137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_64
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 150
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e01768785aa6b590800000000000000
+      internalID: -7658746819343085340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_65
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 154
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3fba06ac5af2910800000000000000
+      internalID: 1814851463477457866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_66
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 146
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c6d232a86e38460800000000000000
+      internalID: 7242886106711944257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_67
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 156
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58287182573e81430800000000000000
+      internalID: 3754000381736616581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_68
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 142
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e10341edd3105b0800000000000000
+      internalID: -5403970053837152667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_69
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 59
+        width: 155
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c56839148e092290800000000000000
+      internalID: -7914778909605337659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_70
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 132
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5279f90946153c0f0800000000000000
+      internalID: -1097944391783311579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_71
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 134
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ca2346ffd0c7360800000000000000
+      internalID: 7168620097415851062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_72
+      rect:
+        serializedVersion: 2
+        x: 969
+        y: 129
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2648dbb419be01360800000000000000
+      internalID: 7138464418655732834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_73
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 140
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90bb2ea7473669390800000000000000
+      internalID: -7811947151698511095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_74
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 120
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c9e39c4bedcec80800000000000000
+      internalID: -8292007945844122542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_75
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 110
+        width: 19
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1737ecd10653a390800000000000000
+      internalID: -7808302762929211621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_76
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 123
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b45011bf5633a10800000000000000
+      internalID: 1887964797795126045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_77
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 129
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac85a4c305681ef30800000000000000
+      internalID: 4603107973316368586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_78
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 87
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f91495cf7006480800000000000000
+      internalID: -8908111282528215277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_79
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 94
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da525d61c31f86b10800000000000000
+      internalID: 1975093676985361837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_80
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 103
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ee599facbcb5660800000000000000
+      internalID: 7375712887380504170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_81
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 114
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79b78c36ac4871380800000000000000
+      internalID: -9000579325484303465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_82
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 82
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3022489cea5ee270800000000000000
+      internalID: 8281656736994172986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_83
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 75
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b86966f231b7780800000000000000
+      internalID: -8684326362148336748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_84
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 55
+        width: 49
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3736cfd52a145bf90800000000000000
+      internalID: -6938567485277052045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_85
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 87
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7067800148b194dd0800000000000000
+      internalID: -2501437864008976889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_86
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 87
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4eaa1430ccc2a70800000000000000
+      internalID: 8803635685961163998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_87
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 55
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e82754a4095d280800000000000000
+      internalID: -9019144030072435128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_88
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 75
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d40481334248b720800000000000000
+      internalID: 2862110419554927827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_89
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 55
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453278f3669e1c150800000000000000
+      internalID: 5891246412939076436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_90
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 39
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce1855f2f564e780800000000000000
+      internalID: -8654680489726566709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SnowyTree4_91
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 23
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca6cc47d27eebdf0800000000000000
+      internalID: -162438354119660857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      SnowyTree4_0: -4335151254795434113
+      SnowyTree4_1: -7728859496068142680
+      SnowyTree4_10: 5479753077238005611
+      SnowyTree4_11: 3168740690022050740
+      SnowyTree4_12: 5171245020489573119
+      SnowyTree4_13: 5400276807055212479
+      SnowyTree4_14: 3265339101240031316
+      SnowyTree4_15: 2046487999229276232
+      SnowyTree4_16: 1916451862216206445
+      SnowyTree4_17: 5462943759861713988
+      SnowyTree4_18: -8959984342756823273
+      SnowyTree4_19: 2641540221119096316
+      SnowyTree4_2: 5404134692089869295
+      SnowyTree4_20: -3652645892271265745
+      SnowyTree4_21: -5400566275296411082
+      SnowyTree4_22: -5481181710134870316
+      SnowyTree4_23: 8308538539854306898
+      SnowyTree4_24: 2653925564969503181
+      SnowyTree4_25: -557364891877257031
+      SnowyTree4_26: -6668729861362400447
+      SnowyTree4_27: 6874899906020136500
+      SnowyTree4_28: 6024100135123508416
+      SnowyTree4_29: 8325107005921461973
+      SnowyTree4_3: 4583545131931354231
+      SnowyTree4_30: -937553322639493027
+      SnowyTree4_31: 1844042209562163836
+      SnowyTree4_32: -8741043906605282211
+      SnowyTree4_33: 2473347155467456085
+      SnowyTree4_34: 9141172720148267958
+      SnowyTree4_35: 3510110494608757143
+      SnowyTree4_36: 4873868049781175753
+      SnowyTree4_37: 6434691774268807583
+      SnowyTree4_38: -3453928322500357475
+      SnowyTree4_39: -3812575815249609925
+      SnowyTree4_4: -8156781160648075
+      SnowyTree4_40: -2521192557061448577
+      SnowyTree4_41: -2243334550895751264
+      SnowyTree4_42: 3222226307356567789
+      SnowyTree4_43: -8682845973522695825
+      SnowyTree4_44: 7372679452311088864
+      SnowyTree4_45: -5875202945556537055
+      SnowyTree4_46: -1912348005876005171
+      SnowyTree4_47: 6398735063354527158
+      SnowyTree4_48: 526723685187902386
+      SnowyTree4_49: 9016927676665919929
+      SnowyTree4_5: -5933335387547268107
+      SnowyTree4_50: -6474782129615814746
+      SnowyTree4_51: -4242092875588743001
+      SnowyTree4_52: 5882769675099980823
+      SnowyTree4_53: -2498163412457957160
+      SnowyTree4_54: -2482955520617680203
+      SnowyTree4_55: 3122447606351615852
+      SnowyTree4_56: 8096140620909862250
+      SnowyTree4_57: 6342713198755120528
+      SnowyTree4_58: 3516036058476014644
+      SnowyTree4_59: -7007849275873165778
+      SnowyTree4_6: 7978757611212579651
+      SnowyTree4_60: 5775357630623361326
+      SnowyTree4_61: -4381880592782846593
+      SnowyTree4_62: -5474436411857207557
+      SnowyTree4_63: -8072177952988103137
+      SnowyTree4_64: -7658746819343085340
+      SnowyTree4_65: 1814851463477457866
+      SnowyTree4_66: 7242886106711944257
+      SnowyTree4_67: 3754000381736616581
+      SnowyTree4_68: -5403970053837152667
+      SnowyTree4_69: -7914778909605337659
+      SnowyTree4_7: 4066361160146291190
+      SnowyTree4_70: -1097944391783311579
+      SnowyTree4_71: 7168620097415851062
+      SnowyTree4_72: 7138464418655732834
+      SnowyTree4_73: -7811947151698511095
+      SnowyTree4_74: -8292007945844122542
+      SnowyTree4_75: -7808302762929211621
+      SnowyTree4_76: 1887964797795126045
+      SnowyTree4_77: 4603107973316368586
+      SnowyTree4_78: -8908111282528215277
+      SnowyTree4_79: 1975093676985361837
+      SnowyTree4_8: 8406276511690523045
+      SnowyTree4_80: 7375712887380504170
+      SnowyTree4_81: -9000579325484303465
+      SnowyTree4_82: 8281656736994172986
+      SnowyTree4_83: -8684326362148336748
+      SnowyTree4_84: -6938567485277052045
+      SnowyTree4_85: -2501437864008976889
+      SnowyTree4_86: 8803635685961163998
+      SnowyTree4_87: -9019144030072435128
+      SnowyTree4_88: 2862110419554927827
+      SnowyTree4_89: 5891246412939076436
+      SnowyTree4_9: 2605496739958445282
+      SnowyTree4_90: -8654680489726566709
+      SnowyTree4_91: -162438354119660857
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1445 @@
+fileFormatVersion: 2
+guid: e01764a09aa7c0543b9f993d8e155f2e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7992680233171117521
+    second: Piramids_0
+  - first:
+      213: -7884578495971568547
+    second: Piramids_1
+  - first:
+      213: 8904863313167601203
+    second: Piramids_2
+  - first:
+      213: -6014343300977203908
+    second: Piramids_3
+  - first:
+      213: 6105973876942284531
+    second: Piramids_4
+  - first:
+      213: 8514979668263670559
+    second: Piramids_5
+  - first:
+      213: 8791136178912420719
+    second: Piramids_6
+  - first:
+      213: 6531818211809105578
+    second: Piramids_7
+  - first:
+      213: 4991892566948295852
+    second: Piramids_8
+  - first:
+      213: -2948324860184274927
+    second: Piramids_9
+  - first:
+      213: -986225057097606224
+    second: Piramids_10
+  - first:
+      213: 1473202763949846122
+    second: Piramids_11
+  - first:
+      213: -6139746878281539921
+    second: Piramids_12
+  - first:
+      213: 8575972248764389929
+    second: Piramids_13
+  - first:
+      213: -666070560543570139
+    second: Piramids_14
+  - first:
+      213: -5568845513719128410
+    second: Piramids_15
+  - first:
+      213: 1869024610816090847
+    second: Piramids_16
+  - first:
+      213: 7763705397547812879
+    second: Piramids_17
+  - first:
+      213: 6464710940188759582
+    second: Piramids_18
+  - first:
+      213: -1489492746016347121
+    second: Piramids_19
+  - first:
+      213: 4499532811922592670
+    second: Piramids_20
+  - first:
+      213: -5968183070626337079
+    second: Piramids_21
+  - first:
+      213: 1930516775179863901
+    second: Piramids_22
+  - first:
+      213: 6144850669169068560
+    second: Piramids_23
+  - first:
+      213: 2582447136010740454
+    second: Piramids_24
+  - first:
+      213: -5525261401522040425
+    second: Piramids_25
+  - first:
+      213: 4569042925713925999
+    second: Piramids_26
+  - first:
+      213: 5841990462781482730
+    second: Piramids_27
+  - first:
+      213: 5790217545640182849
+    second: Piramids_28
+  - first:
+      213: 8398970638759241260
+    second: Piramids_29
+  - first:
+      213: -5854835216729138733
+    second: Piramids_30
+  - first:
+      213: 2020867267136905037
+    second: Piramids_31
+  - first:
+      213: 262169278749036852
+    second: Piramids_32
+  - first:
+      213: 3081128312459718446
+    second: Piramids_33
+  - first:
+      213: 2745747263866882534
+    second: Piramids_34
+  - first:
+      213: 2124969203913585228
+    second: Piramids_35
+  - first:
+      213: 514514344447381763
+    second: Piramids_36
+  - first:
+      213: 2190412924720103691
+    second: Piramids_37
+  - first:
+      213: -1206422139569688296
+    second: Piramids_38
+  - first:
+      213: -2153282640415388611
+    second: Piramids_39
+  - first:
+      213: 9037154820419689021
+    second: Piramids_40
+  - first:
+      213: -4475425199293770156
+    second: Piramids_41
+  - first:
+      213: 6600215619703653034
+    second: Piramids_42
+  - first:
+      213: 7570135634572881688
+    second: Piramids_43
+  - first:
+      213: 5380225990316429527
+    second: Piramids_44
+  - first:
+      213: -5413932708794468244
+    second: Piramids_45
+  - first:
+      213: 4177493876053810539
+    second: Piramids_46
+  - first:
+      213: 8510547831237479774
+    second: Piramids_47
+  - first:
+      213: -5267797265763467267
+    second: Piramids_48
+  - first:
+      213: 5513353075584064193
+    second: Piramids_49
+  - first:
+      213: -633584502433608837
+    second: Piramids_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Piramids_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1769
+        height: 871
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d563753354bbee60800000000000000
+      internalID: 7992680233171117521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_1
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 852
+        width: 39
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d545ee7d1a9549290800000000000000
+      internalID: -7884578495971568547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_2
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 492
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e43cad00e649b70800000000000000
+      internalID: 8904863313167601203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_3
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 484
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c35e00412a2c88ca0800000000000000
+      internalID: -6014343300977203908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_4
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 442
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6a5f6e3e6ccb450800000000000000
+      internalID: 6105973876942284531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_5
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 321
+        width: 24
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13978cd4e84b2670800000000000000
+      internalID: 8514979668263670559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_6
+      rect:
+        serializedVersion: 2
+        x: 1714
+        y: 338
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63e82cf6c3600a70800000000000000
+      internalID: 8791136178912420719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_7
+      rect:
+        serializedVersion: 2
+        x: 1726
+        y: 338
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa61f4c7e0ea5aa50800000000000000
+      internalID: 6531818211809105578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_8
+      rect:
+        serializedVersion: 2
+        x: 1741
+        y: 344
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4bdd967d3c64540800000000000000
+      internalID: 4991892566948295852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_9
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 334
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118534a19227517d0800000000000000
+      internalID: -2948324860184274927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_10
+      rect:
+        serializedVersion: 2
+        x: 1744
+        y: 313
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb9b1b29893052f0800000000000000
+      internalID: -986225057097606224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_11
+      rect:
+        serializedVersion: 2
+        x: 1748
+        y: 263
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6eaa53cb1ed17410800000000000000
+      internalID: 1473202763949846122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_12
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 259
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae17357ebc3bcaa0800000000000000
+      internalID: -6139746878281539921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_13
+      rect:
+        serializedVersion: 2
+        x: 1756
+        y: 262
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a9533a259f30770800000000000000
+      internalID: 8575972248764389929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_14
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 200
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527847baa54a1c6f0800000000000000
+      internalID: -666070560543570139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 194
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ae5eb1a28c77b2b0800000000000000
+      internalID: -5568845513719128410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_16
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 170
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2e7242bfb10f910800000000000000
+      internalID: 1869024610816090847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_17
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 176
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f08ce99dce83ebb60800000000000000
+      internalID: 7763705397547812879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_18
+      rect:
+        serializedVersion: 2
+        x: 1740
+        y: 166
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16588d395447b950800000000000000
+      internalID: 6464710940188759582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_19
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 167
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0cac2a3d32445be0800000000000000
+      internalID: -1489492746016347121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_20
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 132
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e935cddb04d817e30800000000000000
+      internalID: 4499532811922592670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_21
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 100
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce21d83e11cc2da0800000000000000
+      internalID: -5968183070626337079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_22
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 82
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57478957c29aca10800000000000000
+      internalID: 1930516775179863901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_23
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 80
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ac4a57025e64550800000000000000
+      internalID: 6144850669169068560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_24
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 15
+        width: 66
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e22521ecf1b6d320800000000000000
+      internalID: 2582447136010740454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_25
+      rect:
+        serializedVersion: 2
+        x: 1419
+        y: 37
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7911a1787045253b0800000000000000
+      internalID: -5525261401522040425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_26
+      rect:
+        serializedVersion: 2
+        x: 1709
+        y: 55
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67a0b64550886f30800000000000000
+      internalID: 4569042925713925999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_27
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae66f4baf5be21150800000000000000
+      internalID: 5841990462781482730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_28
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 25
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1440e1c0e2cfa5050800000000000000
+      internalID: 5790217545640182849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_29
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 27
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c262e2adb432f8470800000000000000
+      internalID: 8398970638759241260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_30
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 17
+        width: 43
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9996004627fbea0800000000000000
+      internalID: -5854835216729138733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_31
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 25
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4fd8eb82109b0c10800000000000000
+      internalID: 2020867267136905037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_32
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4315bdae19963a300800000000000000
+      internalID: 262169278749036852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_33
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 19
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f6f8b20ed52ca20800000000000000
+      internalID: 3081128312459718446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_34
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 25
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e949c1c69ada1620800000000000000
+      internalID: 2745747263866882534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_35
+      rect:
+        serializedVersion: 2
+        x: 1127
+        y: 0
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c42f9ed7b386d7d10800000000000000
+      internalID: 2124969203913585228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_36
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 31
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30111acf11ce32700800000000000000
+      internalID: 514514344447381763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_37
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 15
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01cd5123f8e56e10800000000000000
+      internalID: 2190412924720103691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_38
+      rect:
+        serializedVersion: 2
+        x: 1524
+        y: 31
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81138c9b47de14fe0800000000000000
+      internalID: -1206422139569688296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_39
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3c860dd8d00e12e0800000000000000
+      internalID: -2153282640415388611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_40
+      rect:
+        serializedVersion: 2
+        x: 1758
+        y: 23
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a1353ad6c6a6d70800000000000000
+      internalID: 9037154820419689021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_41
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 17
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45653493e7814e1c0800000000000000
+      internalID: -4475425199293770156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_42
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 25
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2cb6df22da89b50800000000000000
+      internalID: 6600215619703653034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_43
+      rect:
+        serializedVersion: 2
+        x: 611
+        y: 21
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f2e3850468e0960800000000000000
+      internalID: 7570135634572881688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_44
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 17
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0922458076aaa40800000000000000
+      internalID: 5380225990316429527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_45
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 17
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68ff66b2e8ddd4b0800000000000000
+      internalID: -5413932708794468244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_46
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 17
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d9e850c8079f930800000000000000
+      internalID: 4177493876053810539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_47
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 17
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d81e4692a8b1670800000000000000
+      internalID: 8510547831237479774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_48
+      rect:
+        serializedVersion: 2
+        x: 1347
+        y: 17
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfff469fb4605e6b0800000000000000
+      internalID: -5267797265763467267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_49
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 7
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cade77496d538c40800000000000000
+      internalID: 5513353075584064193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Piramids_50
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 12
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b804d704e0537f0800000000000000
+      internalID: -633584502433608837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Piramids_0: 7992680233171117521
+      Piramids_1: -7884578495971568547
+      Piramids_10: -986225057097606224
+      Piramids_11: 1473202763949846122
+      Piramids_12: -6139746878281539921
+      Piramids_13: 8575972248764389929
+      Piramids_14: -666070560543570139
+      Piramids_15: -5568845513719128410
+      Piramids_16: 1869024610816090847
+      Piramids_17: 7763705397547812879
+      Piramids_18: 6464710940188759582
+      Piramids_19: -1489492746016347121
+      Piramids_2: 8904863313167601203
+      Piramids_20: 4499532811922592670
+      Piramids_21: -5968183070626337079
+      Piramids_22: 1930516775179863901
+      Piramids_23: 6144850669169068560
+      Piramids_24: 2582447136010740454
+      Piramids_25: -5525261401522040425
+      Piramids_26: 4569042925713925999
+      Piramids_27: 5841990462781482730
+      Piramids_28: 5790217545640182849
+      Piramids_29: 8398970638759241260
+      Piramids_3: -6014343300977203908
+      Piramids_30: -5854835216729138733
+      Piramids_31: 2020867267136905037
+      Piramids_32: 262169278749036852
+      Piramids_33: 3081128312459718446
+      Piramids_34: 2745747263866882534
+      Piramids_35: 2124969203913585228
+      Piramids_36: 514514344447381763
+      Piramids_37: 2190412924720103691
+      Piramids_38: -1206422139569688296
+      Piramids_39: -2153282640415388611
+      Piramids_4: 6105973876942284531
+      Piramids_40: 9037154820419689021
+      Piramids_41: -4475425199293770156
+      Piramids_42: 6600215619703653034
+      Piramids_43: 7570135634572881688
+      Piramids_44: 5380225990316429527
+      Piramids_45: -5413932708794468244
+      Piramids_46: 4177493876053810539
+      Piramids_47: 8510547831237479774
+      Piramids_48: -5267797265763467267
+      Piramids_49: 5513353075584064193
+      Piramids_5: 8514979668263670559
+      Piramids_50: -633584502433608837
+      Piramids_6: 8791136178912420719
+      Piramids_7: 6531818211809105578
+      Piramids_8: 4991892566948295852
+      Piramids_9: -2948324860184274927
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

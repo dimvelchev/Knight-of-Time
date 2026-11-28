@@ -1,0 +1,233 @@
+fileFormatVersion: 2
+guid: a495249b86ecc9945997663141308ef8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6606340810530443602
+    second: settings button_0
+  - first:
+      213: -5738152159449070124
+    second: settings button_1
+  - first:
+      213: -187446107410989825
+    second: settings button_2
+  - first:
+      213: 489608294001274331
+    second: settings button_3
+  - first:
+      213: -58123152865599284
+    second: settings button_4
+  - first:
+      213: -1576663168544549070
+    second: settings button_5
+  - first:
+      213: -6839363377533313100
+    second: settings button_6
+  - first:
+      213: -1174824062868512215
+    second: settings button_7
+  - first:
+      213: -4173991184944826814
+    second: settings button_8
+  - first:
+      213: -7262955514161928931
+    second: settings button_9
+  - first:
+      213: 3954052486941902243
+    second: settings button_10
+  - first:
+      213: -8962138754379318792
+    second: settings button_11
+  - first:
+      213: 2685730640474971381
+    second: settings button_12
+  - first:
+      213: -6058299598075311227
+    second: settings button_13
+  - first:
+      213: 7569862849333980695
+    second: settings button_14
+  - first:
+      213: -6618811665183702078
+    second: settings button_15
+  - first:
+      213: -512568046449922143
+    second: settings button_16
+  - first:
+      213: -4594269991759754744
+    second: settings button_17
+  - first:
+      213: -8341937906657947067
+    second: settings button_18
+  - first:
+      213: -6099652379021277653
+    second: settings button_19
+  - first:
+      213: 7800428296984604333
+    second: settings button_20
+  - first:
+      213: 1829569931355815951
+    second: settings button_21
+  - first:
+      213: 4728379521531280250
+    second: settings button_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: settings button_0
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 139
+        width: 1960
+        height: 456
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25155dc17ff6eab50800000000000000
+      internalID: 6606340810530443602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      settings button_0: 6606340810530443602
+      settings button_1: -5738152159449070124
+      settings button_10: 3954052486941902243
+      settings button_11: -8962138754379318792
+      settings button_12: 2685730640474971381
+      settings button_13: -6058299598075311227
+      settings button_14: 7569862849333980695
+      settings button_15: -6618811665183702078
+      settings button_16: -512568046449922143
+      settings button_17: -4594269991759754744
+      settings button_18: -8341937906657947067
+      settings button_19: -6099652379021277653
+      settings button_2: -187446107410989825
+      settings button_20: 7800428296984604333
+      settings button_21: 1829569931355815951
+      settings button_22: 4728379521531280250
+      settings button_3: 489608294001274331
+      settings button_4: -58123152865599284
+      settings button_5: -1576663168544549070
+      settings button_6: -6839363377533313100
+      settings button_7: -1174824062868512215
+      settings button_8: -4173991184944826814
+      settings button_9: -7262955514161928931
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

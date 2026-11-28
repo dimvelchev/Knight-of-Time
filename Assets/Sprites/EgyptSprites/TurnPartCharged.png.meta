@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 1c89cb8691fbd2c4c97785f311f1f146
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1439650745104607741
+    second: TurnPartCharged_0
+  - first:
+      213: -2272266272402653921
+    second: TurnPartCharged_1
+  - first:
+      213: -6525477292270122505
+    second: TurnPartCharged_2
+  - first:
+      213: 107986449837802475
+    second: TurnPartCharged_3
+  - first:
+      213: -6359897481964684715
+    second: TurnPartCharged_4
+  - first:
+      213: -836496870636277732
+    second: TurnPartCharged_5
+  - first:
+      213: 7483987533009252537
+    second: TurnPartCharged_6
+  - first:
+      213: -546172529332518807
+    second: TurnPartCharged_7
+  - first:
+      213: 4603491709313195033
+    second: TurnPartCharged_8
+  - first:
+      213: 3336161396982160636
+    second: TurnPartCharged_9
+  - first:
+      213: 2603026443826996730
+    second: TurnPartCharged_10
+  - first:
+      213: 651567987466939592
+    second: TurnPartCharged_11
+  - first:
+      213: -7448605921345877720
+    second: TurnPartCharged_12
+  - first:
+      213: 5472872617719669337
+    second: TurnPartCharged_13
+  - first:
+      213: 125858917813432825
+    second: TurnPartCharged_14
+  - first:
+      213: -7422962306324346158
+    second: TurnPartCharged_15
+  - first:
+      213: -5392141794505222143
+    second: TurnPartCharged_16
+  - first:
+      213: 6026616494901049866
+    second: TurnPartCharged_17
+  - first:
+      213: -3306090938257689556
+    second: TurnPartCharged_18
+  - first:
+      213: -1486307465858979119
+    second: TurnPartCharged_19
+  - first:
+      213: 5135257903370125469
+    second: TurnPartCharged_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TurnPartCharged_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1239
+        height: 1207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 306d9616645550ce0800000000000000
+      internalID: -1439650745104607741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_1
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1225
+        width: 112
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1db65e3dd94770e0800000000000000
+      internalID: -2272266272402653921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_2
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 1213
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f98c54e9f8d075a0800000000000000
+      internalID: -6525477292270122505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_3
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 1187
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be3432f9a15af7100800000000000000
+      internalID: 107986449837802475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_4
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1191
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55af793bfea1db7a0800000000000000
+      internalID: -6359897481964684715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1030
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10bff1378a2464f0800000000000000
+      internalID: -836496870636277732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_6
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 1036
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0f77862077cd760800000000000000
+      internalID: 7483987533009252537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_7
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 1067
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9600f037afa9b68f0800000000000000
+      internalID: -546172529332518807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_8
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 602
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91c911cb153e2ef30800000000000000
+      internalID: 4603491709313195033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_9
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 586
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc1e746d1d6c4e20800000000000000
+      internalID: 3336161396982160636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_10
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 280
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5a14d52cecf1420800000000000000
+      internalID: 2603026443826996730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_11
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 85
+        width: 6
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ccabf7e1a5da0900800000000000000
+      internalID: 651567987466939592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_12
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 49
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829ce42016c31a890800000000000000
+      internalID: -7448605921345877720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_13
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 45
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 952a42836ac83fb40800000000000000
+      internalID: 5472872617719669337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_14
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 61
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1b518d4042fb100800000000000000
+      internalID: 125858917813432825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_15
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 45
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da4c666c175cf890800000000000000
+      internalID: -7422962306324346158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_16
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 23
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1089aff4b934b25b0800000000000000
+      internalID: -5392141794505222143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_17
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 37
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a361095c7d2a350800000000000000
+      internalID: 6026616494901049866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_18
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 23
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24330edec76e12d0800000000000000
+      internalID: -3306090938257689556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_19
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 35
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dae67e0c339f5be0800000000000000
+      internalID: -1486307465858979119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TurnPartCharged_20
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 25
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90c468fad9144740800000000000000
+      internalID: 5135257903370125469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TurnPartCharged_0: -1439650745104607741
+      TurnPartCharged_1: -2272266272402653921
+      TurnPartCharged_10: 2603026443826996730
+      TurnPartCharged_11: 651567987466939592
+      TurnPartCharged_12: -7448605921345877720
+      TurnPartCharged_13: 5472872617719669337
+      TurnPartCharged_14: 125858917813432825
+      TurnPartCharged_15: -7422962306324346158
+      TurnPartCharged_16: -5392141794505222143
+      TurnPartCharged_17: 6026616494901049866
+      TurnPartCharged_18: -3306090938257689556
+      TurnPartCharged_19: -1486307465858979119
+      TurnPartCharged_2: -6525477292270122505
+      TurnPartCharged_20: 5135257903370125469
+      TurnPartCharged_3: 107986449837802475
+      TurnPartCharged_4: -6359897481964684715
+      TurnPartCharged_5: -836496870636277732
+      TurnPartCharged_6: 7483987533009252537
+      TurnPartCharged_7: -546172529332518807
+      TurnPartCharged_8: 4603491709313195033
+      TurnPartCharged_9: 3336161396982160636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

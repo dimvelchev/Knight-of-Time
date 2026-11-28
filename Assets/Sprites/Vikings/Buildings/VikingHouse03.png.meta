@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 6aa69afb80588a64a983840414a5ea15
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6146957605674442279
+    second: VikingHouse03_0
+  - first:
+      213: 838256115016241771
+    second: VikingHouse03_1
+  - first:
+      213: 577312064500035110
+    second: VikingHouse03_2
+  - first:
+      213: 3678985727644351065
+    second: VikingHouse03_3
+  - first:
+      213: 8480531016525062965
+    second: VikingHouse03_4
+  - first:
+      213: -830801816987804916
+    second: VikingHouse03_5
+  - first:
+      213: -8637345857411184434
+    second: VikingHouse03_6
+  - first:
+      213: -7031383850637718544
+    second: VikingHouse03_7
+  - first:
+      213: -2948097308122711782
+    second: VikingHouse03_8
+  - first:
+      213: 5396854646550986823
+    second: VikingHouse03_9
+  - first:
+      213: 1487088072938886903
+    second: VikingHouse03_10
+  - first:
+      213: -6697964617483748060
+    second: VikingHouse03_11
+  - first:
+      213: -4655243204063239337
+    second: VikingHouse03_12
+  - first:
+      213: 3999899946539581551
+    second: VikingHouse03_13
+  - first:
+      213: -1441496977237686529
+    second: VikingHouse03_14
+  - first:
+      213: -463984270405760665
+    second: VikingHouse03_15
+  - first:
+      213: -5007212810538558781
+    second: VikingHouse03_16
+  - first:
+      213: -166800063092349268
+    second: VikingHouse03_17
+  - first:
+      213: -4087149425078712780
+    second: VikingHouse03_18
+  - first:
+      213: 1201800495481267907
+    second: VikingHouse03_19
+  - first:
+      213: -8370983377635020091
+    second: VikingHouse03_20
+  - first:
+      213: 6600548352592897746
+    second: VikingHouse03_21
+  - first:
+      213: -1138435793081726413
+    second: VikingHouse03_22
+  - first:
+      213: -8087409100301755221
+    second: VikingHouse03_23
+  - first:
+      213: -748492851594802715
+    second: VikingHouse03_24
+  - first:
+      213: 4256450797349606714
+    second: VikingHouse03_25
+  - first:
+      213: 5475838835208712360
+    second: VikingHouse03_26
+  - first:
+      213: 7731042411973583156
+    second: VikingHouse03_27
+  - first:
+      213: 6596348531969168744
+    second: VikingHouse03_28
+  - first:
+      213: -8019909025478284349
+    second: VikingHouse03_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VikingHouse03_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1346
+        height: 1140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e5c97df516e4550800000000000000
+      internalID: 6146957605674442279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_1
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1109
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62975ece7512ab00800000000000000
+      internalID: 838256115016241771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_2
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1091
+        width: 40
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e62119346030800800000000000000
+      internalID: 577312064500035110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_3
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1091
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a39f5f6026e0330800000000000000
+      internalID: 3678985727644351065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_4
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1072
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533a8aa1706e0b570800000000000000
+      internalID: 8480531016525062965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_5
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 795
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b51b336266874f0800000000000000
+      internalID: -830801816987804916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_6
+      rect:
+        serializedVersion: 2
+        x: 1254
+        y: 781
+        width: 7
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec880de84bbf12880800000000000000
+      internalID: -8637345857411184434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_7
+      rect:
+        serializedVersion: 2
+        x: 1223
+        y: 723
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb025744a18b6e90800000000000000
+      internalID: -7031383850637718544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_8
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 691
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a197f023e114617d0800000000000000
+      internalID: -2948097308122711782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_9
+      rect:
+        serializedVersion: 2
+        x: 1211
+        y: 652
+        width: 101
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740861015ba75ea40800000000000000
+      internalID: 5396854646550986823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_10
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 653
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f61e3139b233a410800000000000000
+      internalID: 1487088072938886903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_11
+      rect:
+        serializedVersion: 2
+        x: 1302
+        y: 627
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42dfeb0faac0c03a0800000000000000
+      internalID: -6697964617483748060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_12
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 585
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75362ce68f0456fb0800000000000000
+      internalID: -4655243204063239337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_13
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 473
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60889a1fcf728730800000000000000
+      internalID: 3999899946539581551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_14
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 284
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff6c2f6f226cefbe0800000000000000
+      internalID: -1441496977237686529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 198
+        width: 5
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769881da3c89f89f0800000000000000
+      internalID: -463984270405760665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_16
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 210
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca50196a7ec28ab0800000000000000
+      internalID: -5007212810538558781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_17
+      rect:
+        serializedVersion: 2
+        x: 1318
+        y: 208
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca62ed2f9386fadf0800000000000000
+      internalID: -166800063092349268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_18
+      rect:
+        serializedVersion: 2
+        x: 1270
+        y: 144
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 436cd36a0478747c0800000000000000
+      internalID: -4087149425078712780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_19
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 91
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6ac08ee27ada010800000000000000
+      internalID: 1201800495481267907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_20
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 73
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c27d5b28fa44db80800000000000000
+      internalID: -8370983377635020091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_21
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 73
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d6e61761cbd99b50800000000000000
+      internalID: 6600548352592897746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_22
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 73
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a06c98da67330f0800000000000000
+      internalID: -1138435793081726413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_23
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 65
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac904fa540c3cf80800000000000000
+      internalID: -8087409100301755221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_24
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 71
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9c5c797b1dc95f0800000000000000
+      internalID: -748492851594802715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_25
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 66
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3593f3d273f11b30800000000000000
+      internalID: 4256450797349606714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_26
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 55
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a077eb88661efb40800000000000000
+      internalID: 5475838835208712360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_27
+      rect:
+        serializedVersion: 2
+        x: 1201
+        y: 52
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4312a25ec1e2a4b60800000000000000
+      internalID: 7731042411973583156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_28
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 63
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86511b67a00fa8b50800000000000000
+      internalID: 6596348531969168744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VikingHouse03_29
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 45
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cbea6d8b3f83b090800000000000000
+      internalID: -8019909025478284349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VikingHouse03_0: 6146957605674442279
+      VikingHouse03_1: 838256115016241771
+      VikingHouse03_10: 1487088072938886903
+      VikingHouse03_11: -6697964617483748060
+      VikingHouse03_12: -4655243204063239337
+      VikingHouse03_13: 3999899946539581551
+      VikingHouse03_14: -1441496977237686529
+      VikingHouse03_15: -463984270405760665
+      VikingHouse03_16: -5007212810538558781
+      VikingHouse03_17: -166800063092349268
+      VikingHouse03_18: -4087149425078712780
+      VikingHouse03_19: 1201800495481267907
+      VikingHouse03_2: 577312064500035110
+      VikingHouse03_20: -8370983377635020091
+      VikingHouse03_21: 6600548352592897746
+      VikingHouse03_22: -1138435793081726413
+      VikingHouse03_23: -8087409100301755221
+      VikingHouse03_24: -748492851594802715
+      VikingHouse03_25: 4256450797349606714
+      VikingHouse03_26: 5475838835208712360
+      VikingHouse03_27: 7731042411973583156
+      VikingHouse03_28: 6596348531969168744
+      VikingHouse03_29: -8019909025478284349
+      VikingHouse03_3: 3678985727644351065
+      VikingHouse03_4: 8480531016525062965
+      VikingHouse03_5: -830801816987804916
+      VikingHouse03_6: -8637345857411184434
+      VikingHouse03_7: -7031383850637718544
+      VikingHouse03_8: -2948097308122711782
+      VikingHouse03_9: 5396854646550986823
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

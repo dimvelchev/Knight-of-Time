@@ -1,0 +1,743 @@
+fileFormatVersion: 2
+guid: a2fd3dcb815c03f44b1e1fa8ebfa015d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3608510768312564994
+    second: slider handle_0
+  - first:
+      213: 4174244148345521446
+    second: slider handle_1
+  - first:
+      213: 5398628153710071520
+    second: slider handle_2
+  - first:
+      213: 3797692241044532569
+    second: slider handle_3
+  - first:
+      213: -1319205782019509738
+    second: slider handle_4
+  - first:
+      213: 831235594661435964
+    second: slider handle_5
+  - first:
+      213: 896275110529581006
+    second: slider handle_6
+  - first:
+      213: 9066707546109381607
+    second: slider handle_7
+  - first:
+      213: -5422394203583761622
+    second: slider handle_8
+  - first:
+      213: 3460036821569207935
+    second: slider handle_9
+  - first:
+      213: 2543369206535080570
+    second: slider handle_10
+  - first:
+      213: 1129141051094731998
+    second: slider handle_11
+  - first:
+      213: 2980434239871768426
+    second: slider handle_12
+  - first:
+      213: -6565981695981806772
+    second: slider handle_13
+  - first:
+      213: -7684403121155492511
+    second: slider handle_14
+  - first:
+      213: 4891873338705381051
+    second: slider handle_15
+  - first:
+      213: 2057258725482295034
+    second: slider handle_16
+  - first:
+      213: -4676101166911644786
+    second: slider handle_17
+  - first:
+      213: 8796479283853779444
+    second: slider handle_18
+  - first:
+      213: -1080720184970018764
+    second: slider handle_19
+  - first:
+      213: -1884544970476125626
+    second: slider handle_20
+  - first:
+      213: -1316695551595196361
+    second: slider handle_21
+  - first:
+      213: 2148019994580453220
+    second: slider handle_22
+  - first:
+      213: -2553303733748448170
+    second: slider handle_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: slider handle_0
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 266
+        width: 466
+        height: 510
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d3171dc61041230800000000000000
+      internalID: 3608510768312564994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_1
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 847
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62543e3dfe4ede930800000000000000
+      internalID: 4174244148345521446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_2
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 863
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eecf40e3b7cbea40800000000000000
+      internalID: 5398628153710071520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_3
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 853
+        width: 51
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d67b1e8fc14b430800000000000000
+      internalID: 3797692241044532569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_4
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 833
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612f519a45d31bde0800000000000000
+      internalID: -1319205782019509738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_5
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 829
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a94788e54298b00800000000000000
+      internalID: 831235594661435964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_6
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 805
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecfb320e675307c00800000000000000
+      internalID: 896275110529581006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_7
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 789
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb0438c97a63dd70800000000000000
+      internalID: 9066707546109381607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_8
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 541
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23b04f6339cfb4b0800000000000000
+      internalID: -5422394203583761622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_9
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 503
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e776b3825840030800000000000000
+      internalID: 3460036821569207935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_10
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 515
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ac03861dcdb4320800000000000000
+      internalID: 2543369206535080570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_11
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 511
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc00d3bdc38baf00800000000000000
+      internalID: 1129141051094731998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_12
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 501
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67d7ff6621ac5920800000000000000
+      internalID: 2980434239871768426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_13
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 503
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4b99418f62f0e4a0800000000000000
+      internalID: -6565981695981806772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_14
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 503
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165bf9433148b5590800000000000000
+      internalID: -7684403121155492511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_15
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 502
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb60dbf12ec63e340800000000000000
+      internalID: 4891873338705381051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_16
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 489
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afee17739e9dc8c10800000000000000
+      internalID: 2057258725482295034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_17
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 493
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b117483c62b1fb0800000000000000
+      internalID: -4676101166911644786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_18
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 413
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f1ef2c8d4f531a70800000000000000
+      internalID: 8796479283853779444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_19
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 195
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4308449b7b28001f0800000000000000
+      internalID: -1080720184970018764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_20
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 209
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64285878550c8d5e0800000000000000
+      internalID: -1884544970476125626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_21
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 191
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 730d4d93f582abde0800000000000000
+      internalID: -1316695551595196361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_22
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 191
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467876bedcc4fcd10800000000000000
+      internalID: 2148019994580453220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: slider handle_23
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 175
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654ce3a38c7d09cd0800000000000000
+      internalID: -2553303733748448170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: da8eedb6326f43543aafc0b19fe3a708
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      slider handle_0: 3608510768312564994
+      slider handle_1: 4174244148345521446
+      slider handle_10: 2543369206535080570
+      slider handle_11: 1129141051094731998
+      slider handle_12: 2980434239871768426
+      slider handle_13: -6565981695981806772
+      slider handle_14: -7684403121155492511
+      slider handle_15: 4891873338705381051
+      slider handle_16: 2057258725482295034
+      slider handle_17: -4676101166911644786
+      slider handle_18: 8796479283853779444
+      slider handle_19: -1080720184970018764
+      slider handle_2: 5398628153710071520
+      slider handle_20: -1884544970476125626
+      slider handle_21: -1316695551595196361
+      slider handle_22: 2148019994580453220
+      slider handle_23: -2553303733748448170
+      slider handle_3: 3797692241044532569
+      slider handle_4: -1319205782019509738
+      slider handle_5: 831235594661435964
+      slider handle_6: 896275110529581006
+      slider handle_7: 9066707546109381607
+      slider handle_8: -5422394203583761622
+      slider handle_9: 3460036821569207935
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

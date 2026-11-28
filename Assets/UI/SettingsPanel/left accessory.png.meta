@@ -1,0 +1,1263 @@
+fileFormatVersion: 2
+guid: 0dc6a4f7fe577e84ea097c73d1e3b9ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3805055030158196875
+    second: left accessory_0
+  - first:
+      213: 5434051657405347304
+    second: left accessory_1
+  - first:
+      213: 2127724845910098826
+    second: left accessory_2
+  - first:
+      213: 8369426516845408041
+    second: left accessory_3
+  - first:
+      213: -2479881461060323663
+    second: left accessory_4
+  - first:
+      213: -302556724895350992
+    second: left accessory_5
+  - first:
+      213: -3172832757044452058
+    second: left accessory_6
+  - first:
+      213: 1863528579760867288
+    second: left accessory_7
+  - first:
+      213: 6314374974517947526
+    second: left accessory_8
+  - first:
+      213: 7327615159907646733
+    second: left accessory_9
+  - first:
+      213: 7086076865070133269
+    second: left accessory_10
+  - first:
+      213: -4831722419673257566
+    second: left accessory_11
+  - first:
+      213: -3558937074268537892
+    second: left accessory_12
+  - first:
+      213: 3277194357208128530
+    second: left accessory_13
+  - first:
+      213: 154074931179702148
+    second: left accessory_14
+  - first:
+      213: -3666497264948747103
+    second: left accessory_15
+  - first:
+      213: -248820655529301004
+    second: left accessory_16
+  - first:
+      213: -7092086466312442160
+    second: left accessory_17
+  - first:
+      213: -4712810903664226550
+    second: left accessory_18
+  - first:
+      213: -4747038017078305023
+    second: left accessory_19
+  - first:
+      213: -4051709874582442641
+    second: left accessory_20
+  - first:
+      213: -289751574687949570
+    second: left accessory_21
+  - first:
+      213: 6433541755964069784
+    second: left accessory_22
+  - first:
+      213: 6275916766709075240
+    second: left accessory_23
+  - first:
+      213: 5786199475494332146
+    second: left accessory_24
+  - first:
+      213: -213609336265486853
+    second: left accessory_25
+  - first:
+      213: 8555003192374246425
+    second: left accessory_26
+  - first:
+      213: 4237203146199355192
+    second: left accessory_27
+  - first:
+      213: 3079857104154580240
+    second: left accessory_28
+  - first:
+      213: -8031208706742961123
+    second: left accessory_29
+  - first:
+      213: -7340728861862570187
+    second: left accessory_30
+  - first:
+      213: -7865422223095989318
+    second: left accessory_31
+  - first:
+      213: -2487525623056503079
+    second: left accessory_32
+  - first:
+      213: 3126008858176337073
+    second: left accessory_33
+  - first:
+      213: 5128184627113161241
+    second: left accessory_34
+  - first:
+      213: -2857288512269151031
+    second: left accessory_35
+  - first:
+      213: 5552255101389586498
+    second: left accessory_36
+  - first:
+      213: 6907867008644010886
+    second: left accessory_37
+  - first:
+      213: 2731902949179511127
+    second: left accessory_38
+  - first:
+      213: -7106616480117044033
+    second: left accessory_39
+  - first:
+      213: -271766047237034299
+    second: left accessory_40
+  - first:
+      213: 6448948247499552966
+    second: left accessory_41
+  - first:
+      213: 4848565659093778723
+    second: left accessory_42
+  - first:
+      213: -6887080587001589191
+    second: left accessory_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: left accessory_0
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 935
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f7b903c9ab13bc0800000000000000
+      internalID: -3805055030158196875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_1
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 975
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e5b4ca0131a96b40800000000000000
+      internalID: 5434051657405347304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_2
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 957
+        width: 55
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a838e346972378d10800000000000000
+      internalID: 2127724845910098826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_3
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 853
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92f2e4ee21d262470800000000000000
+      internalID: 8369426516845408041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_4
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 839
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b63c6c33f0b59dd0800000000000000
+      internalID: -2479881461060323663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_5
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 51
+        width: 748
+        height: 875
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ff430034a1dcbf0800000000000000
+      internalID: -302556724895350992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_6
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 739
+        width: 107
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62564a8fa65d7f3d0800000000000000
+      internalID: -3172832757044452058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_7
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 814
+        width: 19
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d74f61be559cd910800000000000000
+      internalID: 1863528579760867288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_8
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 759
+        width: 51
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c22c6959a21a750800000000000000
+      internalID: 6314374974517947526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_9
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 559
+        width: 203
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0dff012a2be0b560800000000000000
+      internalID: 7327615159907646733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_10
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 754
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5107e997d5dc65260800000000000000
+      internalID: 7086076865070133269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_11
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 750
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9a5121f0642fcb0800000000000000
+      internalID: -4831722419673257566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_12
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 719
+        width: 22
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdb7146469d1c9ec0800000000000000
+      internalID: -3558937074268537892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_13
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 706
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21c1e4197eeea7d20800000000000000
+      internalID: 3277194357208128530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_14
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 693
+        width: 35
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48742c56552632200800000000000000
+      internalID: 154074931179702148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_15
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 737
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4e9c8d92cfd1dc0800000000000000
+      internalID: -3666497264948747103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_16
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 687
+        width: 70
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb656e9ee20c8cf0800000000000000
+      internalID: -248820655529301004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_17
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 734
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de67133fe8d39d90800000000000000
+      internalID: -7092086466312442160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_18
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 739
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0f8181e37bb89eb0800000000000000
+      internalID: -4712810903664226550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_19
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 703
+        width: 39
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10fd5c803122f1eb0800000000000000
+      internalID: -4747038017078305023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_20
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 718
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d2290065f65c7c0800000000000000
+      internalID: -4051709874582442641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_21
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 719
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc5d9d5a789afbf0800000000000000
+      internalID: -289751574687949570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_22
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 727
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89791e30428884950800000000000000
+      internalID: 6433541755964069784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_23
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 679
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82dcc9f4c09881750800000000000000
+      internalID: 6275916766709075240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_24
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 695
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6246034c5bc4050800000000000000
+      internalID: 5786199475494332146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_25
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 697
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd403fb07b190df0800000000000000
+      internalID: -213609336265486853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_26
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 685
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cbccdb31a79b670800000000000000
+      internalID: 8555003192374246425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_27
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 675
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83f4162dfc19dca30800000000000000
+      internalID: 4237203146199355192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_28
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 679
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015d81ce7b9ddba20800000000000000
+      internalID: 3079857104154580240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_29
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 662
+        width: 47
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cbf8d7b3a6b8090800000000000000
+      internalID: -8031208706742961123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_30
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 45
+        width: 726
+        height: 611
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53759343efd702a90800000000000000
+      internalID: -7340728861862570187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_31
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 655
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb76ef292868d290800000000000000
+      internalID: -7865422223095989318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_32
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 567
+        width: 49
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dee80410a88a7dd0800000000000000
+      internalID: -2487525623056503079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_33
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 575
+        width: 15
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b433548e70d16b20800000000000000
+      internalID: 3126008858176337073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_34
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 447
+        width: 53
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 912f2b18fb8fa2740800000000000000
+      internalID: 5128184627113161241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_35
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 495
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c494659c3fd858d0800000000000000
+      internalID: -2857288512269151031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_36
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 439
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2404dacf8929d0d40800000000000000
+      internalID: 5552255101389586498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_37
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 493
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683ddd5e17caddf50800000000000000
+      internalID: 6907867008644010886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_38
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 209
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751dfae024ba9e520800000000000000
+      internalID: 2731902949179511127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_39
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 206
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbccfabb6f9306d90800000000000000
+      internalID: -7106616480117044033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_40
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 64
+        width: 535
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceac6c483e7a3cf0800000000000000
+      internalID: -271766047237034299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_41
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 77
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8b61b53444f7950800000000000000
+      internalID: 6448948247499552966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_42
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 77
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 321417437c0994340800000000000000
+      internalID: 4848565659093778723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: left accessory_43
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 79
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932184802bc2c60a0800000000000000
+      internalID: -6887080587001589191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      left accessory_0: -3805055030158196875
+      left accessory_1: 5434051657405347304
+      left accessory_10: 7086076865070133269
+      left accessory_11: -4831722419673257566
+      left accessory_12: -3558937074268537892
+      left accessory_13: 3277194357208128530
+      left accessory_14: 154074931179702148
+      left accessory_15: -3666497264948747103
+      left accessory_16: -248820655529301004
+      left accessory_17: -7092086466312442160
+      left accessory_18: -4712810903664226550
+      left accessory_19: -4747038017078305023
+      left accessory_2: 2127724845910098826
+      left accessory_20: -4051709874582442641
+      left accessory_21: -289751574687949570
+      left accessory_22: 6433541755964069784
+      left accessory_23: 6275916766709075240
+      left accessory_24: 5786199475494332146
+      left accessory_25: -213609336265486853
+      left accessory_26: 8555003192374246425
+      left accessory_27: 4237203146199355192
+      left accessory_28: 3079857104154580240
+      left accessory_29: -8031208706742961123
+      left accessory_3: 8369426516845408041
+      left accessory_30: -7340728861862570187
+      left accessory_31: -7865422223095989318
+      left accessory_32: -2487525623056503079
+      left accessory_33: 3126008858176337073
+      left accessory_34: 5128184627113161241
+      left accessory_35: -2857288512269151031
+      left accessory_36: 5552255101389586498
+      left accessory_37: 6907867008644010886
+      left accessory_38: 2731902949179511127
+      left accessory_39: -7106616480117044033
+      left accessory_4: -2479881461060323663
+      left accessory_40: -271766047237034299
+      left accessory_41: 6448948247499552966
+      left accessory_42: 4848565659093778723
+      left accessory_43: -6887080587001589191
+      left accessory_5: -302556724895350992
+      left accessory_6: -3172832757044452058
+      left accessory_7: 1863528579760867288
+      left accessory_8: 6314374974517947526
+      left accessory_9: 7327615159907646733
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

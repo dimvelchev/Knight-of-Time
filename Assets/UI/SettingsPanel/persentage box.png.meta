@@ -1,0 +1,1471 @@
+fileFormatVersion: 2
+guid: 4a712b49a4c1d9042b624e20b1bf742a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8197733828417611896
+    second: persentage box_0
+  - first:
+      213: -1855029621061489530
+    second: persentage box_1
+  - first:
+      213: 6156248892886558342
+    second: persentage box_2
+  - first:
+      213: -4896114279977516829
+    second: persentage box_3
+  - first:
+      213: -5950354821559257888
+    second: persentage box_4
+  - first:
+      213: 3695975250817642502
+    second: persentage box_5
+  - first:
+      213: 5507823975457614576
+    second: persentage box_6
+  - first:
+      213: -3488402437965222612
+    second: persentage box_7
+  - first:
+      213: 3910370211805839723
+    second: persentage box_8
+  - first:
+      213: 8542873160495022806
+    second: persentage box_9
+  - first:
+      213: -5518456829905264487
+    second: persentage box_10
+  - first:
+      213: -8539341483230551781
+    second: persentage box_11
+  - first:
+      213: 7957158393533228628
+    second: persentage box_12
+  - first:
+      213: -6963415538001378920
+    second: persentage box_13
+  - first:
+      213: -7945641289915388782
+    second: persentage box_14
+  - first:
+      213: -276653123421327569
+    second: persentage box_15
+  - first:
+      213: 736057886442229155
+    second: persentage box_16
+  - first:
+      213: -5917750369483432888
+    second: persentage box_17
+  - first:
+      213: 7272619678025311812
+    second: persentage box_18
+  - first:
+      213: 4539108133381729034
+    second: persentage box_19
+  - first:
+      213: 345396953715789438
+    second: persentage box_20
+  - first:
+      213: 5026862121889694854
+    second: persentage box_21
+  - first:
+      213: 7818652914104211235
+    second: persentage box_22
+  - first:
+      213: -8941046138450771461
+    second: persentage box_23
+  - first:
+      213: 2133074086572050637
+    second: persentage box_24
+  - first:
+      213: -4455818090662608470
+    second: persentage box_25
+  - first:
+      213: -5686525418829221257
+    second: persentage box_26
+  - first:
+      213: 8469038978741050640
+    second: persentage box_27
+  - first:
+      213: 5885686604617763518
+    second: persentage box_28
+  - first:
+      213: -2082218043419457155
+    second: persentage box_29
+  - first:
+      213: 1183642300840951437
+    second: persentage box_30
+  - first:
+      213: -1032286825018789310
+    second: persentage box_31
+  - first:
+      213: 7493631031914841795
+    second: persentage box_32
+  - first:
+      213: 6266881796689951656
+    second: persentage box_33
+  - first:
+      213: -8531438033355703634
+    second: persentage box_34
+  - first:
+      213: 8283659587663741962
+    second: persentage box_35
+  - first:
+      213: -3823202654114273426
+    second: persentage box_36
+  - first:
+      213: -5551281487814142526
+    second: persentage box_37
+  - first:
+      213: -5210705664408899874
+    second: persentage box_38
+  - first:
+      213: -7842892326887598029
+    second: persentage box_39
+  - first:
+      213: 2779117882296344157
+    second: persentage box_40
+  - first:
+      213: -6864209470514376410
+    second: persentage box_41
+  - first:
+      213: 8783922514899169130
+    second: persentage box_42
+  - first:
+      213: -7969976885759596807
+    second: persentage box_43
+  - first:
+      213: -9103576022199713932
+    second: persentage box_44
+  - first:
+      213: -3429353318207101510
+    second: persentage box_45
+  - first:
+      213: 4362263982250886518
+    second: persentage box_46
+  - first:
+      213: -5226800853078555666
+    second: persentage box_47
+  - first:
+      213: -8973686364037956291
+    second: persentage box_48
+  - first:
+      213: -3275779070031713412
+    second: persentage box_49
+  - first:
+      213: 929027628611365124
+    second: persentage box_50
+  - first:
+      213: -1776895284277403021
+    second: persentage box_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: persentage box_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 9
+        width: 1519
+        height: 945
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878e806cb7334c170800000000000000
+      internalID: 8197733828417611896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_1
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 843
+        width: 135
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c6dc4536c9146e0800000000000000
+      internalID: -1855029621061489530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_2
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 863
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686256930c36f6550800000000000000
+      internalID: 6156248892886558342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_3
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 867
+        width: 38
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0093ac0028d0cb0800000000000000
+      internalID: -4896114279977516829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_4
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 846
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e47d6de0d71c6da0800000000000000
+      internalID: -5950354821559257888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_5
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 831
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600fe9398edba4330800000000000000
+      internalID: 3695975250817642502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_6
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 843
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fae78659b8bf6c40800000000000000
+      internalID: 5507823975457614576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_7
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 846
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2de97b0774b69fc0800000000000000
+      internalID: -3488402437965222612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_8
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 831
+        width: 65
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61c4f65dfc644630800000000000000
+      internalID: 3910370211805839723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_9
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 846
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d2468c90e16e8670800000000000000
+      internalID: 8542873160495022806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_10
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 847
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9902b2150c08a63b0800000000000000
+      internalID: -5518456829905264487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_11
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 845
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1129441a2a2e7980800000000000000
+      internalID: -8539341483230551781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_12
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 807
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 456e01c66618d6e60800000000000000
+      internalID: 7957158393533228628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_13
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 834
+        width: 81
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8910ef1467afc5f90800000000000000
+      internalID: -6963415538001378920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_14
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 843
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29caae938596bb190800000000000000
+      internalID: -7945641289915388782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_15
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 849
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f28743371292cf0800000000000000
+      internalID: -276653123421327569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_16
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 819
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad83877fb0073a00800000000000000
+      internalID: 736057886442229155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_17
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 819
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84cd08d746defdda0800000000000000
+      internalID: -5917750369483432888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_18
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 815
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446e63fa0198de460800000000000000
+      internalID: 7272619678025311812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_19
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 825
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bed4f4cc62efe30800000000000000
+      internalID: 4539108133381729034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_20
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 815
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7e4bbc03b81bc400800000000000000
+      internalID: 345396953715789438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_21
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 815
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6840a16677003c540800000000000000
+      internalID: 5026862121889694854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_22
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 798
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327114f766f618c60800000000000000
+      internalID: 7818652914104211235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_23
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 799
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf18345a8e50be380800000000000000
+      internalID: -8941046138450771461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_24
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 813
+        width: 17
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc8c7b984933a9d10800000000000000
+      internalID: 2133074086572050637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_25
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 809
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa1cb42fd01c922c0800000000000000
+      internalID: -4455818090662608470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_26
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 801
+        width: 27
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772747492476511b0800000000000000
+      internalID: -5686525418829221257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_27
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 827
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d1ccc8412188570800000000000000
+      internalID: 8469038978741050640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_28
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 801
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba448f78c82ea150800000000000000
+      internalID: 5885686604617763518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_29
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 821
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d790319b8b97a13e0800000000000000
+      internalID: -2082218043419457155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_30
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 799
+        width: 15
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e30c2c6642d6010800000000000000
+      internalID: 1183642300840951437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_31
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 814
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24270781a949ca1f0800000000000000
+      internalID: -1032286825018789310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_32
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 783
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6c02778b9bef760800000000000000
+      internalID: 7493631031914841795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_33
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 791
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abf01d6acf68f650800000000000000
+      internalID: 6266881796689951656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_34
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 791
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa73966f4e3a9980800000000000000
+      internalID: -8531438033355703634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_35
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 551
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04c4fa918875f270800000000000000
+      internalID: 8283659587663741962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_36
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 512
+        width: 9
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e672039317141fac0800000000000000
+      internalID: -3823202654114273426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_37
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 531
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5d2a616e2e5f2b0800000000000000
+      internalID: -5551281487814142526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_38
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 534
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edeaac34ecadfa7b0800000000000000
+      internalID: -5210705664408899874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_39
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 513
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3385a3c6bf2782390800000000000000
+      internalID: -7842892326887598029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_40
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 485
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e95335df8619620800000000000000
+      internalID: 2779117882296344157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_41
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 490
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6215e1ecadd6db0a0800000000000000
+      internalID: -6864209470514376410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_42
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 487
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6fee13fcf2c6e970800000000000000
+      internalID: 8783922514899169130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_43
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 447
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6a938cf34f46190800000000000000
+      internalID: -7969976885759596807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_44
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 431
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fb50337d999a180800000000000000
+      internalID: -9103576022199713932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_45
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 445
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab565fa935d7860d0800000000000000
+      internalID: -3429353318207101510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_46
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 391
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6758b86caffd98c30800000000000000
+      internalID: 4362263982250886518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_47
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 337
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee34b80215ca677b0800000000000000
+      internalID: -5226800853078555666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_48
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 257
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d30c9ebcf077380800000000000000
+      internalID: -8973686364037956291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_49
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 171
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ba918aa481a82d0800000000000000
+      internalID: -3275779070031713412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_50
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 169
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40967edb4b194ec00800000000000000
+      internalID: 929027628611365124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: persentage box_51
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 117
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372249147233757e0800000000000000
+      internalID: -1776895284277403021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      persentage box_0: 8197733828417611896
+      persentage box_1: -1855029621061489530
+      persentage box_10: -5518456829905264487
+      persentage box_11: -8539341483230551781
+      persentage box_12: 7957158393533228628
+      persentage box_13: -6963415538001378920
+      persentage box_14: -7945641289915388782
+      persentage box_15: -276653123421327569
+      persentage box_16: 736057886442229155
+      persentage box_17: -5917750369483432888
+      persentage box_18: 7272619678025311812
+      persentage box_19: 4539108133381729034
+      persentage box_2: 6156248892886558342
+      persentage box_20: 345396953715789438
+      persentage box_21: 5026862121889694854
+      persentage box_22: 7818652914104211235
+      persentage box_23: -8941046138450771461
+      persentage box_24: 2133074086572050637
+      persentage box_25: -4455818090662608470
+      persentage box_26: -5686525418829221257
+      persentage box_27: 8469038978741050640
+      persentage box_28: 5885686604617763518
+      persentage box_29: -2082218043419457155
+      persentage box_3: -4896114279977516829
+      persentage box_30: 1183642300840951437
+      persentage box_31: -1032286825018789310
+      persentage box_32: 7493631031914841795
+      persentage box_33: 6266881796689951656
+      persentage box_34: -8531438033355703634
+      persentage box_35: 8283659587663741962
+      persentage box_36: -3823202654114273426
+      persentage box_37: -5551281487814142526
+      persentage box_38: -5210705664408899874
+      persentage box_39: -7842892326887598029
+      persentage box_4: -5950354821559257888
+      persentage box_40: 2779117882296344157
+      persentage box_41: -6864209470514376410
+      persentage box_42: 8783922514899169130
+      persentage box_43: -7969976885759596807
+      persentage box_44: -9103576022199713932
+      persentage box_45: -3429353318207101510
+      persentage box_46: 4362263982250886518
+      persentage box_47: -5226800853078555666
+      persentage box_48: -8973686364037956291
+      persentage box_49: -3275779070031713412
+      persentage box_5: 3695975250817642502
+      persentage box_50: 929027628611365124
+      persentage box_51: -1776895284277403021
+      persentage box_6: 5507823975457614576
+      persentage box_7: -3488402437965222612
+      persentage box_8: 3910370211805839723
+      persentage box_9: 8542873160495022806
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

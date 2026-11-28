@@ -1,0 +1,1107 @@
+fileFormatVersion: 2
+guid: b5ae41feaeb07c94c8d92325011953f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 553452725080636746
+    second: FireDoor_0
+  - first:
+      213: 4870043262753697494
+    second: FireDoor_1
+  - first:
+      213: -8189998815074236386
+    second: FireDoor_2
+  - first:
+      213: -2548828201882347177
+    second: FireDoor_3
+  - first:
+      213: 986953904768551970
+    second: FireDoor_4
+  - first:
+      213: 8870817251020276552
+    second: FireDoor_5
+  - first:
+      213: -8595869095763337763
+    second: FireDoor_6
+  - first:
+      213: -4109735737774871836
+    second: FireDoor_7
+  - first:
+      213: 1546146003382431614
+    second: FireDoor_8
+  - first:
+      213: -1410444773726328843
+    second: FireDoor_9
+  - first:
+      213: -413071472323352172
+    second: FireDoor_10
+  - first:
+      213: 1386747682465566457
+    second: FireDoor_11
+  - first:
+      213: 6342273463178579220
+    second: FireDoor_12
+  - first:
+      213: -3520124747623589571
+    second: FireDoor_13
+  - first:
+      213: -6545304509344767837
+    second: FireDoor_14
+  - first:
+      213: -4535532228691411273
+    second: FireDoor_15
+  - first:
+      213: 6683269200423129472
+    second: FireDoor_16
+  - first:
+      213: -4239751883176021241
+    second: FireDoor_17
+  - first:
+      213: -4903774125791005937
+    second: FireDoor_18
+  - first:
+      213: -8404834857262709945
+    second: FireDoor_19
+  - first:
+      213: 7489973118541679671
+    second: FireDoor_20
+  - first:
+      213: -2668766879093284117
+    second: FireDoor_21
+  - first:
+      213: -3391214559931344784
+    second: FireDoor_22
+  - first:
+      213: 3683264967774171151
+    second: FireDoor_23
+  - first:
+      213: 9181679442965454196
+    second: FireDoor_24
+  - first:
+      213: 4256353744404867433
+    second: FireDoor_25
+  - first:
+      213: -1608069718580639684
+    second: FireDoor_26
+  - first:
+      213: 1749928795084178147
+    second: FireDoor_27
+  - first:
+      213: -4997969413581530630
+    second: FireDoor_28
+  - first:
+      213: 7527131313185432296
+    second: FireDoor_29
+  - first:
+      213: 4599502980493954882
+    second: FireDoor_30
+  - first:
+      213: -2420062178527624376
+    second: FireDoor_31
+  - first:
+      213: 618533657385009738
+    second: FireDoor_32
+  - first:
+      213: 8200719507881466670
+    second: FireDoor_33
+  - first:
+      213: -8285057689746594588
+    second: FireDoor_34
+  - first:
+      213: -1430520735597971364
+    second: FireDoor_35
+  - first:
+      213: 4567851810760257815
+    second: FireDoor_36
+  - first:
+      213: 5607852855347343619
+    second: FireDoor_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FireDoor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 1075
+        height: 1396
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d376632524ea700800000000000000
+      internalID: 553452725080636746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1320
+        width: 50
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dee73d7b8ed59340800000000000000
+      internalID: 4870043262753697494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 1354
+        width: 663
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1841ac5877475e80800000000000000
+      internalID: -8189998815074236386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_3
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 1388
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7591e41314eb0acd0800000000000000
+      internalID: -2548828201882347177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1415
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c0a67e85d52bd00800000000000000
+      internalID: 986953904768551970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_5
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1397
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843887a4a497b1b70800000000000000
+      internalID: 8870817251020276552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_6
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1385
+        width: 41
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddd944ba99655b880800000000000000
+      internalID: -8595869095763337763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_7
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1383
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea633dee1947f6c0800000000000000
+      internalID: -4109735737774871836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_8
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1393
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fef762993057510800000000000000
+      internalID: 1546146003382431614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_9
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1375
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f76cbe73f71d6ce0800000000000000
+      internalID: -1410444773726328843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_10
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1161
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499a1593fa9744af0800000000000000
+      internalID: -413071472323352172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_11
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 1169
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fec47e7ba7be3310800000000000000
+      internalID: 1386747682465566457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_12
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1151
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d4529ac18440850800000000000000
+      internalID: 6342273463178579220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_13
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 1156
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3995d44131062fc0800000000000000
+      internalID: -3520124747623589571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_14
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1131
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a02ebd2a386a25a0800000000000000
+      internalID: -6545304509344767837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 924
+        width: 5
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be3381e77d8e01c0800000000000000
+      internalID: -4535532228691411273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_16
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1077
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0819785adedbfbc50800000000000000
+      internalID: 6683269200423129472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_17
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 923
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703ff7b10206925c0800000000000000
+      internalID: -4239751883176021241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_18
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 900
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f03b975f96b42fbb0800000000000000
+      internalID: -4903774125791005937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_19
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 843
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74309016a370c5b80800000000000000
+      internalID: -8404834857262709945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_20
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 830
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cc6e32edab1f760800000000000000
+      internalID: 7489973118541679671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_21
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 825
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be22157c9a2a6fad0800000000000000
+      internalID: -2668766879093284117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_22
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 699
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078d82e335cffe0d0800000000000000
+      internalID: -3391214559931344784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_23
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 490
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00f1d139f59d1330800000000000000
+      internalID: 3683264967774171151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 387
+        width: 5
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d56778ec0eb6f70800000000000000
+      internalID: 9181679442965454196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_25
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 411
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 969e7aded2b911b30800000000000000
+      internalID: 4256353744404867433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_26
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 419
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3840f16c1dfea9e0800000000000000
+      internalID: -1608069718580639684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_27
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 410
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e24835b7fef84810800000000000000
+      internalID: 1749928795084178147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_28
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 371
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af994397c45a3aab0800000000000000
+      internalID: -4997969413581530630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_29
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 268
+        width: 31
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e223248c0eb57860800000000000000
+      internalID: 7527131313185432296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_30
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 234
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f41bf6797b4df30800000000000000
+      internalID: 4599502980493954882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_31
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 224
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843c08a45463a6ed0800000000000000
+      internalID: -2420062178527624376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_32
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 209
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a428e029519759800800000000000000
+      internalID: 618533657385009738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_33
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 137
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b14e171fecec170800000000000000
+      internalID: 8200719507881466670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_34
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 128
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e429036def850d80800000000000000
+      internalID: -8285057689746594588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_35
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 105
+        width: 125
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c583ade58f4c52ce0800000000000000
+      internalID: -1430520735597971364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_36
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 47
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7117df63505446f30800000000000000
+      internalID: 4567851810760257815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FireDoor_37
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 51
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30173a3d57813dd40800000000000000
+      internalID: 5607852855347343619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FireDoor_0: 553452725080636746
+      FireDoor_1: 4870043262753697494
+      FireDoor_10: -413071472323352172
+      FireDoor_11: 1386747682465566457
+      FireDoor_12: 6342273463178579220
+      FireDoor_13: -3520124747623589571
+      FireDoor_14: -6545304509344767837
+      FireDoor_15: -4535532228691411273
+      FireDoor_16: 6683269200423129472
+      FireDoor_17: -4239751883176021241
+      FireDoor_18: -4903774125791005937
+      FireDoor_19: -8404834857262709945
+      FireDoor_2: -8189998815074236386
+      FireDoor_20: 7489973118541679671
+      FireDoor_21: -2668766879093284117
+      FireDoor_22: -3391214559931344784
+      FireDoor_23: 3683264967774171151
+      FireDoor_24: 9181679442965454196
+      FireDoor_25: 4256353744404867433
+      FireDoor_26: -1608069718580639684
+      FireDoor_27: 1749928795084178147
+      FireDoor_28: -4997969413581530630
+      FireDoor_29: 7527131313185432296
+      FireDoor_3: -2548828201882347177
+      FireDoor_30: 4599502980493954882
+      FireDoor_31: -2420062178527624376
+      FireDoor_32: 618533657385009738
+      FireDoor_33: 8200719507881466670
+      FireDoor_34: -8285057689746594588
+      FireDoor_35: -1430520735597971364
+      FireDoor_36: 4567851810760257815
+      FireDoor_37: 5607852855347343619
+      FireDoor_4: 986953904768551970
+      FireDoor_5: 8870817251020276552
+      FireDoor_6: -8595869095763337763
+      FireDoor_7: -4109735737774871836
+      FireDoor_8: 1546146003382431614
+      FireDoor_9: -1410444773726328843
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

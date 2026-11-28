@@ -1,0 +1,1029 @@
+fileFormatVersion: 2
+guid: f7fbc9d9f5440f243bca785cf018fd26
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5888657587753854086
+    second: pause mini ui_0
+  - first:
+      213: 1494879530007130197
+    second: pause mini ui_1
+  - first:
+      213: 3548824036198921293
+    second: pause mini ui_2
+  - first:
+      213: -471261268336847223
+    second: pause mini ui_3
+  - first:
+      213: -7768220908155825292
+    second: pause mini ui_4
+  - first:
+      213: -7290931936051809134
+    second: pause mini ui_5
+  - first:
+      213: 9220186991779669457
+    second: pause mini ui_6
+  - first:
+      213: -8104154050077933229
+    second: pause mini ui_7
+  - first:
+      213: 6151296551006134145
+    second: pause mini ui_8
+  - first:
+      213: -4957799276788904434
+    second: pause mini ui_9
+  - first:
+      213: 5772164219120952715
+    second: pause mini ui_10
+  - first:
+      213: -813134707029210621
+    second: pause mini ui_11
+  - first:
+      213: -6516720077706201078
+    second: pause mini ui_12
+  - first:
+      213: -5069342785671991937
+    second: pause mini ui_13
+  - first:
+      213: 1049528973458398631
+    second: pause mini ui_14
+  - first:
+      213: 981703635907184273
+    second: pause mini ui_15
+  - first:
+      213: -7525569406864772634
+    second: pause mini ui_16
+  - first:
+      213: 8529314604243283080
+    second: pause mini ui_17
+  - first:
+      213: -7635418916783344908
+    second: pause mini ui_18
+  - first:
+      213: -6583633436793961908
+    second: pause mini ui_19
+  - first:
+      213: 2521975619699149449
+    second: pause mini ui_20
+  - first:
+      213: 4478686498276455853
+    second: pause mini ui_21
+  - first:
+      213: -6342301214630721577
+    second: pause mini ui_22
+  - first:
+      213: 262494880695603376
+    second: pause mini ui_23
+  - first:
+      213: 7890315635113142460
+    second: pause mini ui_24
+  - first:
+      213: 6247536482684799408
+    second: pause mini ui_25
+  - first:
+      213: -836063008187039641
+    second: pause mini ui_26
+  - first:
+      213: 2691458787856862935
+    second: pause mini ui_27
+  - first:
+      213: 5319002810198060143
+    second: pause mini ui_28
+  - first:
+      213: 8790768924405429801
+    second: pause mini ui_29
+  - first:
+      213: 8322989174179034202
+    second: pause mini ui_30
+  - first:
+      213: 5158321194111026038
+    second: pause mini ui_31
+  - first:
+      213: -2944138923679677403
+    second: pause mini ui_32
+  - first:
+      213: 5845339720073618268
+    second: pause mini ui_33
+  - first:
+      213: -655945349580110681
+    second: pause mini ui_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pause mini ui_0
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 186
+        width: 902
+        height: 838
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6842af960e6b8b150800000000000000
+      internalID: 5888657587753854086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_1
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 1084
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550f3182301eeb410800000000000000
+      internalID: 1494879530007130197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_2
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 1106
+        width: 43
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44310098a4ff3130800000000000000
+      internalID: 3548824036198921293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_3
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 1055
+        width: 45
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986d1609f5eb579f0800000000000000
+      internalID: -471261268336847223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_4
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 1077
+        width: 116
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4731c98ed3cb13490800000000000000
+      internalID: -7768220908155825292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 1080
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 294b41e780861da90800000000000000
+      internalID: -7290931936051809134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_6
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 1074
+        width: 65
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d564b7e73fa4ff70800000000000000
+      internalID: 9220186991779669457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_7
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1061
+        width: 265
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351cf0044d2488f80800000000000000
+      internalID: -8104154050077933229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 774
+        width: 109
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f5ec64f9bcd5550800000000000000
+      internalID: 6151296551006134145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_9
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 859
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e0f4743db523bb0800000000000000
+      internalID: -4957799276788904434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_10
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 853
+        width: 19
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b85ace966c8da1050800000000000000
+      internalID: 5772164219120952715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_11
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 313
+        width: 10
+        height: 580
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a8bf8ca4a27b4f0800000000000000
+      internalID: -813134707029210621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_12
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 719
+        width: 125
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a087aabcd95ff85a0800000000000000
+      internalID: -6516720077706201078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_13
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 638
+        width: 35
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7de45f489316a9b0800000000000000
+      internalID: -5069342785671991937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_14
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 679
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7add77c6a0da09e00800000000000000
+      internalID: 1049528973458398631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_15
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 606
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19605fc6146bf9d00800000000000000
+      internalID: 981703635907184273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_16
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 555
+        width: 129
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e137432f7ecf8790800000000000000
+      internalID: -7525569406864772634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_17
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 511
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ce87b31763e5670800000000000000
+      internalID: 8529314604243283080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_18
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 428
+        width: 51
+        height: 78
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f2b4d903fa890690800000000000000
+      internalID: -7635418916783344908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_19
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 359
+        width: 41
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c420384554c32a4a0800000000000000
+      internalID: -6583633436793961908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_20
+      rect:
+        serializedVersion: 2
+        x: 1199
+        y: 331
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a0d50d67bdff220800000000000000
+      internalID: 2521975619699149449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_21
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 309
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da53b1e14ad772e30800000000000000
+      internalID: 4478686498276455853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_22
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 145
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d74863f5ae9bf7a0800000000000000
+      internalID: -6342301214630721577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_23
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 147
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0583704b194a300800000000000000
+      internalID: 262494880695603376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_24
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 146
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb821a4f348008d60800000000000000
+      internalID: 7890315635113142460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_25
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 108
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b988b38455b3b650800000000000000
+      internalID: 6247536482684799408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_26
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 110
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760ca2baf15b564f0800000000000000
+      internalID: -836063008187039641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_27
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 112
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7decfc1f18bf95520800000000000000
+      internalID: 2691458787856862935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_28
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 80
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ce825efd4e0d940800000000000000
+      internalID: 5319002810198060143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_29
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 82
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9267ab1e2c51ff970800000000000000
+      internalID: 8790768924405429801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_30
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 82
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54fc5c8e82318370800000000000000
+      internalID: 8322989174179034202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_31
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 86
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6734b5ccbc9069740800000000000000
+      internalID: 5158321194111026038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_32
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 80
+        width: 54
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5240ca46f315427d0800000000000000
+      internalID: -2944138923679677403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_33
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 72
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5328766181de1150800000000000000
+      internalID: 5845339720073618268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pause mini ui_34
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 39
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a4453e0e2d95e6f0800000000000000
+      internalID: -655945349580110681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 96e39e869519b7941ac76535157f2b23
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pause mini ui_0: 5888657587753854086
+      pause mini ui_1: 1494879530007130197
+      pause mini ui_10: 5772164219120952715
+      pause mini ui_11: -813134707029210621
+      pause mini ui_12: -6516720077706201078
+      pause mini ui_13: -5069342785671991937
+      pause mini ui_14: 1049528973458398631
+      pause mini ui_15: 981703635907184273
+      pause mini ui_16: -7525569406864772634
+      pause mini ui_17: 8529314604243283080
+      pause mini ui_18: -7635418916783344908
+      pause mini ui_19: -6583633436793961908
+      pause mini ui_2: 3548824036198921293
+      pause mini ui_20: 2521975619699149449
+      pause mini ui_21: 4478686498276455853
+      pause mini ui_22: -6342301214630721577
+      pause mini ui_23: 262494880695603376
+      pause mini ui_24: 7890315635113142460
+      pause mini ui_25: 6247536482684799408
+      pause mini ui_26: -836063008187039641
+      pause mini ui_27: 2691458787856862935
+      pause mini ui_28: 5319002810198060143
+      pause mini ui_29: 8790768924405429801
+      pause mini ui_3: -471261268336847223
+      pause mini ui_30: 8322989174179034202
+      pause mini ui_31: 5158321194111026038
+      pause mini ui_32: -2944138923679677403
+      pause mini ui_33: 5845339720073618268
+      pause mini ui_34: -655945349580110681
+      pause mini ui_4: -7768220908155825292
+      pause mini ui_5: -7290931936051809134
+      pause mini ui_6: 9220186991779669457
+      pause mini ui_7: -8104154050077933229
+      pause mini ui_8: 6151296551006134145
+      pause mini ui_9: -4957799276788904434
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

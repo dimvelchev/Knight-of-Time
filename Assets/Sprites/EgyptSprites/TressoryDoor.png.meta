@@ -1,0 +1,1055 @@
+fileFormatVersion: 2
+guid: 4b7082680d256df4ba02d7561bf8b511
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5336605837857522784
+    second: TressoryDoor_0
+  - first:
+      213: 1330434446125831234
+    second: TressoryDoor_1
+  - first:
+      213: 2943467951719705298
+    second: TressoryDoor_2
+  - first:
+      213: -980491713750949913
+    second: TressoryDoor_3
+  - first:
+      213: 8495019236503912739
+    second: TressoryDoor_4
+  - first:
+      213: -918506850235966531
+    second: TressoryDoor_5
+  - first:
+      213: 3754873568992841372
+    second: TressoryDoor_6
+  - first:
+      213: 7130030956758538226
+    second: TressoryDoor_7
+  - first:
+      213: -4146315196296672002
+    second: TressoryDoor_8
+  - first:
+      213: -7417486351882033668
+    second: TressoryDoor_9
+  - first:
+      213: 55213533438874333
+    second: TressoryDoor_10
+  - first:
+      213: -1400541894513193328
+    second: TressoryDoor_11
+  - first:
+      213: -8124060359583088187
+    second: TressoryDoor_12
+  - first:
+      213: -7735530548458044844
+    second: TressoryDoor_13
+  - first:
+      213: 975041743865766940
+    second: TressoryDoor_14
+  - first:
+      213: -7245230629691113249
+    second: TressoryDoor_15
+  - first:
+      213: -7803479534821240484
+    second: TressoryDoor_16
+  - first:
+      213: 1549732790588774629
+    second: TressoryDoor_17
+  - first:
+      213: -4897706701181351186
+    second: TressoryDoor_18
+  - first:
+      213: 2871807685830049548
+    second: TressoryDoor_19
+  - first:
+      213: 6384962833220454490
+    second: TressoryDoor_20
+  - first:
+      213: -26728654548795304
+    second: TressoryDoor_21
+  - first:
+      213: 7290033240782637648
+    second: TressoryDoor_22
+  - first:
+      213: -1865848345166283287
+    second: TressoryDoor_23
+  - first:
+      213: 643056959030974550
+    second: TressoryDoor_24
+  - first:
+      213: 517939294469113586
+    second: TressoryDoor_25
+  - first:
+      213: -811830533778111277
+    second: TressoryDoor_26
+  - first:
+      213: 8235533721223336688
+    second: TressoryDoor_27
+  - first:
+      213: 943200540742233342
+    second: TressoryDoor_28
+  - first:
+      213: 5104444608348635187
+    second: TressoryDoor_29
+  - first:
+      213: -6418052453520365126
+    second: TressoryDoor_30
+  - first:
+      213: -2795594148512608460
+    second: TressoryDoor_31
+  - first:
+      213: 5858363528100768412
+    second: TressoryDoor_32
+  - first:
+      213: 1097220485202602024
+    second: TressoryDoor_33
+  - first:
+      213: 691299788995761293
+    second: TressoryDoor_34
+  - first:
+      213: -3647463127432765433
+    second: TressoryDoor_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TressoryDoor_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1073
+        height: 1432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06406c72cbe6f0a40800000000000000
+      internalID: 5336605837857522784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_1
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 1425
+        width: 84
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244164e6417a67210800000000000000
+      internalID: 1330434446125831234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1246
+        width: 125
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2daeff5c18c49d820800000000000000
+      internalID: 2943467951719705298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_3
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 1184
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef19a03bf79462f0800000000000000
+      internalID: -980491713750949913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_4
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 1145
+        width: 72
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3210defacfe54e570800000000000000
+      internalID: 8495019236503912739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_5
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1116
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb1cebd2eec043f0800000000000000
+      internalID: -918506850235966531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1072
+        width: 7
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9e4258ed9dfb1430800000000000000
+      internalID: 3754873568992841372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_7
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 1069
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7912fe065f2f260800000000000000
+      internalID: 7130030956758538226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 1069
+        width: 79
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcceed0c445576c0800000000000000
+      internalID: -4146315196296672002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 880
+        width: 115
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf563c5667bcf0990800000000000000
+      internalID: -7417486351882033668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_10
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 907
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd21b678a6824c000800000000000000
+      internalID: 55213533438874333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_11
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 807
+        width: 31
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e0d7c3196409ce0800000000000000
+      internalID: -1400541894513193328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_12
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 850
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c1c735652a814f80800000000000000
+      internalID: -8124060359583088187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_13
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 823
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452c9f563ffd5a490800000000000000
+      internalID: -7735530548458044844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_14
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 659
+        width: 30
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14eb40dc4b088d00800000000000000
+      internalID: 975041743865766940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_15
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 679
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd04b711125c37b90800000000000000
+      internalID: -7245230629691113249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_16
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 618
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5113fa25b874b390800000000000000
+      internalID: -7803479534821240484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_17
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 596
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e891df13c1c18510800000000000000
+      internalID: 1549732790588774629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_18
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 568
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea090654b9d70cb0800000000000000
+      internalID: -4897706701181351186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_19
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 568
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0ff221ffd5bad720800000000000000
+      internalID: 2871807685830049548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_20
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 552
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a584d2a2ed1fb9850800000000000000
+      internalID: 6384962833220454490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 506
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8508b482e6a01aff0800000000000000
+      internalID: -26728654548795304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_22
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 377
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a83a5bb966b2560800000000000000
+      internalID: 7290033240782637648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_23
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 395
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9edfc95d0dc2b16e0800000000000000
+      internalID: -1865848345166283287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_24
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 398
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658526da5e89ce800800000000000000
+      internalID: 643056959030974550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_25
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 355
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f64c0e4b07103700800000000000000
+      internalID: 517939294469113586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_26
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 356
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d407584e6ccbb4f0800000000000000
+      internalID: -811830533778111277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_27
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 345
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f29445294e7a4270800000000000000
+      internalID: 8235533721223336688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 270
+        width: 54
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efca5eef4ebe61d00800000000000000
+      internalID: 943200540742233342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_29
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 278
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3304748a351a6d640800000000000000
+      internalID: 5104444608348635187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_30
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 210
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9281e3c4f7ee6a0800000000000000
+      internalID: -6418052453520365126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_31
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 165
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fceb10fed0439d0800000000000000
+      internalID: -2795594148512608460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_32
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9aec8107961d4150800000000000000
+      internalID: 5858363528100768412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_33
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 81
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82868ccc73c1a3f00800000000000000
+      internalID: 1097220485202602024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_34
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 33
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d841564de7df79900800000000000000
+      internalID: 691299788995761293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TressoryDoor_35
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 700e8065c9b916dc0800000000000000
+      internalID: -3647463127432765433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TressoryDoor_0: 5336605837857522784
+      TressoryDoor_1: 1330434446125831234
+      TressoryDoor_10: 55213533438874333
+      TressoryDoor_11: -1400541894513193328
+      TressoryDoor_12: -8124060359583088187
+      TressoryDoor_13: -7735530548458044844
+      TressoryDoor_14: 975041743865766940
+      TressoryDoor_15: -7245230629691113249
+      TressoryDoor_16: -7803479534821240484
+      TressoryDoor_17: 1549732790588774629
+      TressoryDoor_18: -4897706701181351186
+      TressoryDoor_19: 2871807685830049548
+      TressoryDoor_2: 2943467951719705298
+      TressoryDoor_20: 6384962833220454490
+      TressoryDoor_21: -26728654548795304
+      TressoryDoor_22: 7290033240782637648
+      TressoryDoor_23: -1865848345166283287
+      TressoryDoor_24: 643056959030974550
+      TressoryDoor_25: 517939294469113586
+      TressoryDoor_26: -811830533778111277
+      TressoryDoor_27: 8235533721223336688
+      TressoryDoor_28: 943200540742233342
+      TressoryDoor_29: 5104444608348635187
+      TressoryDoor_3: -980491713750949913
+      TressoryDoor_30: -6418052453520365126
+      TressoryDoor_31: -2795594148512608460
+      TressoryDoor_32: 5858363528100768412
+      TressoryDoor_33: 1097220485202602024
+      TressoryDoor_34: 691299788995761293
+      TressoryDoor_35: -3647463127432765433
+      TressoryDoor_4: 8495019236503912739
+      TressoryDoor_5: -918506850235966531
+      TressoryDoor_6: 3754873568992841372
+      TressoryDoor_7: 7130030956758538226
+      TressoryDoor_8: -4146315196296672002
+      TressoryDoor_9: -7417486351882033668
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

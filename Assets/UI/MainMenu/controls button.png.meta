@@ -1,0 +1,494 @@
+fileFormatVersion: 2
+guid: 833b9cf6cbb288b4d9a6039d06feb628
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7090805329046273154
+    second: controls button_0
+  - first:
+      213: -2649509213404310915
+    second: controls button_1
+  - first:
+      213: -6301678380221126422
+    second: controls button_2
+  - first:
+      213: 3397652843760230184
+    second: controls button_3
+  - first:
+      213: -5578095614394960352
+    second: controls button_4
+  - first:
+      213: 919119418964808098
+    second: controls button_5
+  - first:
+      213: 2199936023347450575
+    second: controls button_6
+  - first:
+      213: -1112208528006332332
+    second: controls button_7
+  - first:
+      213: 7354456591185891194
+    second: controls button_8
+  - first:
+      213: -971236240371258971
+    second: controls button_9
+  - first:
+      213: 152617024990378964
+    second: controls button_10
+  - first:
+      213: -4635164596780651568
+    second: controls button_11
+  - first:
+      213: 345910529498260810
+    second: controls button_12
+  - first:
+      213: 5359396509167324075
+    second: controls button_13
+  - first:
+      213: -1094961062709516686
+    second: controls button_14
+  - first:
+      213: -7679825324861141013
+    second: controls button_15
+  - first:
+      213: 4781652855384755884
+    second: controls button_16
+  - first:
+      213: 3806009579011526089
+    second: controls button_17
+  - first:
+      213: -5874725741339197234
+    second: controls button_18
+  - first:
+      213: -6202714696255781884
+    second: controls button_19
+  - first:
+      213: 5871877152013574583
+    second: controls button_20
+  - first:
+      213: -2120122874211314123
+    second: controls button_21
+  - first:
+      213: -1140963997821705557
+    second: controls button_22
+  - first:
+      213: 5013031275124415467
+    second: controls button_23
+  - first:
+      213: 3087394585467247498
+    second: controls button_24
+  - first:
+      213: -1962590091413268467
+    second: controls button_25
+  - first:
+      213: 1024355796276416721
+    second: controls button_26
+  - first:
+      213: -2774465310784682308
+    second: controls button_27
+  - first:
+      213: -2614746633073184412
+    second: controls button_28
+  - first:
+      213: -3448137177866103267
+    second: controls button_29
+  - first:
+      213: -3736636427911590497
+    second: controls button_30
+  - first:
+      213: 64078481043925508
+    second: controls button_31
+  - first:
+      213: 544866194636591425
+    second: controls button_32
+  - first:
+      213: 6714287197582577024
+    second: controls button_33
+  - first:
+      213: -931552191711092023
+    second: controls button_34
+  - first:
+      213: 344751553444797484
+    second: controls button_35
+  - first:
+      213: 4868103055008757336
+    second: controls button_36
+  - first:
+      213: -4774454218309312989
+    second: controls button_37
+  - first:
+      213: -8005926747138843172
+    second: controls button_38
+  - first:
+      213: -359020630838387969
+    second: controls button_39
+  - first:
+      213: 6948312806402358469
+    second: controls button_40
+  - first:
+      213: -3449583861853182355
+    second: controls button_41
+  - first:
+      213: -6287732402785709134
+    second: controls button_42
+  - first:
+      213: -552730029976190290
+    second: controls button_43
+  - first:
+      213: 7264757484139459157
+    second: controls button_44
+  - first:
+      213: -8964234844479846198
+    second: controls button_45
+  - first:
+      213: -551478335264885954
+    second: controls button_46
+  - first:
+      213: 5547393682330116858
+    second: controls button_47
+  - first:
+      213: -3705208134479210916
+    second: controls button_48
+  - first:
+      213: 6301760772071742684
+    second: controls button_49
+  - first:
+      213: -7570132825364685563
+    second: controls button_50
+  - first:
+      213: 6819030905372876447
+    second: controls button_51
+  - first:
+      213: 7107536085013041439
+    second: controls button_52
+  - first:
+      213: -1238898515175883071
+    second: controls button_53
+  - first:
+      213: -6858146034133021074
+    second: controls button_54
+  - first:
+      213: -6760085269290778702
+    second: controls button_55
+  - first:
+      213: -4324634001594087633
+    second: controls button_56
+  - first:
+      213: 3059415623419297276
+    second: controls button_57
+  - first:
+      213: 6808236121268750629
+    second: controls button_58
+  - first:
+      213: -8593144901666702419
+    second: controls button_59
+  - first:
+      213: 7262889980517711930
+    second: controls button_60
+  - first:
+      213: 1981656651642810769
+    second: controls button_61
+  - first:
+      213: -669370967708406610
+    second: controls button_62
+  - first:
+      213: -396143788839780176
+    second: controls button_63
+  - first:
+      213: -8094088721765606662
+    second: controls button_64
+  - first:
+      213: -1863790538547063863
+    second: controls button_65
+  - first:
+      213: -4073307946053905857
+    second: controls button_66
+  - first:
+      213: -7040191382319742494
+    second: controls button_67
+  - first:
+      213: -4944022871265531674
+    second: controls button_68
+  - first:
+      213: -5454940399786115791
+    second: controls button_69
+  - first:
+      213: 6882009797763745882
+    second: controls button_70
+  - first:
+      213: -5720201799265426324
+    second: controls button_71
+  - first:
+      213: 7697764631131387157
+    second: controls button_72
+  - first:
+      213: -8935442917284713156
+    second: controls button_73
+  - first:
+      213: -1607294305046583462
+    second: controls button_74
+  - first:
+      213: -4712701321830528688
+    second: controls button_75
+  - first:
+      213: -4020092284201219264
+    second: controls button_76
+  - first:
+      213: -8762954905288944184
+    second: controls button_77
+  - first:
+      213: 3202868282031705207
+    second: controls button_78
+  - first:
+      213: -2692946115648417589
+    second: controls button_79
+  - first:
+      213: 4668685310482379043
+    second: controls button_80
+  - first:
+      213: 1863974177179878544
+    second: controls button_81
+  - first:
+      213: -2953935385085794659
+    second: controls button_82
+  - first:
+      213: -813191509011591011
+    second: controls button_83
+  - first:
+      213: 4002601075078548078
+    second: controls button_84
+  - first:
+      213: 8452648952133927524
+    second: controls button_85
+  - first:
+      213: -7009461450968318985
+    second: controls button_86
+  - first:
+      213: -9150660157116643392
+    second: controls button_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 111, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: controls button_0
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 140
+        width: 1987
+        height: 458
+      alignment: 9
+      pivot: {x: 0.52403957, y: 0.52904874}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cff39c0e9976260800000000000000
+      internalID: 7090805329046273154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      controls button_0: 7090805329046273154
+      controls button_1: -2649509213404310915
+      controls button_10: 152617024990378964
+      controls button_11: -4635164596780651568
+      controls button_12: 345910529498260810
+      controls button_13: 5359396509167324075
+      controls button_14: -1094961062709516686
+      controls button_15: -7679825324861141013
+      controls button_16: 4781652855384755884
+      controls button_17: 3806009579011526089
+      controls button_18: -5874725741339197234
+      controls button_19: -6202714696255781884
+      controls button_2: -6301678380221126422
+      controls button_20: 5871877152013574583
+      controls button_21: -2120122874211314123
+      controls button_22: -1140963997821705557
+      controls button_23: 5013031275124415467
+      controls button_24: 3087394585467247498
+      controls button_25: -1962590091413268467
+      controls button_26: 1024355796276416721
+      controls button_27: -2774465310784682308
+      controls button_28: -2614746633073184412
+      controls button_29: -3448137177866103267
+      controls button_3: 3397652843760230184
+      controls button_30: -3736636427911590497
+      controls button_31: 64078481043925508
+      controls button_32: 544866194636591425
+      controls button_33: 6714287197582577024
+      controls button_34: -931552191711092023
+      controls button_35: 344751553444797484
+      controls button_36: 4868103055008757336
+      controls button_37: -4774454218309312989
+      controls button_38: -8005926747138843172
+      controls button_39: -359020630838387969
+      controls button_4: -5578095614394960352
+      controls button_40: 6948312806402358469
+      controls button_41: -3449583861853182355
+      controls button_42: -6287732402785709134
+      controls button_43: -552730029976190290
+      controls button_44: 7264757484139459157
+      controls button_45: -8964234844479846198
+      controls button_46: -551478335264885954
+      controls button_47: 5547393682330116858
+      controls button_48: -3705208134479210916
+      controls button_49: 6301760772071742684
+      controls button_5: 919119418964808098
+      controls button_50: -7570132825364685563
+      controls button_51: 6819030905372876447
+      controls button_52: 7107536085013041439
+      controls button_53: -1238898515175883071
+      controls button_54: -6858146034133021074
+      controls button_55: -6760085269290778702
+      controls button_56: -4324634001594087633
+      controls button_57: 3059415623419297276
+      controls button_58: 6808236121268750629
+      controls button_59: -8593144901666702419
+      controls button_6: 2199936023347450575
+      controls button_60: 7262889980517711930
+      controls button_61: 1981656651642810769
+      controls button_62: -669370967708406610
+      controls button_63: -396143788839780176
+      controls button_64: -8094088721765606662
+      controls button_65: -1863790538547063863
+      controls button_66: -4073307946053905857
+      controls button_67: -7040191382319742494
+      controls button_68: -4944022871265531674
+      controls button_69: -5454940399786115791
+      controls button_7: -1112208528006332332
+      controls button_70: 6882009797763745882
+      controls button_71: -5720201799265426324
+      controls button_72: 7697764631131387157
+      controls button_73: -8935442917284713156
+      controls button_74: -1607294305046583462
+      controls button_75: -4712701321830528688
+      controls button_76: -4020092284201219264
+      controls button_77: -8762954905288944184
+      controls button_78: 3202868282031705207
+      controls button_79: -2692946115648417589
+      controls button_8: 7354456591185891194
+      controls button_80: 4668685310482379043
+      controls button_81: 1863974177179878544
+      controls button_82: -2953935385085794659
+      controls button_83: -813191509011591011
+      controls button_84: 4002601075078548078
+      controls button_85: 8452648952133927524
+      controls button_86: -7009461450968318985
+      controls button_87: -9150660157116643392
+      controls button_88: 248112074
+      controls button_9: -971236240371258971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

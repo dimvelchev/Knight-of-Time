@@ -1,0 +1,340 @@
+
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+#if ENABLE_INPUT_SYSTEM
+using UnityEngine.InputSystem;
+#endif
+
+[RequireComponent(typeof(Rigidbody2D))]
+public class KnightController : MonoBehaviour
+{
+    [Header("Movement")]
+    public float moveSpeed = 1f;
+
+    [Header("Attack")]
+    public float hitDelay = 0.17f;
+    public float attackCooldown = 0.5f;
+    public float attackRange = 0.6f;
+    public Vector2 hitOffset = new Vector2(0.6f, 0.6f);
+    public int damage = 1;
+    public LayerMask enemyLayers;
+
+    [Header("Interact")]
+    public float interactRange = 1f;
+
+    Rigidbody2D rb;
+    Animator anim;
+    SpriteRenderer sr;
+
+    Vector2 input;
+    Vector2 facingDirection = Vector2.right;
+    Vector2 attackDirection = Vector2.right;
+
+    bool attacking;
+    bool dead;
+    bool canControl = true;
+
+    public bool IsDead => dead;
+
+    public bool CanControl
+    {
+        get => canControl && !dead;
+        set
+        {
+            canControl = value;
+
+            if (!value)
+                StopMovement();
+        }
+    }
+
+    void Awake()
+    {
+        rb = GetComponent<Rigidbody2D>();
+        anim = GetComponent<Animator>();
+        sr = GetComponent<SpriteRenderer>();
+
+        rb.gravityScale = 0f;
+        rb.freezeRotation = true;
+    }
+
+    void Update()
+    {
+        input = Vector2.zero;
+
+        if (CanControl)
+        {
+            input = ReadMove();
+
+            if (input != Vector2.zero)
+            {
+                UpdateFacingDirection();
+            }
+
+            if (AttackPressed() && !attacking)
+            {
+                StartCoroutine(Attack());
+            }
+
+            if (InteractPressed() && !attacking)
+            {
+                Interact();
+            }
+        }
+
+        if (anim != null)
+            anim.SetFloat("Speed", input.sqrMagnitude);
+    }
+
+    void FixedUpdate()
+    {
+        rb.linearVelocity =
+            !CanControl
+            ? Vector2.zero
+            : input * moveSpeed;
+    }
+
+    void UpdateFacingDirection()
+    {
+        if (Mathf.Abs(input.x) >= Mathf.Abs(input.y))
+        {
+            facingDirection = input.x > 0
+                ? Vector2.right
+                : Vector2.left;
+
+            if (sr != null)
+                sr.flipX = input.x < 0;
+        }
+        else
+        {
+            facingDirection = input.y > 0
+                ? Vector2.up
+                : Vector2.down;
+        }
+    }
+
+    // ---------- Movement Input ----------
+
+    Vector2 ReadMove()
+    {
+        Vector2 v = Vector2.zero;
+
+#if ENABLE_INPUT_SYSTEM
+        var kb = Keyboard.current;
+
+        if (kb == null)
+            return v;
+
+        if (kb.wKey.isPressed ||
+            kb.upArrowKey.isPressed)
+            v.y += 1;
+
+        if (kb.sKey.isPressed ||
+            kb.downArrowKey.isPressed)
+            v.y -= 1;
+
+        if (kb.dKey.isPressed ||
+            kb.rightArrowKey.isPressed)
+            v.x += 1;
+
+        if (kb.aKey.isPressed ||
+            kb.leftArrowKey.isPressed)
+            v.x -= 1;
+#else
+        if (Input.GetKey(KeyCode.W) ||
+            Input.GetKey(KeyCode.UpArrow))
+            v.y += 1;
+
+        if (Input.GetKey(KeyCode.S) ||
+            Input.GetKey(KeyCode.DownArrow))
+            v.y -= 1;
+
+        if (Input.GetKey(KeyCode.D) ||
+            Input.GetKey(KeyCode.RightArrow))
+            v.x += 1;
+
+        if (Input.GetKey(KeyCode.A) ||
+            Input.GetKey(KeyCode.LeftArrow))
+            v.x -= 1;
+#endif
+
+        return v.normalized;
+    }
+
+    bool AttackPressed()
+    {
+#if ENABLE_INPUT_SYSTEM
+        return Keyboard.current != null &&
+            Keyboard.current.spaceKey.wasPressedThisFrame;
+#else
+        return Input.GetKeyDown(KeyCode.Space);
+#endif
+    }
+
+    bool InteractPressed()
+    {
+#if ENABLE_INPUT_SYSTEM
+        return Keyboard.current != null &&
+            Keyboard.current.eKey.wasPressedThisFrame;
+#else
+        return Input.GetKeyDown(KeyCode.E);
+#endif
+    }
+
+    // ---------- Attack ----------
+
+    IEnumerator Attack()
+    {
+        attacking = true;
+        attackDirection = facingDirection;
+
+        if (anim != null)
+            anim.SetTrigger("Attack");
+
+        yield return new WaitForSeconds(hitDelay);
+
+        if (CanControl)
+        {
+            Collider2D[] hits =
+                Physics2D.OverlapCircleAll(
+                    HitPoint(),
+                    attackRange,
+                    enemyLayers
+                );
+
+            HashSet<GameObject> damagedEnemies =
+                new HashSet<GameObject>();
+
+            foreach (Collider2D hit in hits)
+            {
+                GameObject enemy =
+                    hit.attachedRigidbody != null
+                    ? hit.attachedRigidbody.gameObject
+                    : hit.gameObject;
+
+                if (enemy == gameObject)
+                    continue;
+
+                if (damagedEnemies.Add(enemy))
+                {
+                    enemy.SendMessage(
+                        "TakeDamage",
+                        damage,
+                        SendMessageOptions.DontRequireReceiver
+                    );
+                }
+            }
+        }
+
+        yield return new WaitForSeconds(
+            Mathf.Max(0f, attackCooldown - hitDelay)
+        );
+
+        attacking = false;
+    }
+
+    Vector2 HitPoint()
+    {
+        Vector2 direction = attacking
+            ? attackDirection
+            : facingDirection;
+
+        Vector2 offset = new Vector2(
+            direction.x * Mathf.Abs(hitOffset.x),
+            direction.y * Mathf.Abs(hitOffset.y)
+        );
+
+        return (Vector2)transform.position + offset;
+    }
+
+    // ---------- Interaction ----------
+
+    void Interact()
+    {
+        IInteractable nearest = null;
+        float best = float.MaxValue;
+
+        foreach (var col in Physics2D.OverlapCircleAll(
+            transform.position,
+            interactRange))
+        {
+            var target = col.GetComponent<IInteractable>();
+
+            if (target == null)
+                continue;
+
+            float d = Vector2.Distance(
+                transform.position,
+                col.transform.position
+            );
+
+            if (d < best)
+            {
+                best = d;
+                nearest = target;
+            }
+        }
+
+        nearest?.Interact(this);
+    }
+
+    // ---------- Player State ----------
+
+    public void StopMovement()
+    {
+        StopAllCoroutines();
+
+        attacking = false;
+        input = Vector2.zero;
+
+        if (rb != null)
+            rb.linearVelocity = Vector2.zero;
+
+        if (anim != null)
+        {
+            anim.SetFloat("Speed", 0f);
+            anim.ResetTrigger("Attack");
+        }
+    }
+
+    public void Die()
+    {
+        if (dead)
+            return;
+
+        dead = true;
+        CanControl = false;
+
+        Debug.Log("Knight died!");
+    }
+
+    void OnDisable()
+    {
+        StopMovement();
+    }
+
+    // ---------- Gizmos ----------
+
+    void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(
+            HitPoint(),
+            attackRange
+        );
+
+        Gizmos.color = Color.yellow;
+        Gizmos.DrawLine(
+            transform.position,
+            HitPoint()
+        );
+
+        Gizmos.color = Color.cyan;
+        Gizmos.DrawWireSphere(
+            transform.position,
+            interactRange
+        );
+    }
+}

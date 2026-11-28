@@ -1,0 +1,91 @@
+using UnityEngine;
+
+[RequireComponent(typeof(Animator))]
+public class ArcherController : MonoBehaviour
+{
+    [Header("Player Settings")]
+    [SerializeField] private Transform player;
+    [SerializeField] private float detectionRange = 10f;
+
+    [Header("Attack Settings")]
+    [SerializeField] private float attackInterval = 4f;
+    [SerializeField] private float initialDelay = 0f;
+
+    [Header("Arrow Settings")]
+    [SerializeField] private ArrowProjectile arrowPrefab;
+    [SerializeField] private Transform arrowSpawnPoint;
+
+    private Animator animator;
+    private float timer;
+
+    private void Start()
+    {
+        animator = GetComponent<Animator>();
+        timer = -initialDelay;
+    }
+
+    private void Update()
+    {
+        if (player == null)
+        {
+            GameObject target =
+                GameObject.FindGameObjectWithTag("Player");
+
+            if (target != null)
+                player = target.transform;
+        }
+
+        if (player == null)
+            return;
+
+        float distance = Vector2.Distance(
+            transform.position,
+            player.position
+        );
+
+        if (distance > detectionRange)
+            return;
+
+        timer += Time.deltaTime;
+
+        if (timer >= attackInterval)
+        {
+            animator.SetTrigger("Shoot");
+            timer = 0f;
+        }
+    }
+
+    public void ShootArrow()
+    {
+        if (player == null ||
+            arrowPrefab == null ||
+            arrowSpawnPoint == null)
+            return;
+
+        float distance = Vector2.Distance(
+            transform.position,
+            player.position
+        );
+
+        if (distance > detectionRange)
+            return;
+
+        ArrowProjectile arrow = Instantiate(
+            arrowPrefab,
+            arrowSpawnPoint.position,
+            Quaternion.identity
+        );
+
+        arrow.LaunchAt(player);
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        Gizmos.color = Color.yellow;
+
+        Gizmos.DrawWireSphere(
+            transform.position,
+            detectionRange
+        );
+    }
+}
