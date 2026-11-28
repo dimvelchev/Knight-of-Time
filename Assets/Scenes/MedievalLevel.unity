@@ -640,6 +640,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &373209175
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 373209177}
+  - component: {fileID: 373209176}
+  m_Layer: 0
+  m_Name: ThirdLevelArmorBonus
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &373209176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373209175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2efdbf7db58cff4b89ffb103f6fe6db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThirdLevelArmorBonus
+  playerHealth: {fileID: 823379740}
+  bossHealthObject: {fileID: 1119274491}
+  bonusHealth: 30
+--- !u!4 &373209177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373209175}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 932.57983, y: 571.7045, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &379038795
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2119,6 +2166,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 52202398421861614, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
   m_PrefabInstance: {fileID: 823379737}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &823379740 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3569882820953544322, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+  m_PrefabInstance: {fileID: 823379737}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988191236b200644fb96d8e2a0d94c0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KnightHealth
 --- !u!1 &881209521
 GameObject:
   m_ObjectHideFlags: 0
@@ -4536,3 +4594,4 @@ SceneRoots:
   - {fileID: 823379737}
   - {fileID: 1839172420}
   - {fileID: 1537142060}
+  - {fileID: 373209177}

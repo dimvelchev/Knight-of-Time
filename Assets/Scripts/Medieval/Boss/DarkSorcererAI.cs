@@ -1,4 +1,5 @@
 
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -575,6 +576,29 @@ public class DarkSorcererAI : MonoBehaviour
         );
 
         UpdatePhase();
+    }
+
+    // VIKING ARMOR BONUS
+
+    public void IncreaseMaxHealth(int amount)
+    {
+        if (isDead || amount <= 0)
+            return;
+
+        maxHealth += amount;
+
+        currentHealth = Mathf.Min(
+            maxHealth,
+            currentHealth + amount
+        );
+
+        UpdateHealthBar();
+        UpdatePhase();
+
+        Debug.Log(
+            $"Boss received +{amount} Viking Armor HP. " +
+            $"HP: {currentHealth}/{maxHealth}"
+        );
     }
 
     public float GetHealthPercent()
