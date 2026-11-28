@@ -1,5 +1,4 @@
 
-
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -105,8 +104,7 @@ public class DarkSorcererAI : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         body = GetComponent<Rigidbody2D>();
 
-        if (spriteRenderer != null)
-            originalSpriteColor = spriteRenderer.color;
+        originalSpriteColor = spriteRenderer.color;
 
         maxHealth = Mathf.Max(1, maxHealth);
         currentHealth = maxHealth;
@@ -273,6 +271,8 @@ public class DarkSorcererAI : MonoBehaviour
 
         if (spriteRenderer != null && !isDead)
             spriteRenderer.color = originalSpriteColor;
+
+        damageFlashCoroutine = null;
     }
 
     // PLAYER DETECTION
@@ -527,8 +527,8 @@ public class DarkSorcererAI : MonoBehaviour
         UpdateHealthBar();
 
         Debug.Log(
-            $"Boss took {damage} damage. " +
-            $"HP: {currentHealth}/{maxHealth}"
+            "BOSS HIT! Damage: " + damage +
+            " | HP: " + currentHealth + "/" + maxHealth
         );
 
         if (currentHealth <= 0)
@@ -572,7 +572,8 @@ public class DarkSorcererAI : MonoBehaviour
         UpdateHealthBar();
 
         Debug.Log(
-            $"Boss healed. HP: {currentHealth}/{maxHealth}"
+            "Boss healed. HP: " +
+            currentHealth + "/" + maxHealth
         );
 
         UpdatePhase();
@@ -587,17 +588,21 @@ public class DarkSorcererAI : MonoBehaviour
 
         maxHealth += amount;
 
-        currentHealth = Mathf.Min(
-            maxHealth,
-            currentHealth + amount
+        currentHealth += amount;
+
+        currentHealth = Mathf.Clamp(
+            currentHealth,
+            0,
+            maxHealth
         );
 
         UpdateHealthBar();
         UpdatePhase();
 
         Debug.Log(
-            $"Boss received +{amount} Viking Armor HP. " +
-            $"HP: {currentHealth}/{maxHealth}"
+            "BOSS ARMOR BONUS! +" + amount +
+            " HP. Current HP: " +
+            currentHealth + "/" + maxHealth
         );
     }
 
@@ -620,6 +625,8 @@ public class DarkSorcererAI : MonoBehaviour
         isAttacking = false;
 
         StopAllCoroutines();
+
+        damageFlashCoroutine = null;
 
         UpdateHealthBar();
 
@@ -656,7 +663,10 @@ public class DarkSorcererAI : MonoBehaviour
 
         spriteRenderer.enabled = false;
 
-        Debug.Log("Dark Sorcerer defeated!");
+        if (body != null)
+            body.linearVelocity = Vector2.zero;
+
+        Debug.Log("DARK SORCERER DEFEATED!");
 
         onDeath?.Invoke();
 

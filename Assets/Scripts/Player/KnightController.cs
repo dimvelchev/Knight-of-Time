@@ -44,7 +44,6 @@ public class KnightController : MonoBehaviour
     private bool attacking;
     private bool dead;
     private bool canControl = true;
-    
 
     public bool IsDead => dead;
 
@@ -65,7 +64,6 @@ public class KnightController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
-        
 
         if (sr != null)
             originalColor = sr.color;
@@ -76,7 +74,8 @@ public class KnightController : MonoBehaviour
 
     private void Start()
     {
-        // Spawn Knight
+        // SPAWN
+
         if (playerSpawnPoint != null)
         {
             transform.position = playerSpawnPoint.position;
@@ -90,23 +89,21 @@ public class KnightController : MonoBehaviour
             Debug.LogError("PlayerSpawnPoint is not assigned!");
         }
 
-        // Amulet of Ra: Double damage
-       // ARTIFACT BONUSES
+        // ARTIFACT BONUSES
 
         if (GameProgressManager.Instance != null)
         {
-            // Amulet of Ra - Double Damage
             if (GameProgressManager.Instance.EgyptChoice ==
                 EgyptArtifactChoice.SunAmuletOfRa)
             {
                 damage *= 2;
 
-                Debug.Log("AMULET OF RA ACTIVE! Damage: " + damage);
+                Debug.Log(
+                    "AMULET OF RA ACTIVE! Damage: " + damage
+                );
             }
-
-            // Eye of Horus - Red Knight
             else if (GameProgressManager.Instance.EgyptChoice ==
-                    EgyptArtifactChoice.EyeOfHorus)
+                     EgyptArtifactChoice.EyeOfHorus)
             {
                 if (sr != null)
                     sr.color = horusAuraColor;
@@ -169,7 +166,7 @@ public class KnightController : MonoBehaviour
         }
     }
 
-    // ---------- Movement Input ----------
+    // MOVEMENT INPUT
 
     private Vector2 ReadMove()
     {
@@ -229,8 +226,7 @@ public class KnightController : MonoBehaviour
 #endif
     }
 
-    // ---------- Attack ----------
-
+    // ATTACK - VIKING ENEMIES AND DARK SORCERER
 
     private IEnumerator Attack()
     {
@@ -253,32 +249,70 @@ public class KnightController : MonoBehaviour
             HashSet<VikingEnemyReady> damagedEnemies =
                 new HashSet<VikingEnemyReady>();
 
+            HashSet<DarkSorcererAI> damagedBosses =
+                new HashSet<DarkSorcererAI>();
+
             bool hitAnyEnemy = false;
 
             foreach (Collider2D hit in hits)
             {
+                if (hit == null)
+                    continue;
+
+                // CHECK VIKING ENEMIES
+
                 VikingEnemyReady enemy =
                     hit.GetComponentInParent<VikingEnemyReady>();
 
                 if (enemy == null)
                     enemy = hit.GetComponentInChildren<VikingEnemyReady>();
 
-                if (enemy == null)
-                    continue;
-
-                if (enemy.transform == transform ||
-                    enemy.transform.IsChildOf(transform) ||
-                    transform.IsChildOf(enemy.transform))
-                    continue;
-
-                if (damagedEnemies.Add(enemy))
+                if (enemy != null &&
+                    enemy.transform != transform &&
+                    !enemy.transform.IsChildOf(transform) &&
+                    !transform.IsChildOf(enemy.transform))
                 {
-                    enemy.TakeDamage(damage);
-                    hitAnyEnemy = true;
+                    if (damagedEnemies.Add(enemy))
+                    {
+                        enemy.TakeDamage(damage);
+
+                        hitAnyEnemy = true;
+
+                        Debug.Log(
+                            "KNIGHT HIT VIKING! Damage: " + damage
+                        );
+                    }
+                }
+
+                // CHECK DARK SORCERER BOSS
+
+                DarkSorcererAI boss =
+                    hit.GetComponentInParent<DarkSorcererAI>();
+
+                if (boss == null)
+                    boss = hit.GetComponentInChildren<DarkSorcererAI>();
+
+                if (boss != null &&
+                    boss.transform != transform &&
+                    !boss.transform.IsChildOf(transform) &&
+                    !transform.IsChildOf(boss.transform))
+                {
+                    if (damagedBosses.Add(boss))
+                    {
+                        boss.TakeDamage(damage);
+
+                        hitAnyEnemy = true;
+
+                        Debug.Log(
+                            "KNIGHT HIT DARK SORCERER! Damage: " +
+                            damage
+                        );
+                    }
                 }
             }
 
-            // Play one sound per attack.
+            // SOUND
+
             if (GameAudioManager.Instance != null)
             {
                 if (hitAnyEnemy)
@@ -295,7 +329,6 @@ public class KnightController : MonoBehaviour
         attacking = false;
     }
 
-
     private Vector2 HitPoint()
     {
         Vector2 direction = attacking
@@ -310,7 +343,7 @@ public class KnightController : MonoBehaviour
         return (Vector2)transform.position + offset;
     }
 
-    // ---------- Interaction ----------
+    // INTERACTION
 
     private void Interact()
     {
@@ -341,7 +374,7 @@ public class KnightController : MonoBehaviour
         nearest?.Interact(this);
     }
 
-    // ---------- Player State ----------
+    // PLAYER STATE
 
     public void StopMovement()
     {
@@ -376,7 +409,7 @@ public class KnightController : MonoBehaviour
         StopMovement();
     }
 
-    // ---------- Gizmos ----------
+    // GIZMOS
 
     private void OnDrawGizmosSelected()
     {

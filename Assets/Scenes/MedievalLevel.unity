@@ -2087,6 +2087,10 @@ PrefabInstance:
       propertyPath: damage
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 1450567862378707605, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      propertyPath: moveSpeed
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 2046248218823121127, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -2626,7 +2630,7 @@ MonoBehaviour:
   currentHealth: 200
   bossHealthBar: {fileID: 1399507814}
   chasePlayer: 1
-  moveSpeed: 1.2
+  moveSpeed: 1.9
   stoppingDistance: 0.8
   movementObstacleLayers:
     serializedVersion: 2
