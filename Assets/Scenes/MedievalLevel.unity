@@ -1683,6 +1683,18 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 3569882820953544322, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      propertyPath: healthBar
+      value: 
+      objectReference: {fileID: 1723396469}
+    - target: {fileID: 3569882820953544322, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      propertyPath: playerSprite
+      value: 
+      objectReference: {fileID: 823379739}
+    - target: {fileID: 3569882820953544322, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      propertyPath: damageMultiplier
+      value: 1.5
+      objectReference: {fileID: 0}
     - target: {fileID: 3743133511919031794, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
       propertyPath: m_Name
       value: Knight
@@ -1739,6 +1751,11 @@ PrefabInstance:
 --- !u!4 &823379738 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7808296258168839035, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+  m_PrefabInstance: {fileID: 823379737}
+  m_PrefabAsset: {fileID: 0}
+--- !u!212 &823379739 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 52202398421861614, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
   m_PrefabInstance: {fileID: 823379737}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &823379741 stripped
@@ -3370,6 +3387,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
+--- !u!114 &1723396469 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 104, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
+  m_PrefabInstance: {fileID: 1723396468}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9adcf0784b694b71bb9c2c0de034d42f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1723700702
 GameObject:
   m_ObjectHideFlags: 0

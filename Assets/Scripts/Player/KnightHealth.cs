@@ -1,87 +1,181 @@
+
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
-using UnityEngine.SceneManagement;
 
-// Живот на рицаря. Сложи го на Knight (до KnightController).
-// Враговете викат TakeDamage. След удар мига в червено и за кратко е неуязвим.
+[RequireComponent(typeof(KnightController))]
 public class KnightHealth : MonoBehaviour
 {
-    public int maxHp = 5;
-    public float invincibleTime = 0.8f;     // колко време след удар не може да бъде ударен пак
+    [Header("Health Settings")]
+    [SerializeField] private int maxHealth = 100;
+    [SerializeField] private int currentHealth = 100;
 
-    [Header("Смърт")]
-    public bool reloadOnDeath = true;       // рестартира нивото
-    public float reloadDelay = 2f;
+    [Header("References")]
+    [SerializeField] private UniversalHealthBar healthBar;
+    [SerializeField] private SpriteRenderer playerSprite;
 
-    [Header("Събития")]
-    public UnityEvent<int> onHpChanged;     // напр. за сърчицата в UI
-    public UnityEvent onDeath;
+    [Header("Damage Effect")]
+    [SerializeField] private Color damageEffectColor = Color.red;
+    [SerializeField] private float flashDuration = 0.15f;
 
-    public int Hp { get; private set; }
-    public bool IsDead => dead;
+    [Header("Damage Artifact")]
+    [SerializeField] private bool damageArtifactActive = false;
+    [SerializeField] private float damageMultiplier = 1.1f;
 
-    SpriteRenderer sr;
-    KnightController ctrl;
-    float invincibleUntil;
-    bool dead;
+    [Header("Death Event")]
+    [SerializeField] private UnityEvent onDeath;
 
-    void Awake()
+    private KnightController knightController;
+    private Color originalColor;
+    private Coroutine flashCoroutine;
+    private bool isDead;
+
+    public int CurrentHealth => currentHealth;
+    public int MaxHealth => maxHealth;
+    public bool IsDead => isDead;
+
+    private void Awake()
     {
-        Hp = maxHp;
-        sr = GetComponent<SpriteRenderer>();
-        ctrl = GetComponent<KnightController>();
+        knightController = GetComponent<KnightController>();
+
+        maxHealth = Mathf.Max(1, maxHealth);
+        currentHealth = Mathf.Clamp(
+            currentHealth, 0, maxHealth
+        );
+
+        if (playerSprite != null)
+            originalColor = playerSprite.color;
     }
 
-    public void TakeDamage(int dmg)
+    private void Start()
     {
-        if (dead || Time.time < invincibleUntil) return;
-
-        Hp = Mathf.Max(0, Hp - dmg);
-        invincibleUntil = Time.time + invincibleTime;
-        onHpChanged?.Invoke(Hp);
-
-        if (Hp == 0) Die();
-        else StartCoroutine(Flash());
+        UpdateHealthBar();
     }
+
+    // ---------- DAMAGE ----------
+
+    public void TakeDamage(int amount)
+    {
+        if (isDead || amount <= 0)
+            return;
+
+        float finalDamage = amount;
+
+        if (damageArtifactActive)
+            finalDamage *= damageMultiplier;
+
+        int damage = Mathf.CeilToInt(finalDamage);
+
+        currentHealth = Mathf.Max(
+            0,
+            currentHealth - damage
+        );
+
+        UpdateHealthBar();
+        PlayDamageFlash();
+
+        Debug.Log(
+            "Knight received " + damage +
+            " damage. HP: " +
+            currentHealth + "/" + maxHealth
+        );
+
+        if (currentHealth <= 0)
+            Die();
+    }
+
+    // ---------- HEAL ----------
 
     public void Heal(int amount)
     {
-        if (dead) return;
-        Hp = Mathf.Min(maxHp, Hp + amount);
-        onHpChanged?.Invoke(Hp);
+        if (isDead || amount <= 0)
+            return;
+
+        currentHealth = Mathf.Min(
+            maxHealth,
+            currentHealth + amount
+        );
+
+        UpdateHealthBar();
+
+        Debug.Log(
+            "Knight healed. HP: " +
+            currentHealth + "/" + maxHealth
+        );
     }
 
-    IEnumerator Flash()
+    // ---------- HEALTH BAR ----------
+
+    private void UpdateHealthBar()
     {
-        for (int i = 0; i < 4; i++)
+        if (healthBar != null)
         {
-            sr.color = new Color(1f, 0.35f, 0.35f);
-            yield return new WaitForSeconds(0.08f);
-            sr.color = Color.white;
-            yield return new WaitForSeconds(0.08f);
+            healthBar.SetHealth(
+                currentHealth,
+                maxHealth
+            );
         }
     }
 
-    void Die()
+    // ---------- DAMAGE FLASH ----------
+
+    private void PlayDamageFlash()
     {
-        dead = true;
-        StopAllCoroutines();
-        sr.color = new Color(1f, 0.4f, 0.4f);
-        if (ctrl != null)
-        {
-            ctrl.CanControl = false;
-            ctrl.enabled = false;
-        }
-        var rb = GetComponent<Rigidbody2D>();
-        if (rb != null) rb.linearVelocity = Vector2.zero;
+        if (playerSprite == null)
+            return;
+
+        if (flashCoroutine != null)
+            StopCoroutine(flashCoroutine);
+
+        flashCoroutine = StartCoroutine(DamageFlash());
+    }
+
+    private IEnumerator DamageFlash()
+    {
+        playerSprite.color = damageEffectColor;
+
+        yield return new WaitForSeconds(flashDuration);
+
+        playerSprite.color = originalColor;
+        flashCoroutine = null;
+    }
+
+    // ---------- DAMAGE ARTIFACT ----------
+
+    public void SetDamageArtifactActive(bool active)
+    {
+        damageArtifactActive = active;
+    }
+
+    // ---------- DEATH ----------
+
+    private void Die()
+    {
+        if (isDead)
+            return;
+
+        isDead = true;
+
+        knightController.Die();
+
+        Debug.Log("KNIGHT DEFEATED!");
 
         onDeath?.Invoke();
-        if (reloadOnDeath) Invoke(nameof(Reload), reloadDelay);
     }
 
-    void Reload()
+    // ---------- TESTING ----------
+
+    [ContextMenu("Test: Take 10 Damage")]
+    private void TestDamage()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+        if (Application.isPlaying)
+            TakeDamage(10);
+    }
+
+    [ContextMenu("Test: Heal 20 HP")]
+    private void TestHeal()
+    {
+        if (Application.isPlaying)
+            Heal(20);
     }
 }
