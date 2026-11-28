@@ -3135,7 +3135,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5616647461973793408, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5920719212311245119, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: m_AnchoredPosition.y
