@@ -178,6 +178,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!4 &1688672920 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 7572502663595921063, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+  m_PrefabInstance: {fileID: 7107753903995394188}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1905829222 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1663009259440179835, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
@@ -215,6 +220,11 @@ MonoBehaviour:
   death: []
   fps: 8
   damageColor: {r: 1, g: 0.35, b: 0.35, a: 1}
+  flashDuration: 0.12
+  deathColor: {r: 1, g: 0, b: 0, a: 1}
+  deathFallDuration: 0.45
+  deathRotation: 90
+  deathDestroyDelay: 0.8
 --- !u!114 &1905829239
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -445,9 +455,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5199782}
     - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 5199782}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ContinueToNextLevel
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: VikingsLevelManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 6674376320715437705, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: OnDialogueFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -531,6 +557,10 @@ PrefabInstance:
       value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 3514788812750021916, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+      propertyPath: playerSpawnPoint
+      value: 
+      objectReference: {fileID: 1688672920}
+    - target: {fileID: 3514788812750021916, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
       propertyPath: enemyLayers.m_Bits
       value: 256
       objectReference: {fileID: 0}
@@ -550,6 +580,10 @@ PrefabInstance:
       propertyPath: villageCapturedPanel
       value: 
       objectReference: {fileID: 512139675}
+    - target: {fileID: 5240745307754398962, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -1.36
+      objectReference: {fileID: 0}
     - target: {fileID: 6415680228502701177, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
       propertyPath: m_Name
       value: Gameplay
