@@ -11,6 +11,8 @@ public class VikingEnemyReady : MonoBehaviour
     public int maxHealth = 2;
     private int currentHealth;
 
+    public int CurrentHealth => currentHealth;
+
     [Header("Movement")]
     public float walkSpeed = 1.6f;
     public float detectionRange = 4f;
@@ -18,11 +20,11 @@ public class VikingEnemyReady : MonoBehaviour
 
     [Header("Combat")]
     public float attackRange = 0.8f;
-    public float attackCooldown = 1f;
+    public float attackCooldown = 0.5f;
+    public int minDamage = 1;
+    public int maxDamage = 2;
     public float attackDuration = 0.7f;
     public float damageDelay = 0.3f;
-    public int minDamage = 5;
-    public int maxDamage = 10;
 
     [Header("Artifact Bonus")]
     public bool hasDamageArtifact = false;
@@ -43,6 +45,8 @@ public class VikingEnemyReady : MonoBehaviour
     public Color damageColor =
         new Color(1f, 0.35f, 0.35f);
 
+    public float flashDuration = 0.12f;
+
     private Rigidbody2D rb;
     private SpriteRenderer sr;
 
@@ -54,6 +58,10 @@ public class VikingEnemyReady : MonoBehaviour
 
     private Coroutine attackCoroutine;
     private Coroutine animationCoroutine;
+    private Coroutine flashCoroutine;
+
+    private Sprite[] currentAnimation;
+    private Color originalColor;
 
     private void Awake()
     {
@@ -61,19 +69,22 @@ public class VikingEnemyReady : MonoBehaviour
         sr = GetComponent<SpriteRenderer>();
 
         currentHealth = maxHealth;
+        originalColor = sr.color;
 
         rb.freezeRotation = true;
 
         Play(idle);
+
+        Debug.Log("Viking created. HP: " + currentHealth);
     }
 
-
-    public void SetTargets(Transform gateTarget, Transform playerTarget)
+    public void SetTargets(
+        Transform gateTarget,
+        Transform playerTarget)
     {
         gate = gateTarget;
         player = playerTarget;
     }
-
 
     private void Start()
     {
@@ -86,8 +97,6 @@ public class VikingEnemyReady : MonoBehaviour
                 player = knight.transform;
         }
     }
-
-
 
     private void Update()
     {
@@ -207,39 +216,58 @@ public class VikingEnemyReady : MonoBehaviour
         }
     }
 
+    // ---------- Viking Attack ----------
+
     private IEnumerator AttackRoutine()
     {
         attacking = true;
         StopMovement();
 
-        Face(player.position);
+        if (player != null)
+            Face(player.position);
+
         Play(attack);
 
         yield return new WaitForSeconds(damageDelay);
 
         if (!dead && player != null &&
-            Vector2.Distance(transform.position,
-                player.position) <= attackRange + 0.2f)
+            Vector2.Distance(
+                transform.position,
+                player.position
+            ) <= attackRange + 0.2f)
         {
-            int damage = hasDamageArtifact ? 10 : 5;
+            int damage = Random.Range(
+                minDamage,
+                maxDamage + 1
+            );
 
-            // Uses the existing PlayerHealth script.
+            if (hasDamageArtifact)
+            {
+                damage = Mathf.RoundToInt(
+                    damage * (1f + damageArtifactBonus)
+                );
+            }
+
             PlayerHealth health =
                 player.GetComponent<PlayerHealth>();
 
             if (health == null)
-            {
                 health = player.GetComponentInParent<PlayerHealth>();
-            }
 
             if (health != null)
             {
                 health.TakeDamage(damage);
-                Debug.Log("Viking hit Knight for " + damage + " damage!");
+
+                Debug.Log(
+                    "Viking hit Knight for " + damage +
+                    " damage!"
+                );
             }
             else
             {
-                Debug.LogError("PlayerHealth not found on Knight!");
+                Debug.LogError(
+                    "PlayerHealth not found on Knight!"
+                );
             }
         }
 
@@ -267,6 +295,74 @@ public class VikingEnemyReady : MonoBehaviour
         Play(walk);
     }
 
+    // ---------- Receive Damage ----------
+
+    public void TakeDamage(int damage)
+    {
+        if (dead || damage <= 0)
+            return;
+
+        currentHealth = Mathf.Max(
+            0,
+            currentHealth - damage
+        );
+
+        Debug.Log(
+            "VIKING RECEIVED DAMAGE: " + damage +
+            " | HP LEFT: " + currentHealth +
+            "/" + maxHealth
+        );
+
+        if (flashCoroutine != null)
+            StopCoroutine(flashCoroutine);
+
+        flashCoroutine = StartCoroutine(DamageFlash());
+
+        if (currentHealth <= 0)
+            Die();
+    }
+
+    private IEnumerator DamageFlash()
+    {
+        sr.color = damageColor;
+
+        yield return new WaitForSeconds(flashDuration);
+
+        if (!dead)
+            sr.color = originalColor;
+
+        flashCoroutine = null;
+    }
+
+    // ---------- Death ----------
+
+    private void Die()
+    {
+        if (dead)
+            return;
+
+        dead = true;
+        attacking = false;
+
+        StopMovement();
+
+        if (attackCoroutine != null)
+            StopCoroutine(attackCoroutine);
+
+        if (flashCoroutine != null)
+            StopCoroutine(flashCoroutine);
+
+        sr.color = originalColor;
+
+        Play(death);
+
+        Debug.Log("VIKING DIED!");
+
+        Destroy(gameObject, 1f);
+    }
+
+    // ---------- Movement ----------
+
     private void StopMovement()
     {
         rb.linearVelocity = Vector2.zero;
@@ -277,13 +373,21 @@ public class VikingEnemyReady : MonoBehaviour
         sr.flipX = position.x < transform.position.x;
     }
 
+    // ---------- Animation ----------
+
     private void Play(Sprite[] frames)
     {
         if (frames == null || frames.Length == 0)
             return;
 
+        if (currentAnimation == frames &&
+            animationCoroutine != null)
+            return;
+
         if (animationCoroutine != null)
             StopCoroutine(animationCoroutine);
+
+        currentAnimation = frames;
 
         animationCoroutine =
             StartCoroutine(Animate(frames));
@@ -303,35 +407,6 @@ public class VikingEnemyReady : MonoBehaviour
 
             index = (index + 1) % frames.Length;
         }
-    }
-
-    public void TakeDamage(int damage)
-    {
-        if (dead)
-            return;
-
-        currentHealth -= damage;
-
-        if (currentHealth <= 0)
-            Die();
-    }
-
-    private void Die()
-    {
-        dead = true;
-        attacking = false;
-
-        StopMovement();
-
-        if (attackCoroutine != null)
-            StopCoroutine(attackCoroutine);
-
-        if (animationCoroutine != null)
-            StopCoroutine(animationCoroutine);
-
-        Play(death);
-
-        Destroy(gameObject, 1f);
     }
 
     private bool GameplayActive

@@ -17,8 +17,8 @@ public class PlayerHealth : MonoBehaviour
     [SerializeField] private Text healthText;
 
     [Header("Damage Effect")]
-    public Color damageColor = new Color(1f, 0.3f, 0.3f);
-    public float flashDuration = 0.15f;
+    public Color damageColor = new Color(1f, 0.15f, 0.15f);
+    public float flashDuration = 0.12f;
 
     [Header("Level Manager")]
     [SerializeField] private VikingsLevelManager levelManager;
