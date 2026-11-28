@@ -351,6 +351,11 @@ public class VikingEnemyReady : MonoBehaviour
         if (dead || damage <= 0)
             return;
 
+        if (GameAudioManager.Instance != null)
+        {
+            GameAudioManager.Instance.PlayVikingGrunt();
+        }
+
         currentHealth = Mathf.Max(
             0,
             currentHealth - damage

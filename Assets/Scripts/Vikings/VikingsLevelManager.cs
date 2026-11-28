@@ -69,17 +69,23 @@ public class VikingsLevelManager : MonoBehaviour
             playerMovement.enabled = false;
     }
 
-    private void Start()
-    {
-        if (currentState == LevelState.Intro)
+    
+        private void Start()
         {
-            if (enemySpawner != null)
-                enemySpawner.StopSpawning();
+            // Start music immediately when the level loads.
+            if (GameAudioManager.Instance != null)
+            {
+                GameAudioManager.Instance.PlayVikingsMusic();
+            }
 
-            if (countdownTimer != null)
+            // Keep gameplay disabled during intro.
+            if (currentState == LevelState.Intro)
+            {
+                enemySpawner.StopSpawning();
                 countdownTimer.StopCountdown();
+            }
         }
-    }
+
 
     // ---------- Start Gameplay ----------
 
@@ -89,6 +95,7 @@ public class VikingsLevelManager : MonoBehaviour
             return;
 
         currentState = LevelState.Playing;
+
 
         if (playerMovement != null)
             playerMovement.enabled = true;
@@ -212,6 +219,11 @@ public class VikingsLevelManager : MonoBehaviour
         {
             resultPanel.transform.SetAsLastSibling();
             StartCoroutine(ShowPopup(resultPanel));
+        }
+
+        if (GameAudioManager.Instance != null)
+        {
+            GameAudioManager.Instance.StopMusic();
         }
 
         Time.timeScale = 0f;

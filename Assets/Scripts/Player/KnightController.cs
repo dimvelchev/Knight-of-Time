@@ -231,6 +231,7 @@ public class KnightController : MonoBehaviour
 
     // ---------- Attack ----------
 
+
     private IEnumerator Attack()
     {
         attacking = true;
@@ -252,57 +253,38 @@ public class KnightController : MonoBehaviour
             HashSet<VikingEnemyReady> damagedEnemies =
                 new HashSet<VikingEnemyReady>();
 
-            HashSet<DarkSorcererAI> damagedBosses =
-                new HashSet<DarkSorcererAI>();
+            bool hitAnyEnemy = false;
 
             foreach (Collider2D hit in hits)
             {
-                if (hit == null)
-                    continue;
-
-                // VIKING ENEMY
-
                 VikingEnemyReady enemy =
                     hit.GetComponentInParent<VikingEnemyReady>();
 
                 if (enemy == null)
                     enemy = hit.GetComponentInChildren<VikingEnemyReady>();
 
-                if (enemy != null &&
-                    enemy.transform != transform &&
-                    !enemy.transform.IsChildOf(transform) &&
-                    !transform.IsChildOf(enemy.transform) &&
-                    damagedEnemies.Add(enemy))
-                {
-                    Debug.Log(
-                        "KNIGHT HIT VIKING: " + enemy.name +
-                        " | Damage: " + damage
-                    );
+                if (enemy == null)
+                    continue;
 
+                if (enemy.transform == transform ||
+                    enemy.transform.IsChildOf(transform) ||
+                    transform.IsChildOf(enemy.transform))
+                    continue;
+
+                if (damagedEnemies.Add(enemy))
+                {
                     enemy.TakeDamage(damage);
+                    hitAnyEnemy = true;
                 }
+            }
 
-                // DARK SORCERER BOSS
-
-                DarkSorcererAI boss =
-                    hit.GetComponentInParent<DarkSorcererAI>();
-
-                if (boss == null)
-                    boss = hit.GetComponentInChildren<DarkSorcererAI>();
-
-                if (boss != null &&
-                    boss.transform != transform &&
-                    !boss.transform.IsChildOf(transform) &&
-                    !transform.IsChildOf(boss.transform) &&
-                    damagedBosses.Add(boss))
-                {
-                    Debug.Log(
-                        "KNIGHT HIT BOSS: " + boss.name +
-                        " | Damage: " + damage
-                    );
-
-                    boss.TakeDamage(damage);
-                }
+            // Play one sound per attack.
+            if (GameAudioManager.Instance != null)
+            {
+                if (hitAnyEnemy)
+                    GameAudioManager.Instance.PlayHit();
+                else
+                    GameAudioManager.Instance.PlayMiss();
             }
         }
 
@@ -312,6 +294,7 @@ public class KnightController : MonoBehaviour
 
         attacking = false;
     }
+
 
     private Vector2 HitPoint()
     {
