@@ -1,3 +1,4 @@
+
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -12,20 +13,17 @@ public class DarkSorcererAI : MonoBehaviour
     public float detectionRange = 10f;
 
     [Header("Health")]
-    public int maxHealth = 30;
+    public int maxHealth = 500;
+    public int currentHealth;
+
+    [Header("Boss Health Bar")]
+    [SerializeField] private UniversalHealthBar bossHealthBar;
 
     [Header("Movement")]
     public bool chasePlayer = true;
     public float moveSpeed = 1.2f;
     public float stoppingDistance = 0.8f;
     public LayerMask movementObstacleLayers;
-
-    [Header("Melee Attack")]
-    public float meleeRange = 1.2f;
-    public int meleeDamage = 2;
-    public float meleeCooldown = 1.6f;
-    public float meleeDelay = 0.4f;
-    public float meleeDuration = 0.8f;
 
     [Header("Phase Settings")]
     [Range(0f, 1f)]
@@ -51,33 +49,15 @@ public class DarkSorcererAI : MonoBehaviour
 
     public float castCooldown = 2.5f;
     public float castDelay = 0.3f;
-    public float castDuration = 0.6f;
+    public float castDuration = 1f;
 
-    [Header("Area Attack")]
-    public GameObject areaAttackEffect;
-
-    public float areaAttackRadius = 2.5f;
-    public int areaAttackDamage = 3;
-
-    public float areaAttackCooldown = 6f;
-    public float areaAttackDelay = 0.4f;
-    public float areaAttackDuration = 0.75f;
-
-    [Header("Summoning - Once in Phase 3")]
+    [Header("Summoning - Phase 3")]
     public GameObject blackKnightPrefab;
     public Transform[] summonPoints;
 
     public int summonCount = 3;
     public float summonDelay = 0.4f;
-    public float summonDuration = 0.75f;
-
-    [Header("Teleport")]
-    public Transform[] teleportPoints;
-
-    public float teleportTriggerDistance = 1.5f;
-    public float teleportCooldown = 8f;
-    public float teleportDelay = 0.3f;
-    public float teleportDuration = 0.6f;
+    public float summonDuration = 1f;
 
     [Header("Player Damage")]
     public string damageMethod = "TakeDamage";
@@ -89,26 +69,25 @@ public class DarkSorcererAI : MonoBehaviour
     public UnityEvent onDeath;
 
     [Header("Runtime Status")]
-    public int currentHealth;
     public int currentPhase = 1;
-
     public bool isAttacking;
     public bool isDead;
     public bool hasSummonedKnights;
 
     private Animator animator;
     private SpriteRenderer spriteRenderer;
-
-    private float nextMeleeTime;
     private Rigidbody2D body;
+
     private float nextCastTime;
-    private float nextAreaAttackTime;
-    private float nextTeleportTime;
     private float nextActionTime;
     private float nextPlayerSearchTime;
 
+    private bool healthBarWarningShown;
+
     private readonly List<GameObject> summonedKnights =
         new List<GameObject>();
+
+    // INITIALIZATION
 
     private void Awake()
     {
@@ -116,9 +95,10 @@ public class DarkSorcererAI : MonoBehaviour
         spriteRenderer = GetComponent<SpriteRenderer>();
         body = GetComponent<Rigidbody2D>();
 
-        currentHealth = Mathf.Max(1, maxHealth);
-        currentPhase = 1;
+        maxHealth = Mathf.Max(1, maxHealth);
+        currentHealth = maxHealth;
 
+        currentPhase = 1;
         isDead = false;
         isAttacking = false;
         hasSummonedKnights = false;
@@ -127,72 +107,160 @@ public class DarkSorcererAI : MonoBehaviour
         animator.SetBool("IsMoving", false);
     }
 
+    private void Start()
+    {
+        UpdateHealthBar();
+    }
+
+    // MAIN UPDATE
+
     private void Update()
     {
-        if (isDead) return;
+        if (isDead)
+            return;
+
         FindPlayer();
         UpdatePhase();
-        if (isAttacking) return;
-        if (player == null || !player.gameObject.activeInHierarchy)
+
+        if (isAttacking)
+            return;
+
+        if (player == null ||
+            !player.gameObject.activeInHierarchy)
         {
             animator.SetBool("IsMoving", false);
             return;
         }
-        float distance = Vector2.Distance(transform.position, player.position);
+
+        float distance = Vector2.Distance(
+            transform.position,
+            player.position
+        );
+
         if (distance > detectionRange)
         {
             animator.SetBool("IsMoving", false);
             return;
         }
+
         FacePlayer();
+
         if (Time.time >= nextActionTime)
         {
-            if (currentPhase == 3 && !hasSummonedKnights &&
-                blackKnightPrefab != null && summonPoints != null &&
-                System.Array.Exists(summonPoints, p => p != null) && summonCount > 0)
+            // SUMMON AT PHASE 3
+
+            if (currentPhase == 3 &&
+                !hasSummonedKnights &&
+                blackKnightPrefab != null &&
+                HasValidSummonPoints() &&
+                summonCount > 0)
             {
                 hasSummonedKnights = true;
                 StartCoroutine(SummonKnights());
                 return;
             }
-            if (TryUseAbility(distance)) return;
+
+            // RANGED MAGIC ATTACK
+
+            if (distance <= castRange &&
+                magicProjectilePrefab != null &&
+                Time.time >= nextCastTime)
+            {
+                StartCoroutine(CastMagic());
+                return;
+            }
         }
-        if (!chasePlayer || distance <= stoppingDistance || Time.time < nextActionTime)
+
+        if (!chasePlayer ||
+            distance <= stoppingDistance ||
+            Time.time < nextActionTime)
+        {
             animator.SetBool("IsMoving", false);
+        }
     }
+
+    // MOVEMENT
 
     private void FixedUpdate()
     {
-        if (isDead || isAttacking || !chasePlayer || player == null ||
-            !player.gameObject.activeInHierarchy || Time.time < nextActionTime) return;
-        Vector2 delta = (Vector2)player.position - (Vector2)transform.position;
+        if (isDead ||
+            isAttacking ||
+            !chasePlayer ||
+            player == null ||
+            !player.gameObject.activeInHierarchy ||
+            Time.time < nextActionTime)
+            return;
+
+        Vector2 delta =
+            (Vector2)player.position - bodyPosition();
+
         float distance = delta.magnitude;
-        if (distance > detectionRange || distance <= stoppingDistance) return;
-        float step = Mathf.Min(distance - stoppingDistance,
-            Mathf.Max(0f, moveSpeed) * (currentPhase == 3 ? phase3SpeedMultiplier : 1f) * Time.fixedDeltaTime);
+
+        if (distance > detectionRange ||
+            distance <= stoppingDistance)
+            return;
+
+        float speed = moveSpeed *
+            (currentPhase == 3 ? phase3SpeedMultiplier : 1f);
+
+        float step = Mathf.Min(
+            distance - stoppingDistance,
+            Mathf.Max(0f, speed) * Time.fixedDeltaTime
+        );
+
         Vector2 direction = delta.normalized;
-        if (body != null && movementObstacleLayers.value != 0)
+
+        if (body != null &&
+            movementObstacleLayers.value != 0)
         {
             ContactFilter2D filter = new ContactFilter2D();
             filter.SetLayerMask(movementObstacleLayers);
             filter.useTriggers = false;
+
             RaycastHit2D[] hits = new RaycastHit2D[8];
-            int count = body.Cast(direction, filter, hits, step + 0.02f);
+
+            int count = body.Cast(
+                direction,
+                filter,
+                hits,
+                step + 0.02f
+            );
+
             for (int i = 0; i < count; i++)
-                step = Mathf.Min(step, Mathf.Max(0f, hits[i].distance - 0.02f));
+            {
+                step = Mathf.Min(
+                    step,
+                    Mathf.Max(0f, hits[i].distance - 0.02f)
+                );
+            }
         }
+
         animator.SetBool("IsMoving", step > 0.0001f);
-        if (body != null) body.MovePosition(body.position + direction * step);
-        else transform.position += (Vector3)(direction * step);
+
+        if (body != null)
+            body.MovePosition(body.position + direction * step);
+        else
+            transform.position += (Vector3)(direction * step);
+    }
+
+    private Vector2 bodyPosition()
+    {
+        return body != null
+            ? body.position
+            : (Vector2)transform.position;
     }
 
     private void OnDisable()
     {
         StopAllCoroutines();
+
         isAttacking = false;
+
         if (animator != null && animator.isActiveAndEnabled)
             animator.SetBool("IsMoving", false);
-        if (body != null) body.linearVelocity = Vector2.zero;
+
+        if (body != null)
+            body.linearVelocity = Vector2.zero;
     }
 
     // PLAYER DETECTION
@@ -223,7 +291,7 @@ public class DarkSorcererAI : MonoBehaviour
             player.position.x < transform.position.x;
     }
 
-    // BOSS PHASES
+    // PHASES
 
     private void UpdatePhase()
     {
@@ -253,49 +321,7 @@ public class DarkSorcererAI : MonoBehaviour
             : 1f;
     }
 
-    // ABILITY SELECTION
-
-    private bool TryUseAbility(float distance)
-    {
-        // Close-range priority: area attack, then staff strike.
-        if (currentPhase >= 2 && distance <= areaAttackRadius && Time.time >= nextAreaAttackTime)
-        {
-            StartCoroutine(AreaAttack());
-            return true;
-        }
-        if (distance <= meleeRange && Time.time >= nextMeleeTime)
-        {
-            StartCoroutine(MeleeAttack());
-            return true;
-        }
-        if (currentPhase >= 2 && distance <= teleportTriggerDistance &&
-            teleportPoints != null && System.Array.Exists(teleportPoints, p => p != null) &&
-            Time.time >= nextTeleportTime)
-        {
-            StartCoroutine(TeleportAbility());
-            return true;
-        }
-        if (distance <= castRange && magicProjectilePrefab != null && Time.time >= nextCastTime)
-        {
-            StartCoroutine(CastMagic());
-            return true;
-        }
-        return false;
-    }
-
-    private IEnumerator MeleeAttack()
-    {
-        BeginAbility("MeleeAttack");
-        nextMeleeTime = Time.time + meleeCooldown * GetCooldownMultiplier();
-        yield return new WaitForSeconds(Mathf.Max(0f, meleeDelay));
-        if (player != null && player.gameObject.activeInHierarchy &&
-            Vector2.Distance(transform.position, player.position) <= meleeRange)
-        {
-            player.SendMessage(damageMethod, meleeDamage, SendMessageOptions.RequireReceiver);
-        }
-        yield return new WaitForSeconds(Mathf.Max(0f, meleeDuration - meleeDelay));
-        EndAbility();
-    }
+    // ABILITY ANIMATION
 
     private void BeginAbility(string triggerName)
     {
@@ -304,11 +330,10 @@ public class DarkSorcererAI : MonoBehaviour
         animator.SetBool("IsMoving", false);
 
         animator.ResetTrigger("Cast");
-        animator.ResetTrigger("AreaAttack");
         animator.ResetTrigger("Summon");
-        animator.ResetTrigger("Teleport");
-        animator.ResetTrigger("MeleeAttack");
-        if (body != null) body.linearVelocity = Vector2.zero;
+
+        if (body != null)
+            body.linearVelocity = Vector2.zero;
 
         animator.SetTrigger(triggerName);
     }
@@ -333,6 +358,7 @@ public class DarkSorcererAI : MonoBehaviour
         yield return new WaitForSeconds(castDelay);
 
         if (player != null &&
+            player.gameObject.activeInHierarchy &&
             magicProjectilePrefab != null)
         {
             Vector3 spawnPosition = transform.position;
@@ -350,7 +376,8 @@ public class DarkSorcererAI : MonoBehaviour
             }
 
             Vector2 direction =
-                (player.position - spawnPosition).normalized;
+                ((Vector2)player.position -
+                (Vector2)spawnPosition).normalized;
 
             GameObject projectile = Instantiate(
                 magicProjectilePrefab,
@@ -388,56 +415,21 @@ public class DarkSorcererAI : MonoBehaviour
         EndAbility();
     }
 
-    // AREA ATTACK
+    // SUMMON BLACK KNIGHTS
 
-    private IEnumerator AreaAttack()
+    private bool HasValidSummonPoints()
     {
-        BeginAbility("AreaAttack");
+        if (summonPoints == null)
+            return false;
 
-        nextAreaAttackTime = Time.time +
-            areaAttackCooldown * GetCooldownMultiplier();
-
-        yield return new WaitForSeconds(areaAttackDelay);
-
-        if (areaAttackEffect != null)
+        foreach (Transform point in summonPoints)
         {
-            GameObject effect = Instantiate(
-                areaAttackEffect,
-                transform.position,
-                Quaternion.identity
-            );
-
-            Destroy(effect, 2f);
+            if (point != null)
+                return true;
         }
 
-        if (player != null)
-        {
-            float distance = Vector2.Distance(
-                transform.position,
-                player.position
-            );
-
-            if (distance <= areaAttackRadius)
-            {
-                player.SendMessage(
-                    damageMethod,
-                    areaAttackDamage,
-                    SendMessageOptions.RequireReceiver
-                );
-            }
-        }
-
-        yield return new WaitForSeconds(
-            Mathf.Max(
-                0f,
-                areaAttackDuration - areaAttackDelay
-            )
-        );
-
-        EndAbility();
+        return false;
     }
-
-    // SUMMON BLACK KNIGHTS - ONLY ONCE
 
     private IEnumerator SummonKnights()
     {
@@ -462,90 +454,89 @@ public class DarkSorcererAI : MonoBehaviour
             );
 
             summonedKnights.Add(knight);
-
             spawned++;
         }
 
         yield return new WaitForSeconds(
-            Mathf.Max(
-                0f,
-                summonDuration - summonDelay
-            )
+            Mathf.Max(0f, summonDuration - summonDelay)
         );
 
         EndAbility();
     }
 
-    // TELEPORT
+    // HEALTH BAR - UNIVERSAL HEALTH BAR
 
-    private IEnumerator TeleportAbility()
+    private void UpdateHealthBar()
     {
-        BeginAbility("Teleport");
-
-        nextTeleportTime = Time.time +
-            teleportCooldown * GetCooldownMultiplier();
-
-        yield return new WaitForSeconds(teleportDelay);
-
-        Transform bestPoint = null;
-        float bestDistance = -1f;
-
-        if (player != null)
+        if (bossHealthBar == null)
         {
-            foreach (Transform point in teleportPoints)
+            if (!healthBarWarningShown)
             {
-                if (point == null)
-                    continue;
-
-                float distance = Vector2.Distance(
-                    point.position,
-                    player.position
+                Debug.LogError(
+                    "Dark Sorcerer: Boss Health Bar is not assigned! " +
+                    "Assign HealthBarBoss in the Inspector.",
+                    this
                 );
 
-                if (distance > bestDistance)
-                {
-                    bestDistance = distance;
-                    bestPoint = point;
-                }
+                healthBarWarningShown = true;
             }
+
+            return;
         }
 
-        if (bestPoint != null)
-        {
-            if (body != null) body.position = bestPoint.position;
-            else transform.position = new Vector3(bestPoint.position.x, bestPoint.position.y, transform.position.z);
-        }
-
-        FacePlayer();
-
-        yield return new WaitForSeconds(
-            Mathf.Max(
-                0f,
-                teleportDuration - teleportDelay
-            )
+        bossHealthBar.SetHealth(
+            currentHealth,
+            maxHealth
         );
-
-        EndAbility();
     }
 
-    // HEALTH
+    // DAMAGE
 
     public void TakeDamage(int damage)
     {
-        if (!isActiveAndEnabled || isDead || damage <= 0)
+        if (!isActiveAndEnabled ||
+            isDead ||
+            damage <= 0)
             return;
 
         currentHealth = Mathf.Max(
             0,
             currentHealth - damage
         );
-        Debug.Log($"Boss took {damage} damage. HP: {currentHealth}/{maxHealth}");
+
+        UpdateHealthBar();
+
+        Debug.Log(
+            $"Boss took {damage} damage. " +
+            $"HP: {currentHealth}/{maxHealth}"
+        );
 
         if (currentHealth <= 0)
         {
             Die();
             return;
         }
+
+        UpdatePhase();
+    }
+
+    // HEAL
+
+    public void Heal(int amount)
+    {
+        if (isDead || amount <= 0)
+            return;
+
+        currentHealth = Mathf.Min(
+            maxHealth,
+            currentHealth + amount
+        );
+
+        UpdateHealthBar();
+
+        Debug.Log(
+            $"Boss healed. HP: {currentHealth}/{maxHealth}"
+        );
 
         UpdatePhase();
     }
@@ -569,6 +560,8 @@ public class DarkSorcererAI : MonoBehaviour
         isAttacking = false;
 
         StopAllCoroutines();
+
+        UpdateHealthBar();
 
         animator.SetBool("IsMoving", false);
         animator.enabled = false;
@@ -619,6 +612,7 @@ public class DarkSorcererAI : MonoBehaviour
             return;
 
         currentHealth = maxHealth;
+        UpdateHealthBar();
         UpdatePhase();
     }
 
@@ -636,6 +630,7 @@ public class DarkSorcererAI : MonoBehaviour
             )
         );
 
+        UpdateHealthBar();
         UpdatePhase();
     }
 
@@ -652,6 +647,7 @@ public class DarkSorcererAI : MonoBehaviour
             )
         );
 
+        UpdateHealthBar();
         UpdatePhase();
     }
 
@@ -679,23 +675,5 @@ public class DarkSorcererAI : MonoBehaviour
             transform.position,
             castRange
         );
-
-        Gizmos.color = Color.red;
-
-        Gizmos.DrawWireSphere(
-            transform.position,
-            areaAttackRadius
-        );
-
-        Gizmos.color = Color.green;
-        Gizmos.DrawWireSphere(transform.position, meleeRange);
-
-        Gizmos.color = Color.cyan;
-
-        Gizmos.DrawWireSphere(
-            transform.position,
-            teleportTriggerDistance
-        );
     }
 }
-
