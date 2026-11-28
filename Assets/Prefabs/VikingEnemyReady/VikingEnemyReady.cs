@@ -227,8 +227,20 @@ public class VikingEnemyReady : MonoBehaviour
             PlayerHealth health =
                 player.GetComponent<PlayerHealth>();
 
+            if (health == null)
+            {
+                health = player.GetComponentInParent<PlayerHealth>();
+            }
+
             if (health != null)
+            {
                 health.TakeDamage(damage);
+                Debug.Log("Viking hit Knight for " + damage + " damage!");
+            }
+            else
+            {
+                Debug.LogError("PlayerHealth not found on Knight!");
+            }
         }
 
         yield return new WaitForSeconds(
