@@ -24,6 +24,9 @@ public class KnightController : MonoBehaviour
     [Header("Interact")]
     public float interactRange = 1f;
 
+    [Header("Spawn")]
+    [SerializeField] private Transform playerSpawnPoint;
+
     private Rigidbody2D rb;
     private Animator anim;
     private SpriteRenderer sr;
@@ -58,6 +61,22 @@ public class KnightController : MonoBehaviour
 
         rb.gravityScale = 0f;
         rb.freezeRotation = true;
+    }
+
+    private void Start()
+    {
+        if (playerSpawnPoint != null)
+        {
+            transform.position = playerSpawnPoint.position;
+            rb.position = playerSpawnPoint.position;
+            rb.linearVelocity = Vector2.zero;
+
+            Debug.Log("Knight spawned at PlayerSpawnPoint!");
+        }
+        else
+        {
+            Debug.LogError("PlayerSpawnPoint is not assigned!");
+        }
     }
 
     private void Update()

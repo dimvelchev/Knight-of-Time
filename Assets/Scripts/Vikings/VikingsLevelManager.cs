@@ -1,4 +1,5 @@
 
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -25,6 +26,11 @@ public class VikingsLevelManager : MonoBehaviour
     [SerializeField] private GameObject villageCapturedPanel;
     [SerializeField] private GameObject gameOverPanel;
 
+    [Header("Popup Animation")]
+    [SerializeField] private float popupDuration = 0.4f;
+    [SerializeField] private float startScale = 0.7f;
+    [SerializeField] private float overshootScale = 1.08f;
+
     [Header("Level State")]
     [SerializeField] private LevelState currentState = LevelState.Intro;
 
@@ -45,11 +51,17 @@ public class VikingsLevelManager : MonoBehaviour
 
         currentState = LevelState.Intro;
 
-        victoryPanel.SetActive(false);
-        villageCapturedPanel.SetActive(false);
-        gameOverPanel.SetActive(false);
+        if (victoryPanel != null)
+            victoryPanel.SetActive(false);
 
-        countdownTimer.OnTimeExpired.AddListener(Victory);
+        if (villageCapturedPanel != null)
+            villageCapturedPanel.SetActive(false);
+
+        if (gameOverPanel != null)
+            gameOverPanel.SetActive(false);
+
+        if (countdownTimer != null)
+            countdownTimer.OnTimeExpired.AddListener(Victory);
 
         if (playerMovement != null)
             playerMovement.enabled = false;
@@ -59,8 +71,11 @@ public class VikingsLevelManager : MonoBehaviour
     {
         if (currentState == LevelState.Intro)
         {
-            enemySpawner.StopSpawning();
-            countdownTimer.StopCountdown();
+            if (enemySpawner != null)
+                enemySpawner.StopSpawning();
+
+            if (countdownTimer != null)
+                countdownTimer.StopCountdown();
         }
     }
 
@@ -74,8 +89,11 @@ public class VikingsLevelManager : MonoBehaviour
         if (playerMovement != null)
             playerMovement.enabled = true;
 
-        countdownTimer.StartCountdown();
-        enemySpawner.StartSpawning();
+        if (countdownTimer != null)
+            countdownTimer.StartCountdown();
+
+        if (enemySpawner != null)
+            enemySpawner.StartSpawning();
 
         Debug.Log("Viking Level: Gameplay Started!");
     }
@@ -87,8 +105,10 @@ public class VikingsLevelManager : MonoBehaviour
 
         VikingArmorProgress.GiveArmorToPlayer();
 
-        Debug.Log("Armor Owner: " +
-            VikingArmorProgress.CurrentOwner);
+        Debug.Log(
+            "Armor Owner: " +
+            VikingArmorProgress.CurrentOwner
+        );
 
         EndLevel(LevelState.Victory);
     }
@@ -100,8 +120,10 @@ public class VikingsLevelManager : MonoBehaviour
 
         VikingArmorProgress.GiveArmorToBoss();
 
-        Debug.Log("Armor Owner: " +
-            VikingArmorProgress.CurrentOwner);
+        Debug.Log(
+            "Armor Owner: " +
+            VikingArmorProgress.CurrentOwner
+        );
 
         EndLevel(LevelState.VillageCaptured);
     }
@@ -114,6 +136,8 @@ public class VikingsLevelManager : MonoBehaviour
         EndLevel(LevelState.GameOver);
     }
 
+    // ---------- End Level ----------
+
     private void EndLevel(LevelState newState)
     {
         if (!IsPlaying)
@@ -121,26 +145,34 @@ public class VikingsLevelManager : MonoBehaviour
 
         currentState = newState;
 
-        countdownTimer.StopCountdown();
-        enemySpawner.StopSpawning();
+        if (countdownTimer != null)
+            countdownTimer.StopCountdown();
+
+        if (enemySpawner != null)
+            enemySpawner.StopSpawning();
 
         if (playerMovement != null)
             playerMovement.enabled = false;
 
+        GameObject resultPanel = null;
+
         if (currentState == LevelState.Victory)
         {
-            victoryPanel.transform.SetAsLastSibling();
-            victoryPanel.SetActive(true);
+            resultPanel = victoryPanel;
         }
         else if (currentState == LevelState.VillageCaptured)
         {
-            villageCapturedPanel.transform.SetAsLastSibling();
-            villageCapturedPanel.SetActive(true);
+            resultPanel = villageCapturedPanel;
         }
         else if (currentState == LevelState.GameOver)
         {
-            gameOverPanel.transform.SetAsLastSibling();
-            gameOverPanel.SetActive(true);
+            resultPanel = gameOverPanel;
+        }
+
+        if (resultPanel != null)
+        {
+            resultPanel.transform.SetAsLastSibling();
+            StartCoroutine(ShowPopup(resultPanel));
         }
 
         Time.timeScale = 0f;
@@ -148,6 +180,86 @@ public class VikingsLevelManager : MonoBehaviour
 
         Debug.Log("Level Result: " + currentState);
     }
+
+    // ---------- Popup Animation ----------
+
+    private IEnumerator ShowPopup(GameObject panel)
+    {
+        RectTransform rect =
+            panel.GetComponent<RectTransform>();
+
+        if (rect == null)
+        {
+            panel.SetActive(true);
+            yield break;
+        }
+
+        CanvasGroup canvasGroup =
+            panel.GetComponent<CanvasGroup>();
+
+        if (canvasGroup == null)
+            canvasGroup = panel.AddComponent<CanvasGroup>();
+
+        panel.SetActive(true);
+
+        Vector3 finalScale = Vector3.one;
+
+        rect.localScale =
+            finalScale * startScale;
+
+        canvasGroup.alpha = 0f;
+
+        float elapsed = 0f;
+
+        float firstPhase = 0.7f;
+
+        while (elapsed < popupDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+
+            float progress = Mathf.Clamp01(
+                elapsed / popupDuration
+            );
+
+            canvasGroup.alpha = progress;
+
+            if (progress < firstPhase)
+            {
+                float t = progress / firstPhase;
+
+                float scale = Mathf.Lerp(
+                    startScale,
+                    overshootScale,
+                    Mathf.SmoothStep(0f, 1f, t)
+                );
+
+                rect.localScale = finalScale * scale;
+            }
+            else
+            {
+                float t =
+                    (progress - firstPhase) /
+                    (1f - firstPhase);
+
+                float scale = Mathf.Lerp(
+                    overshootScale,
+                    1f,
+                    Mathf.SmoothStep(0f, 1f, t)
+                );
+
+                rect.localScale = finalScale * scale;
+            }
+
+            yield return null;
+        }
+
+        rect.localScale = finalScale;
+        canvasGroup.alpha = 1f;
+
+        Debug.Log("Result popup animation completed!");
+    }
+
+    // ---------- Testing ----------
 
     [ContextMenu("Test Village Captured")]
     private void TestVillageCaptured()
@@ -163,6 +275,8 @@ public class VikingsLevelManager : MonoBehaviour
             GameOver();
     }
 
+    // ---------- Cleanup ----------
+
     private void OnDestroy()
     {
         if (countdownTimer != null)
@@ -173,6 +287,8 @@ public class VikingsLevelManager : MonoBehaviour
         if (gamePaused)
             Time.timeScale = 1f;
     }
+
+    // ---------- Scene Navigation ----------
 
     public void ContinueToNextLevel()
     {
