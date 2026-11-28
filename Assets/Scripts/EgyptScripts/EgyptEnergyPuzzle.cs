@@ -4,6 +4,7 @@ using UnityEngine.UI;
 using UnityEngine.Events;
 using TMPro;
 using System.Collections.Generic;
+using System.Collections;
 
 public class EgyptEnergyPuzzle : MonoBehaviour
 {
@@ -206,20 +207,37 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     // TILE ROTATION
     // =====================================
 
+
+    private void CheckAutomaticSolution()
+    {
+        if (!isPlaying || IsSolved)
+            return;
+
+        for (int i = 0; i < 9; i++)
+        {
+            if (!powered[i])
+                return;
+        }
+
+        StartCoroutine(SolvePuzzle());
+    }
+
     private void RotateTile(int index)
     {
-        if (!isPlaying || IsSolved || hasEnded)
+        if (!isPlaying || IsSolved)
             return;
 
         if (index == 0 || index == 8)
             return;
 
-        rotations[index] =
-            (rotations[index] + 1) % 4;
+        rotations[index] = (rotations[index] + 1) % 4;
 
         SetResult("");
         UpdateEnergy();
+
+        CheckAutomaticSolution();
     }
+
 
     private bool HasPort(int index, int direction)
     {
@@ -438,34 +456,28 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     // SUCCESS
     // =====================================
 
-    private void SolvePuzzle()
-    {
-        if (hasEnded || IsSolved)
-            return;
 
+    private IEnumerator SolvePuzzle()
+    {
+        if (IsSolved)
+            yield break;
+
+        // Immediately stop the timer
         IsSolved = true;
-        hasEnded = true;
         isPlaying = false;
 
         UpdateVisuals();
 
         SetResult("The treasure is unlocked!");
 
-        Debug.Log("TREASURE PUZZLE SOLVED!");
+        Debug.Log("PUZZLE SOLVED! TIMER STOPPED!");
 
-        if (treasurePuzzleFlow != null)
-        {
-            treasurePuzzleFlow.OnPuzzleSolved();
-        }
-        else
-        {
-            Debug.LogError(
-                "TreasurePuzzleFlow is not assigned!"
-            );
-        }
+        yield return new WaitForSecondsRealtime(0.3f);
 
+        // Start the success sequence
         onPuzzleSolved?.Invoke();
     }
+
 
     // =====================================
     // UI

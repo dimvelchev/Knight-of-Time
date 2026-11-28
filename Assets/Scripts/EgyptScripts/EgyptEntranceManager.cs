@@ -38,16 +38,11 @@ public class EgyptEntranceManager : MonoBehaviour
 
     private void Awake()
     {
-        // First room borders ON.
         SetBorderColliders(startBordersRoot, true);
 
-        // Labyrinth colliders OFF at the beginning.
         if (labyrinthColliders != null)
-        {
             labyrinthColliders.SetActive(false);
-        }
 
-        // Black screen initially invisible.
         if (blackScreen != null)
         {
             blackScreen.alpha = 0f;
@@ -62,17 +57,15 @@ public class EgyptEntranceManager : MonoBehaviour
 
     public void EnterTopDoor()
     {
-        if (transitioning)
-            return;
-
-        if (!CanEnter())
+        if (transitioning || !CanEnter())
             return;
 
         Debug.Log("TOP DOOR SELECTED - EYE OF HORUS");
 
         BeginEntrance(
             topDoorAnimation,
-            EgyptArtifactChoice.EyeOfHorus
+            EgyptArtifactChoice.EyeOfHorus,
+            EgyptDoorChoice.TopDoor
         );
     }
 
@@ -82,17 +75,15 @@ public class EgyptEntranceManager : MonoBehaviour
 
     public void EnterBottomDoor()
     {
-        if (transitioning)
-            return;
-
-        if (!CanEnter())
+        if (transitioning || !CanEnter())
             return;
 
         Debug.Log("BOTTOM DOOR SELECTED - SUN AMULET OF RA");
 
         BeginEntrance(
             bottomDoorAnimation,
-            EgyptArtifactChoice.SunAmuletOfRa
+            EgyptArtifactChoice.SunAmuletOfRa,
+            EgyptDoorChoice.BottomDoor
         );
     }
 
@@ -123,7 +114,8 @@ public class EgyptEntranceManager : MonoBehaviour
 
     private void BeginEntrance(
         EgyptDoorController door,
-        EgyptArtifactChoice choice)
+        EgyptArtifactChoice artifactChoice,
+        EgyptDoorChoice doorChoice)
     {
         if (transitioning)
             return;
@@ -149,8 +141,8 @@ public class EgyptEntranceManager : MonoBehaviour
 
         transitioning = true;
 
-        // SAVE PLAYER CHOICE
-        if (choice == EgyptArtifactChoice.EyeOfHorus)
+        // SAVE ARTIFACT CHOICE
+        if (artifactChoice == EgyptArtifactChoice.EyeOfHorus)
         {
             GameProgressManager.Instance.ChooseHorusPath();
         }
@@ -159,18 +151,26 @@ public class EgyptEntranceManager : MonoBehaviour
             GameProgressManager.Instance.ChooseRaPath();
         }
 
-        Debug.Log(
-            "Opening door: " + door.name +
-            " | Artifact: " + choice
-        );
-
-        // Freeze Knight.
-        if (knightController != null)
+        // SAVE PHYSICAL DOOR CHOICE
+        if (doorChoice == EgyptDoorChoice.TopDoor)
         {
-            knightController.CanControl = false;
+            GameProgressManager.Instance.ChooseTopEgyptDoor();
+        }
+        else
+        {
+            GameProgressManager.Instance.ChooseBottomEgyptDoor();
         }
 
-        // Open the selected door.
+        Debug.Log(
+            "Door: " + doorChoice +
+            " | Artifact: " + artifactChoice
+        );
+
+        // FREEZE KNIGHT
+        if (knightController != null)
+            knightController.CanControl = false;
+
+        // OPEN SELECTED DOOR
         door.OpenDoor();
 
         StartCoroutine(EnterDungeon());
@@ -182,13 +182,16 @@ public class EgyptEntranceManager : MonoBehaviour
 
     private IEnumerator EnterDungeon()
     {
-        // Wait for door opening animation.
         yield return new WaitForSecondsRealtime(
             doorOpeningWait
         );
 
-        // START BLACK SCREEN
+        // BLACK SCREEN
         blackScreen.gameObject.SetActive(true);
+
+        blackScreen.transform.SetAsLastSibling();
+
+        blackScreen.alpha = 0f;
         blackScreen.blocksRaycasts = true;
 
         yield return Fade(1f);
@@ -197,7 +200,6 @@ public class EgyptEntranceManager : MonoBehaviour
         if (pharaohObject != null)
         {
             pharaohObject.SetActive(false);
-
             Debug.Log("PHARAOH DISABLED!");
         }
 
@@ -212,21 +214,16 @@ public class EgyptEntranceManager : MonoBehaviour
 
         Debug.Log("FIRST ROOM BORDERS DISABLED!");
 
-        // =====================================
-        // ACTIVATE LABYRINTH COLLIDERS
-        // =====================================
-
+        // ACTIVATE DUNGEON COLLIDERS
         labyrinthColliders.SetActive(true);
 
         Physics2D.SyncTransforms();
 
         Debug.Log("LABYRINTH COLLIDERS ACTIVATED!");
 
-        // =====================================
-        // MOVE KNIGHT INTO DUNGEON
-        // =====================================
-
-        Rigidbody2D rb = knight.GetComponent<Rigidbody2D>();
+        // MOVE KNIGHT TO DUNGEON
+        Rigidbody2D rb =
+            knight.GetComponent<Rigidbody2D>();
 
         if (rb != null)
         {
@@ -247,17 +244,16 @@ public class EgyptEntranceManager : MonoBehaviour
             blackHoldDuration
         );
 
-        // FADE BACK INTO DUNGEON
+        // FADE BACK
         yield return Fade(0f);
 
         blackScreen.blocksRaycasts = false;
+        blackScreen.interactable = false;
         blackScreen.gameObject.SetActive(false);
 
-        // RESTORE KNIGHT CONTROL
+        // RESTORE KNIGHT
         if (knightController != null)
-        {
             knightController.CanControl = true;
-        }
 
         transitioning = false;
 
@@ -265,7 +261,7 @@ public class EgyptEntranceManager : MonoBehaviour
     }
 
     // =========================================
-    // FIRST ROOM BORDER COLLIDERS
+    // BORDER COLLIDERS
     // =========================================
 
     private void SetBorderColliders(
@@ -274,7 +270,9 @@ public class EgyptEntranceManager : MonoBehaviour
     {
         if (borderRoot == null)
         {
-            Debug.LogWarning("First room border root is not assigned!");
+            Debug.LogWarning(
+                "First room border root is not assigned!"
+            );
             return;
         }
 
@@ -317,9 +315,7 @@ public class EgyptEntranceManager : MonoBehaviour
             );
 
             progress = Mathf.SmoothStep(
-                0f,
-                1f,
-                progress
+                0f, 1f, progress
             );
 
             blackScreen.alpha = Mathf.Lerp(

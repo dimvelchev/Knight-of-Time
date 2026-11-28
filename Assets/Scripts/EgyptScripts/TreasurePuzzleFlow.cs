@@ -1,6 +1,7 @@
 ﻿
 using System.Collections;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 #if ENABLE_INPUT_SYSTEM
@@ -39,7 +40,7 @@ public class TreasurePuzzleFlow : MonoBehaviour
     [TextArea(3, 5)]
     [SerializeField]
     private string angryPharaohLine =
-        "Ти се провали! Не ми донесе еликсира на вечния живот! Ще си платиш за това! Кълна се, че ще си отмъстя!";
+    "You have failed me! You did not bring me the Elixir of Eternal Life! You will pay for this! I swear I will have my revenge!";
 
     [Header("Victory")]
     [SerializeField] private GameObject victoryPanel;
@@ -100,29 +101,32 @@ public class TreasurePuzzleFlow : MonoBehaviour
         if (puzzlePanel != null)
             puzzlePanel.SetActive(false);
 
-        // Save failure for next level
-        PlayerPrefs.SetInt("Egypt_ElixirBottleBroken", 1);
-        PlayerPrefs.SetInt("Egypt_SerumCollected", 0);
-        PlayerPrefs.SetInt("Egypt_TreasurePuzzleCompleted", 0);
-        PlayerPrefs.Save();
+        // SAVE FAILURE
+        if (GameProgressManager.Instance != null)
+        {
+            GameProgressManager.Instance.MarkElixirBottleBroken();
+            GameProgressManager.Instance.MarkTreasurePuzzleFailed();
+        }
+        else
+        {
+            Debug.LogError("GameProgressManager is missing!");
+        }
 
-        // Ground shake
+        // GROUND SHAKE
         yield return StartCoroutine(ShakeGround());
 
-        // Bottle breaks
+        // BOTTLE BREAK
         yield return StartCoroutine(BreakBottle());
 
-        // Pharaoh dialogue
+        // PHARAOH DIALOGUE
         if (failureDialoguePanel != null)
             failureDialoguePanel.SetActive(true);
 
-        if (speakerText != null)
-            speakerText.text = "ФАРАОН";
+        speakerText.text = "PHARAOH";
 
         if (dialogueText != null)
             dialogueText.text = angryPharaohLine;
 
-        // Wait for player input
         yield return null;
 
         while (!NextPressed())
@@ -139,16 +143,18 @@ public class TreasurePuzzleFlow : MonoBehaviour
     }
 
     // =====================================
-    // GROUND SHAKE ANIMATION
+    // GROUND SHAKE
     // =====================================
 
     private IEnumerator ShakeGround()
     {
         if (shakeTarget == null)
+        {
+            Debug.LogWarning("Shake Target is missing!");
             yield break;
+        }
 
-        Vector3 startPosition =
-            shakeTarget.localPosition;
+        Vector3 startPosition = shakeTarget.localPosition;
 
         float elapsed = 0f;
 
@@ -170,26 +176,34 @@ public class TreasurePuzzleFlow : MonoBehaviour
     }
 
     // =====================================
-    // BOTTLE BREAK ANIMATION
+    // BOTTLE BREAK
     // =====================================
 
     private IEnumerator BreakBottle()
     {
         if (elixirBottle == null)
+        {
+            Debug.LogWarning("Elixir Bottle is missing!");
             yield break;
+        }
 
-        Transform bottle =
-            elixirBottle.transform;
+        Transform bottle = elixirBottle.transform;
 
         Vector3 originalScale = bottle.localScale;
         Quaternion originalRotation = bottle.localRotation;
 
+        // Supports both UI Image and SpriteRenderer.
+        Graphic uiGraphic =
+            elixirBottle.GetComponentInChildren<Graphic>(true);
+
         SpriteRenderer sprite =
-            elixirBottle.GetComponentInChildren<SpriteRenderer>();
+            elixirBottle.GetComponentInChildren<SpriteRenderer>(true);
 
         Color originalColor = Color.white;
 
-        if (sprite != null)
+        if (uiGraphic != null)
+            originalColor = uiGraphic.color;
+        else if (sprite != null)
             originalColor = sprite.color;
 
         float elapsed = 0f;
@@ -210,14 +224,20 @@ public class TreasurePuzzleFlow : MonoBehaviour
                 originalRotation *
                 Quaternion.Euler(0f, 0f, rotation);
 
-            // Shrink bottle
-            float scale =
-                Mathf.Lerp(1f, 0f, progress);
+            // Shrink
+            float scale = Mathf.Lerp(1f, 0f, progress);
 
-            bottle.localScale =
-                originalScale * scale;
+            bottle.localScale = originalScale * scale;
 
-            // Fade out
+            // Fade UI Image
+            if (uiGraphic != null)
+            {
+                Color color = originalColor;
+                color.a = 1f - progress;
+                uiGraphic.color = color;
+            }
+
+            // Fade SpriteRenderer
             if (sprite != null)
             {
                 Color color = originalColor;
@@ -246,20 +266,27 @@ public class TreasurePuzzleFlow : MonoBehaviour
         StartCoroutine(SuccessSequence());
     }
 
+
+
     private IEnumerator SuccessSequence()
     {
         sequenceRunning = true;
 
+        // Freeze the knight
         FreezeKnight(true);
 
+        // Close puzzle
         if (puzzlePanel != null)
             puzzlePanel.SetActive(false);
 
-        // Save success for next level
+        // Save successful result
         PlayerPrefs.SetInt("Egypt_ElixirBottleBroken", 0);
         PlayerPrefs.SetInt("Egypt_SerumCollected", 1);
         PlayerPrefs.SetInt("Egypt_TreasurePuzzleCompleted", 1);
         PlayerPrefs.Save();
+
+        if (GameProgressManager.Instance != null)
+            GameProgressManager.Instance.MarkSerumCollected();
 
         // Open treasure door
         if (treasureDoor != null)
@@ -269,43 +296,32 @@ public class TreasurePuzzleFlow : MonoBehaviour
         else
         {
             Debug.LogError("Treasure Door is missing!");
+            yield break;
         }
 
-        yield return new WaitForSecondsRealtime(
-            doorOpeningDuration
-        );
+        // Wait exactly 2 seconds
+        yield return new WaitForSecondsRealtime(2f);
 
+        // Disable door collider
         if (doorCollider != null)
             doorCollider.enabled = false;
 
-        // Knight enters treasure room
-        if (knight != null && treasureEntryPoint != null)
+        // Hide Knight
+        if (knight != null)
         {
-            while (Vector3.Distance(
-                knight.transform.position,
-                treasureEntryPoint.position) > 0.03f)
-            {
-                knight.transform.position =
-                    Vector3.MoveTowards(
-                        knight.transform.position,
-                        treasureEntryPoint.position,
-                        knightEnterSpeed *
-                        Time.unscaledDeltaTime
-                    );
-
-                yield return null;
-            }
-
-            knight.transform.position =
-                treasureEntryPoint.position;
+            knight.gameObject.SetActive(false);
+            Debug.Log("KNIGHT HIDDEN!");
         }
 
         // Show victory panel
         if (victoryPanel != null)
+        {
             victoryPanel.SetActive(true);
-
-        Debug.Log("TREASURE VICTORY COMPLETED!");
+            Debug.Log("VICTORY PANEL SHOWN!");
+        }
     }
+
+
 
     // =====================================
     // INPUT

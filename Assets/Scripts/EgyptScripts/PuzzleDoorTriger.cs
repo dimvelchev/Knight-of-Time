@@ -1,63 +1,47 @@
 
 using UnityEngine;
 
+[RequireComponent(typeof(Collider2D))]
 public class PuzzleDoorTrigger : MonoBehaviour
 {
-    [Header("Puzzle UI")]
-    [SerializeField] private GameObject puzzlePanel;
+    [Header("Puzzle Manager")]
+    [SerializeField] private EgyptEnergyPuzzle puzzleManager;
 
-    private KnightController currentKnight;
-    private bool puzzleOpened = false;
-
-    private void Start()
+    private void Awake()
     {
-        if (puzzlePanel != null)
-            puzzlePanel.SetActive(false);
+        if (puzzleManager == null)
+        {
+            puzzleManager =
+                FindFirstObjectByType<EgyptEnergyPuzzle>();
+        }
     }
 
     private void OnTriggerEnter2D(Collider2D other)
     {
-        if (puzzleOpened)
-            return;
-
+        // Detect the Knight
         KnightController knight =
-            other.GetComponentInParent<KnightController>();
+            other.GetComponent<KnightController>();
+
+        if (knight == null)
+        {
+            knight =
+                other.GetComponentInParent<KnightController>();
+        }
 
         if (knight == null)
             return;
 
-        currentKnight = knight;
-
-        OpenPuzzle();
-    }
-
-    private void OpenPuzzle()
-    {
-        if (puzzlePanel == null)
+        if (puzzleManager == null)
         {
-            Debug.LogError("Puzzle Panel is not assigned!");
+            Debug.LogError(
+                "EgyptEnergyPuzzle is missing!"
+            );
             return;
         }
 
-        puzzleOpened = true;
+        Debug.Log("KNIGHT ENTERED TREASURE PUZZLE!");
 
-        if (currentKnight != null)
-            currentKnight.CanControl = false;
-
-        puzzlePanel.SetActive(true);
-
-        Debug.Log("TREASURE PUZZLE OPENED!");
-    }
-
-    public void ClosePuzzle()
-    {
-        if (puzzlePanel != null)
-            puzzlePanel.SetActive(false);
-
-        if (currentKnight != null)
-            currentKnight.CanControl = true;
-
-        puzzleOpened = false;
-        currentKnight = null;
+        // Start the actual puzzle
+        puzzleManager.OpenPuzzle();
     }
 }
