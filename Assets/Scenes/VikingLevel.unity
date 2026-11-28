@@ -156,6 +156,43 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3929847091947094267, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
   m_PrefabInstance: {fileID: 4475315357942579451}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1905829222 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1663009259440179835, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+  m_PrefabInstance: {fileID: 7107753903995394188}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1905829230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1905829222}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55a3ae1987662fd428c5cd5f2e40758f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VikingEnemyReady
+  maxHealth: 2
+  walkSpeed: 1.6
+  detectionRange: 4
+  chaseRange: 6
+  attackRange: 0.8
+  attackCooldown: 1
+  attackDuration: 0.7
+  damageDelay: 0.3
+  minDamage: 5
+  maxDamage: 10
+  hasDamageArtifact: 0
+  damageArtifactBonus: 0.1
+  gate: {fileID: 0}
+  player: {fileID: 0}
+  idle: []
+  walk: []
+  attack: []
+  death: []
+  fps: 8
+  damageColor: {r: 1, g: 0.35, b: 0.35, a: 1}
 --- !u!1001 &186605729793766184
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -511,7 +548,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1663009259440179835, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1905829230}
   m_SourcePrefab: {fileID: 100100000, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
 --- !u!1001 &7115763133587017177
 PrefabInstance:
