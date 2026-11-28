@@ -41,14 +41,19 @@ public class VikingEnemyReady : MonoBehaviour
     public Sprite[] death;
     public float fps = 8f;
 
-    [Header("Damage Effect")]
-    public Color damageColor =
-        new Color(1f, 0.35f, 0.35f);
-
+    [Header("Hit Effect")]
+    public Color damageColor = new Color(1f, 0.1f, 0.1f);
     public float flashDuration = 0.12f;
+
+    [Header("Death Effect")]
+    public Color deathColor = Color.red;
+    public float deathFallDuration = 0.45f;
+    public float deathRotation = 90f;
+    public float deathDestroyDelay = 0.8f;
 
     private Rigidbody2D rb;
     private SpriteRenderer sr;
+    private BoxCollider2D box;
 
     private bool attacking;
     private bool dead;
@@ -67,6 +72,7 @@ public class VikingEnemyReady : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         sr = GetComponent<SpriteRenderer>();
+        box = GetComponent<BoxCollider2D>();
 
         currentHealth = maxHealth;
         originalColor = sr.color;
@@ -77,6 +83,8 @@ public class VikingEnemyReady : MonoBehaviour
 
         Debug.Log("Viking created. HP: " + currentHealth);
     }
+
+    // ---------- Targets ----------
 
     public void SetTargets(
         Transform gateTarget,
@@ -98,6 +106,8 @@ public class VikingEnemyReady : MonoBehaviour
         }
     }
 
+    // ---------- AI ----------
+
     private void Update()
     {
         if (dead)
@@ -111,8 +121,10 @@ public class VikingEnemyReady : MonoBehaviour
         {
             if (player != null &&
                 chasingPlayer &&
-                Vector2.Distance(transform.position,
-                    player.position) > attackRange + 0.1f)
+                Vector2.Distance(
+                    transform.position,
+                    player.position
+                ) > attackRange + 0.1f)
             {
                 CancelAttack();
             }
@@ -254,13 +266,16 @@ public class VikingEnemyReady : MonoBehaviour
             if (health == null)
                 health = player.GetComponentInParent<PlayerHealth>();
 
+            if (health == null)
+                health = player.GetComponentInChildren<PlayerHealth>();
+
             if (health != null)
             {
                 health.TakeDamage(damage);
 
                 Debug.Log(
-                    "Viking hit Knight for " + damage +
-                    " damage!"
+                    "Viking hit Knight for " +
+                    damage + " damage!"
                 );
             }
             else
@@ -308,18 +323,21 @@ public class VikingEnemyReady : MonoBehaviour
         );
 
         Debug.Log(
-            "VIKING RECEIVED DAMAGE: " + damage +
-            " | HP LEFT: " + currentHealth +
+            "VIKING HIT! Damage: " + damage +
+            " | HP: " + currentHealth +
             "/" + maxHealth
         );
+
+        if (currentHealth <= 0)
+        {
+            Die();
+            return;
+        }
 
         if (flashCoroutine != null)
             StopCoroutine(flashCoroutine);
 
         flashCoroutine = StartCoroutine(DamageFlash());
-
-        if (currentHealth <= 0)
-            Die();
     }
 
     private IEnumerator DamageFlash()
@@ -349,23 +367,116 @@ public class VikingEnemyReady : MonoBehaviour
         if (attackCoroutine != null)
             StopCoroutine(attackCoroutine);
 
+        if (animationCoroutine != null)
+            StopCoroutine(animationCoroutine);
+
         if (flashCoroutine != null)
             StopCoroutine(flashCoroutine);
 
-        sr.color = originalColor;
+        currentAnimation = null;
 
-        Play(death);
+        // Disable collider.
+        if (box != null)
+            box.enabled = false;
+
+        // Stop physics.
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+        rb.bodyType = RigidbodyType2D.Kinematic;
+
+        // Make Viking red.
+        sr.color = deathColor;
 
         Debug.Log("VIKING DIED!");
 
-        Destroy(gameObject, 1f);
+        StartCoroutine(DeathRoutine());
+    }
+
+    private IEnumerator DeathRoutine()
+    {
+        Quaternion startRotation = transform.localRotation;
+
+        Quaternion targetRotation =
+            startRotation *
+            Quaternion.Euler(0f, 0f, deathRotation);
+
+        Vector3 startScale = transform.localScale;
+
+        Vector3 targetScale = new Vector3(
+            startScale.x,
+            startScale.y * 0.75f,
+            startScale.z
+        );
+
+        int frameCount =
+            death != null ? death.Length : 0;
+
+        float elapsed = 0f;
+
+        // Play death animation while falling.
+        while (elapsed < deathFallDuration)
+        {
+            float progress = Mathf.Clamp01(
+                elapsed / Mathf.Max(deathFallDuration, 0.01f)
+            );
+
+            float smooth = Mathf.SmoothStep(
+                0f, 1f, progress
+            );
+
+            transform.localRotation = Quaternion.Slerp(
+                startRotation,
+                targetRotation,
+                smooth
+            );
+
+            transform.localScale = Vector3.Lerp(
+                startScale,
+                targetScale,
+                smooth
+            );
+
+            if (frameCount > 0)
+            {
+                int frame = Mathf.Min(
+                    Mathf.FloorToInt(progress * frameCount),
+                    frameCount - 1
+                );
+
+                if (death[frame] != null)
+                    sr.sprite = death[frame];
+            }
+
+            // Keep the Viking red.
+            sr.color = deathColor;
+
+            elapsed += Time.deltaTime;
+
+            yield return null;
+        }
+
+        transform.localRotation = targetRotation;
+        transform.localScale = targetScale;
+
+        if (frameCount > 0 &&
+            death[frameCount - 1] != null)
+        {
+            sr.sprite = death[frameCount - 1];
+        }
+
+        sr.color = deathColor;
+
+        yield return new WaitForSeconds(deathDestroyDelay);
+
+        Destroy(gameObject);
     }
 
     // ---------- Movement ----------
 
     private void StopMovement()
     {
-        rb.linearVelocity = Vector2.zero;
+        if (rb != null)
+            rb.linearVelocity = Vector2.zero;
     }
 
     private void Face(Vector3 position)
@@ -399,7 +510,8 @@ public class VikingEnemyReady : MonoBehaviour
 
         while (true)
         {
-            sr.sprite = frames[index];
+            if (frames[index] != null)
+                sr.sprite = frames[index];
 
             yield return new WaitForSeconds(
                 1f / Mathf.Max(fps, 1f)
@@ -408,6 +520,8 @@ public class VikingEnemyReady : MonoBehaviour
             index = (index + 1) % frames.Length;
         }
     }
+
+    // ---------- Gameplay State ----------
 
     private bool GameplayActive
     {
