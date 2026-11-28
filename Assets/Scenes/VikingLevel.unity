@@ -2568,6 +2568,59 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
   pauseMenu: {fileID: 1487785840}
   levelManager: {fileID: 5199782}
+--- !u!1 &1414933574
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1414933576}
+  - component: {fileID: 1414933575}
+  m_Layer: 0
+  m_Name: GameAudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1414933575
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414933574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17c68249df11b5b4ba39645af01df7aa, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameAudioManager
+  sfxSource: {fileID: 0}
+  musicSource: {fileID: 0}
+  hitSound: {fileID: 8300000, guid: dc8bc7d8aa74e364696c4525a48ccd6b, type: 3}
+  missSound: {fileID: 8300000, guid: 89fc7f57da3724644b3dffb76b8f1137, type: 3}
+  vikingGrunt: {fileID: 0}
+  knightGrunt: {fileID: 8300000, guid: d42da56842d096443bbcfb4b74580dc9, type: 3}
+  vikingsMusic: {fileID: 8300000, guid: f7f5700115dd67a44bb7055efb7b4ee7, type: 3}
+  sfxVolume: 0.561
+  musicVolume: 0.207
+--- !u!4 &1414933576
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1414933574}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 754.5958, y: 753.08246, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1487785840 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3438534989055822513, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
@@ -3135,7 +3188,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5616647461973793408, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5920719212311245119, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -3337,6 +3390,18 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 512139675}
     - target: {fileID: 5240745307754398962, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5240745307754398962, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5240745307754398962, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5240745307754398962, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
       propertyPath: m_LocalPosition.y
       value: -1.36
       objectReference: {fileID: 0}
@@ -3523,3 +3588,4 @@ SceneRoots:
   - {fileID: 8514420894068649008}
   - {fileID: 6103005449092125750}
   - {fileID: 7107753903995394188}
+  - {fileID: 1414933576}

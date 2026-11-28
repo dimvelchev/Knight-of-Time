@@ -72,6 +72,11 @@ public class KnightHealth : MonoBehaviour
         if (isDead || amount <= 0)
             return;
 
+        if (GameAudioManager.Instance != null)
+        {
+            GameAudioManager.Instance.PlayKnightGrunt();
+        }
+
         float finalDamage = amount;
 
         if (damageArtifactActive)
@@ -195,6 +200,32 @@ public class KnightHealth : MonoBehaviour
 
         onDeath?.Invoke();
     }
+
+
+public void IncreaseMaxHealth(int amount, bool fillAddedHealth = true)
+{
+    if (amount <= 0 || isDead)
+        return;
+
+    maxHealth += amount;
+
+    if (fillAddedHealth)
+        currentHealth += amount;
+
+    currentHealth = Mathf.Clamp(
+        currentHealth,
+        0,
+        maxHealth
+    );
+
+    UpdateHealthBar();
+
+    Debug.Log(
+        "MAX HEALTH INCREASED! HP: " +
+        currentHealth + "/" + maxHealth
+    );
+}
+
 
     // ---------- TESTING ----------
 

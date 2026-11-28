@@ -386,6 +386,81 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2901550127237260795, guid: 870829045f9f60140b0a4b4241ac16ed, type: 3}
   m_PrefabInstance: {fileID: 112204039}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &122488139
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 122488140}
+  - component: {fileID: 122488142}
+  - component: {fileID: 122488141}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &122488140
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122488139}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 22.606901, y: 12.303077, z: 12.303077}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 690792942}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &122488141
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122488139}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 0, g: 0, b: 0, a: 0.7058824}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &122488142
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 122488139}
+  m_CullTransparentMesh: 1
 --- !u!1 &145655182
 GameObject:
   m_ObjectHideFlags: 0
@@ -560,6 +635,53 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &373209175
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 373209177}
+  - component: {fileID: 373209176}
+  m_Layer: 0
+  m_Name: ThirdLevelArmorBonus
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &373209176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373209175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2efdbf7db58cff4b89ffb103f6fe6db, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThirdLevelArmorBonus
+  playerHealth: {fileID: 823379740}
+  bossHealthObject: {fileID: 1119274491}
+  bonusHealth: 30
+--- !u!4 &373209177
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 373209175}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 932.57983, y: 571.7045, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1720,13 +1842,29 @@ PrefabInstance:
       propertyPath: m_SizeDelta.x
       value: 720
       objectReference: {fileID: 0}
+    - target: {fileID: 201, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2.0078
+      objectReference: {fileID: 0}
+    - target: {fileID: 201, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2.0078
+      objectReference: {fileID: 0}
+    - target: {fileID: 201, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2.0078
+      objectReference: {fileID: 0}
     - target: {fileID: 203, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: d8f898b5fa8ec8f439cc0501898ab3b6, type: 3}
     - target: {fileID: 301, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -117
+      objectReference: {fileID: 0}
+    - target: {fileID: 301, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -110
+      value: -103
       objectReference: {fileID: 0}
     - target: {fileID: 303, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
       propertyPath: m_Sprite
@@ -1735,6 +1873,9 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 101, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
+      insertIndex: 0
+      addedObject: {fileID: 122488140}
     - targetCorrespondingSourceObject: {fileID: 201, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1568205061}
@@ -1946,6 +2087,10 @@ PrefabInstance:
       propertyPath: damage
       value: 20
       objectReference: {fileID: 0}
+    - target: {fileID: 1450567862378707605, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      propertyPath: moveSpeed
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 2046248218823121127, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -2025,6 +2170,17 @@ SpriteRenderer:
   m_CorrespondingSourceObject: {fileID: 52202398421861614, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
   m_PrefabInstance: {fileID: 823379737}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &823379740 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3569882820953544322, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+  m_PrefabInstance: {fileID: 823379737}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 988191236b200644fb96d8e2a0d94c0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::KnightHealth
 --- !u!1 &881209521
 GameObject:
   m_ObjectHideFlags: 0
@@ -2474,7 +2630,7 @@ MonoBehaviour:
   currentHealth: 200
   bossHealthBar: {fileID: 1399507814}
   chasePlayer: 1
-  moveSpeed: 1.2
+  moveSpeed: 1.9
   stoppingDistance: 0.8
   movementObstacleLayers:
     serializedVersion: 2
@@ -2505,7 +2661,19 @@ MonoBehaviour:
   destroySummonedKnightsOnDeath: 1
   onDeath:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1839172422}
+        m_TargetAssemblyTypeName: MedievalLevelManager, Assembly-CSharp
+        m_MethodName: Victory
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   currentPhase: 1
   isAttacking: 0
   isDead: 0
@@ -2997,7 +3165,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -110}
+  m_AnchoredPosition: {x: 122, y: -103}
   m_SizeDelta: {x: 216, y: 68}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1568205062
@@ -4430,3 +4598,4 @@ SceneRoots:
   - {fileID: 823379737}
   - {fileID: 1839172420}
   - {fileID: 1537142060}
+  - {fileID: 373209177}

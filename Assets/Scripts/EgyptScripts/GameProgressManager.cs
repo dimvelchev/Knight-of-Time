@@ -1,8 +1,6 @@
-using UnityEngine;
 
-// ==========================================
-// EGYPT ENUMS
-// ==========================================
+
+using UnityEngine;
 
 public enum EgyptArtifactChoice
 {
@@ -10,17 +8,6 @@ public enum EgyptArtifactChoice
     SunAmuletOfRa,
     EyeOfHorus
 }
-
-public enum EgyptDoorChoice
-{
-    None,
-    TopDoor,
-    BottomDoor
-}
-
-// ==========================================
-// VIKINGS ENUMS
-// ==========================================
 
 public enum VillageResult
 {
@@ -36,45 +23,35 @@ public enum VikingArmorOwner
     Boss
 }
 
-// ==========================================
-// GAME PROGRESS MANAGER
-// ==========================================
-
 public class GameProgressManager : MonoBehaviour
 {
     public static GameProgressManager Instance { get; private set; }
 
-    // ======================================
-    // EGYPT PROGRESS
-    // ======================================
-
     [Header("Egypt Progress")]
     public bool PharaohQuestCompleted { get; private set; }
-    public EgyptArtifactChoice EgyptChoice { get; private set; }
-    public EgyptDoorChoice SelectedEgyptDoor { get; private set; }
-    public bool SerumCollected { get; private set; }
-    public bool ElixirBottleBroken { get; private set; }
-    public bool TreasurePuzzleCompleted { get; private set; }
-    public bool EgyptLevelCompleted { get; private set; }
 
-    // ======================================
-    // PHARAOH CURSE
-    // ======================================
+    public EgyptArtifactChoice EgyptChoice { get; private set; }
+
+    public bool SerumCollected { get; private set; }
+
+    public bool EgyptLevelCompleted { get; private set; }
 
     [Header("Pharaoh Curse")]
     public bool FirstPuzzleAttemptRecorded { get; private set; }
-    public bool FirstPuzzleAttemptSolved { get; private set; }
-    public bool PharaohCurse { get; private set; }
-    public bool PharaohCurseActivated { get; private set; }
 
-    // ======================================
-    // VIKINGS PROGRESS
-    // ======================================
+    public bool FirstPuzzleAttemptSolved { get; private set; }
+
+    public bool PharaohCurse { get; private set; }
+
+    public bool PharaohCurseActivated { get; private set; }
 
     [Header("Vikings Progress")]
     public VillageResult CurrentVillageResult { get; private set; }
+
     public VikingArmorOwner CurrentArmorOwner { get; private set; }
+
     public bool SecondLevelCompleted { get; private set; }
+
     public bool SecondLevelWon { get; private set; }
 
     public bool VillageSaved =>
@@ -89,10 +66,6 @@ public class GameProgressManager : MonoBehaviour
     public bool BossHasArmor =>
         CurrentArmorOwner == VikingArmorOwner.Boss;
 
-    // ======================================
-    // ARTIFACT CHECKS
-    // ======================================
-
     [Header("Artifact Checks")]
     public bool HasDamageBoost =>
         EgyptChoice == EgyptArtifactChoice.SunAmuletOfRa;
@@ -106,17 +79,15 @@ public class GameProgressManager : MonoBehaviour
     public bool HasVikingArmor =>
         PlayerHasArmor;
 
-    // ======================================
     // SAVE KEYS
-    // ======================================
 
     private const string QuestKey = "PharaohQuestCompleted";
     private const string ChoiceKey = "EgyptArtifactChoice";
     private const string SerumKey = "SerumCollected";
 
-    private const string EgyptDoorKey = "EgyptDoorChoice";
-    private const string ElixirBrokenKey = "EgyptElixirBroken";
-    private const string TreasurePuzzleKey = "EgyptTreasurePuzzleCompleted";
+    private const string VillageKey = "VikingsVillageResult";
+    private const string ArmorKey = "VikingsArmorOwner";
+
     private const string EgyptCompletedKey = "EgyptLevelCompleted";
 
     private const string PuzzleRecordedKey = "FirstPuzzleAttemptRecorded";
@@ -124,14 +95,10 @@ public class GameProgressManager : MonoBehaviour
     private const string CurseKey = "PharaohCurse";
     private const string CurseActivatedKey = "PharaohCurseActivated";
 
-    private const string VillageKey = "VikingsVillageResult";
-    private const string ArmorKey = "VikingsArmorOwner";
     private const string SecondCompletedKey = "SecondLevelCompleted";
     private const string SecondWonKey = "SecondLevelWon";
 
-    // ======================================
-    // INITIALIZATION
-    // ======================================
+    // ---------- INITIALIZATION ----------
 
     private void Awake()
     {
@@ -142,6 +109,7 @@ public class GameProgressManager : MonoBehaviour
         }
 
         Instance = this;
+
         DontDestroyOnLoad(gameObject);
 
         LoadProgress();
@@ -149,25 +117,21 @@ public class GameProgressManager : MonoBehaviour
         Debug.Log("BUTTERFLY EFFECT SYSTEM READY!");
     }
 
-    // ======================================
-    // EGYPT - PHARAOH QUEST
-    // ======================================
+    // ---------- EGYPT ----------
 
     public void MarkPharaohQuestCompleted()
     {
         PharaohQuestCompleted = true;
+
         SaveProgress();
 
         Debug.Log("Pharaoh quest completed!");
     }
 
-    // ======================================
-    // EGYPT - ARTIFACT CHOICE
-    // ======================================
-
     public void ChooseRaPath()
     {
         EgyptChoice = EgyptArtifactChoice.SunAmuletOfRa;
+
         SaveProgress();
 
         Debug.Log("Selected path: Sun Amulet of Ra");
@@ -176,99 +140,31 @@ public class GameProgressManager : MonoBehaviour
     public void ChooseHorusPath()
     {
         EgyptChoice = EgyptArtifactChoice.EyeOfHorus;
+
         SaveProgress();
 
         Debug.Log("Selected path: Eye of Horus");
     }
 
-    // ======================================
-    // EGYPT - DOOR CHOICE
-    // ======================================
-
-    public void ChooseTopEgyptDoor()
-    {
-        SelectedEgyptDoor = EgyptDoorChoice.TopDoor;
-        SaveProgress();
-
-        Debug.Log("Egypt: Top door selected!");
-    }
-
-    public void ChooseBottomEgyptDoor()
-    {
-        SelectedEgyptDoor = EgyptDoorChoice.BottomDoor;
-        SaveProgress();
-
-        Debug.Log("Egypt: Bottom door selected!");
-    }
-
-    // ======================================
-    // EGYPT - SERUM / ELIXIR
-    // ======================================
-
     public void MarkSerumCollected()
     {
         SerumCollected = true;
-        ElixirBottleBroken = false;
 
         SaveProgress();
 
         Debug.Log("Serum of Eternal Life collected!");
     }
 
-    public void MarkElixirBottleBroken()
-    {
-        ElixirBottleBroken = true;
-        SerumCollected = false;
-
-        SaveProgress();
-
-        Debug.Log("Egypt: Elixir bottle broken!");
-    }
-
-    public void MarkElixirBottleIntact()
-    {
-        ElixirBottleBroken = false;
-
-        SaveProgress();
-
-        Debug.Log("Egypt: Elixir bottle is intact!");
-    }
-
-    // ======================================
-    // EGYPT - TREASURE PUZZLE
-    // ======================================
-
-    public void MarkTreasurePuzzleCompleted()
-    {
-        TreasurePuzzleCompleted = true;
-        SaveProgress();
-
-        Debug.Log("Egypt: Treasure puzzle completed!");
-    }
-
-    public void MarkTreasurePuzzleFailed()
-    {
-        TreasurePuzzleCompleted = false;
-        SaveProgress();
-
-        Debug.Log("Egypt: Treasure puzzle failed!");
-    }
-
-    // ======================================
-    // EGYPT - LEVEL COMPLETION
-    // ======================================
-
     public void MarkEgyptLevelCompleted()
     {
         EgyptLevelCompleted = true;
+
         SaveProgress();
 
         Debug.Log("Egypt level completed!");
     }
 
-    // ======================================
-    // FIRST PUZZLE ATTEMPT
-    // ======================================
+    // ---------- FIRST PUZZLE ATTEMPT ----------
 
     public void RegisterFirstPuzzleAttempt(bool solved)
     {
@@ -285,20 +181,20 @@ public class GameProgressManager : MonoBehaviour
         if (!solved)
         {
             PharaohCurse = true;
+
             Debug.Log("PHARAOH CURSE RECEIVED!");
         }
         else
         {
             PharaohCurse = false;
+
             Debug.Log("Puzzle solved on first attempt!");
         }
 
         SaveProgress();
     }
 
-    // ======================================
-    // PHARAOH CURSE - LEVEL 3
-    // ======================================
+    // ---------- PHARAOH CURSE - LEVEL 3 ----------
 
     public bool ActivatePharaohCurse()
     {
@@ -315,6 +211,7 @@ public class GameProgressManager : MonoBehaviour
         }
 
         PharaohCurseActivated = true;
+
         SaveProgress();
 
         Debug.Log("PHARAOH CURSE ACTIVATED IN LEVEL 3!");
@@ -322,13 +219,12 @@ public class GameProgressManager : MonoBehaviour
         return true;
     }
 
-    // ======================================
-    // VIKINGS - VILLAGE RESULT
-    // ======================================
+    // ---------- VIKINGS: VILLAGE RESULT ----------
 
     public void MarkVillageDefended()
     {
         CurrentVillageResult = VillageResult.Defended;
+
         CurrentArmorOwner = VikingArmorOwner.Player;
 
         SecondLevelCompleted = true;
@@ -342,6 +238,7 @@ public class GameProgressManager : MonoBehaviour
     public void MarkVillageCaptured()
     {
         CurrentVillageResult = VillageResult.Captured;
+
         CurrentArmorOwner = VikingArmorOwner.Boss;
 
         SecondLevelCompleted = true;
@@ -352,11 +249,11 @@ public class GameProgressManager : MonoBehaviour
         Debug.Log("Village captured! Armor belongs to Boss.");
     }
 
-    // ======================================
-    // SECOND LEVEL RESULT
-    // ======================================
+    // ---------- SECOND LEVEL RESULT ----------
 
-    public void RecordSecondLevelResult(bool won, bool armorReceived)
+    public void RecordSecondLevelResult(
+        bool won,
+        bool armorReceived)
     {
         SecondLevelCompleted = true;
         SecondLevelWon = won;
@@ -387,13 +284,12 @@ public class GameProgressManager : MonoBehaviour
         );
     }
 
-    // ======================================
-    // VIKINGS - ARMOR
-    // ======================================
+    // ---------- ARMOR ----------
 
     public void GiveArmorToPlayer()
     {
         CurrentArmorOwner = VikingArmorOwner.Player;
+
         SaveProgress();
 
         Debug.Log("Armor given to Player!");
@@ -402,44 +298,81 @@ public class GameProgressManager : MonoBehaviour
     public void GiveArmorToBoss()
     {
         CurrentArmorOwner = VikingArmorOwner.Boss;
+
         SaveProgress();
 
         Debug.Log("Armor given to Boss!");
     }
 
-    // ======================================
-    // SAVE PROGRESS
-    // ======================================
+    // ---------- SAVE / LOAD ----------
 
     private void SaveProgress()
     {
         // Egypt
-        PlayerPrefs.SetInt(QuestKey, PharaohQuestCompleted ? 1 : 0);
-        PlayerPrefs.SetInt(ChoiceKey, (int)EgyptChoice);
-        PlayerPrefs.SetInt(SerumKey, SerumCollected ? 1 : 0);
-        PlayerPrefs.SetInt(EgyptDoorKey, (int)SelectedEgyptDoor);
-        PlayerPrefs.SetInt(ElixirBrokenKey, ElixirBottleBroken ? 1 : 0);
-        PlayerPrefs.SetInt(TreasurePuzzleKey, TreasurePuzzleCompleted ? 1 : 0);
-        PlayerPrefs.SetInt(EgyptCompletedKey, EgyptLevelCompleted ? 1 : 0);
+        PlayerPrefs.SetInt(
+            QuestKey,
+            PharaohQuestCompleted ? 1 : 0
+        );
 
-        // Pharaoh curse / first puzzle attempt
-        PlayerPrefs.SetInt(PuzzleRecordedKey, FirstPuzzleAttemptRecorded ? 1 : 0);
-        PlayerPrefs.SetInt(PuzzleSolvedKey, FirstPuzzleAttemptSolved ? 1 : 0);
-        PlayerPrefs.SetInt(CurseKey, PharaohCurse ? 1 : 0);
-        PlayerPrefs.SetInt(CurseActivatedKey, PharaohCurseActivated ? 1 : 0);
+        PlayerPrefs.SetInt(
+            ChoiceKey,
+            (int)EgyptChoice
+        );
+
+        PlayerPrefs.SetInt(
+            SerumKey,
+            SerumCollected ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            EgyptCompletedKey,
+            EgyptLevelCompleted ? 1 : 0
+        );
+
+        // Puzzle and Curse
+        PlayerPrefs.SetInt(
+            PuzzleRecordedKey,
+            FirstPuzzleAttemptRecorded ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            PuzzleSolvedKey,
+            FirstPuzzleAttemptSolved ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            CurseKey,
+            PharaohCurse ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            CurseActivatedKey,
+            PharaohCurseActivated ? 1 : 0
+        );
 
         // Vikings
-        PlayerPrefs.SetInt(VillageKey, (int)CurrentVillageResult);
-        PlayerPrefs.SetInt(ArmorKey, (int)CurrentArmorOwner);
-        PlayerPrefs.SetInt(SecondCompletedKey, SecondLevelCompleted ? 1 : 0);
-        PlayerPrefs.SetInt(SecondWonKey, SecondLevelWon ? 1 : 0);
+        PlayerPrefs.SetInt(
+            VillageKey,
+            (int)CurrentVillageResult
+        );
+
+        PlayerPrefs.SetInt(
+            ArmorKey,
+            (int)CurrentArmorOwner
+        );
+
+        PlayerPrefs.SetInt(
+            SecondCompletedKey,
+            SecondLevelCompleted ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            SecondWonKey,
+            SecondLevelWon ? 1 : 0
+        );
 
         PlayerPrefs.Save();
     }
-
-    // ======================================
-    // LOAD PROGRESS
-    // ======================================
 
     private void LoadProgress()
     {
@@ -453,19 +386,10 @@ public class GameProgressManager : MonoBehaviour
         SerumCollected =
             PlayerPrefs.GetInt(SerumKey, 0) == 1;
 
-        SelectedEgyptDoor = (EgyptDoorChoice)
-            PlayerPrefs.GetInt(EgyptDoorKey, 0);
-
-        ElixirBottleBroken =
-            PlayerPrefs.GetInt(ElixirBrokenKey, 0) == 1;
-
-        TreasurePuzzleCompleted =
-            PlayerPrefs.GetInt(TreasurePuzzleKey, 0) == 1;
-
         EgyptLevelCompleted =
             PlayerPrefs.GetInt(EgyptCompletedKey, 0) == 1;
 
-        // Pharaoh curse / first puzzle attempt
+        // Puzzle and Curse
         FirstPuzzleAttemptRecorded =
             PlayerPrefs.GetInt(PuzzleRecordedKey, 0) == 1;
 
@@ -494,30 +418,23 @@ public class GameProgressManager : MonoBehaviour
         Debug.Log("BUTTERFLY EFFECT DATA LOADED!");
     }
 
-    // ======================================
-    // RESET ALL PROGRESS
-    // ======================================
+    // ---------- RESET ----------
 
     public void ResetProgress()
     {
-        // Egypt
         PharaohQuestCompleted = false;
         EgyptChoice = EgyptArtifactChoice.None;
-        SelectedEgyptDoor = EgyptDoorChoice.None;
         SerumCollected = false;
-        ElixirBottleBroken = false;
-        TreasurePuzzleCompleted = false;
         EgyptLevelCompleted = false;
 
-        // Pharaoh curse / first puzzle attempt
         FirstPuzzleAttemptRecorded = false;
         FirstPuzzleAttemptSolved = false;
         PharaohCurse = false;
         PharaohCurseActivated = false;
 
-        // Vikings
         CurrentVillageResult = VillageResult.NotPlayed;
         CurrentArmorOwner = VikingArmorOwner.None;
+
         SecondLevelCompleted = false;
         SecondLevelWon = false;
 
