@@ -72,6 +72,11 @@ public class KnightHealth : MonoBehaviour
         if (isDead || amount <= 0)
             return;
 
+        if (GameAudioManager.Instance != null)
+        {
+            GameAudioManager.Instance.PlayKnightGrunt();
+        }
+
         float finalDamage = amount;
 
         if (damageArtifactActive)
