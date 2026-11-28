@@ -6,7 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/EgyptLevel.unity
+    guid: 031c5359cf021d34b9445948f9e820ec
+  - enabled: 1
     path: Assets/Scenes/VikingLevel.unity
     guid: 9adfb60cc5da9be4d883406d3fef9996
+  - enabled: 1
+    path: Assets/Scenes/MedievalLevel.unity
+    guid: 498345f6759fda14189da38def4c504b
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

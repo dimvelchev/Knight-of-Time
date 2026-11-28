@@ -455,9 +455,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 5199782}
     - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 5199782}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ContinueToNextLevel
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: VikingsLevelManager, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3929847091947094447, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 6674376320715437705, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: OnDialogueFinished.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
