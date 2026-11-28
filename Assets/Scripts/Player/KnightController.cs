@@ -24,6 +24,12 @@ public class KnightController : MonoBehaviour
     [Header("Interact")]
     public float interactRange = 1f;
 
+    [Header("Artifact Visual")]
+    [SerializeField] private Color horusAuraColor =
+        new Color(1f, 0.2f, 0.2f);
+
+    private Color originalColor;
+
     [Header("Spawn")]
     [SerializeField] private Transform playerSpawnPoint;
 
@@ -38,6 +44,7 @@ public class KnightController : MonoBehaviour
     private bool attacking;
     private bool dead;
     private bool canControl = true;
+    
 
     public bool IsDead => dead;
 
@@ -58,6 +65,10 @@ public class KnightController : MonoBehaviour
         rb = GetComponent<Rigidbody2D>();
         anim = GetComponent<Animator>();
         sr = GetComponent<SpriteRenderer>();
+        
+
+        if (sr != null)
+            originalColor = sr.color;
 
         rb.gravityScale = 0f;
         rb.freezeRotation = true;
@@ -65,6 +76,7 @@ public class KnightController : MonoBehaviour
 
     private void Start()
     {
+        // Spawn Knight
         if (playerSpawnPoint != null)
         {
             transform.position = playerSpawnPoint.position;
@@ -76,6 +88,35 @@ public class KnightController : MonoBehaviour
         else
         {
             Debug.LogError("PlayerSpawnPoint is not assigned!");
+        }
+
+        // Amulet of Ra: Double damage
+       // ARTIFACT BONUSES
+
+        if (GameProgressManager.Instance != null)
+        {
+            // Amulet of Ra - Double Damage
+            if (GameProgressManager.Instance.EgyptChoice ==
+                EgyptArtifactChoice.SunAmuletOfRa)
+            {
+                damage *= 2;
+
+                Debug.Log("AMULET OF RA ACTIVE! Damage: " + damage);
+            }
+
+            // Eye of Horus - Red Knight
+            else if (GameProgressManager.Instance.EgyptChoice ==
+                    EgyptArtifactChoice.EyeOfHorus)
+            {
+                if (sr != null)
+                    sr.color = horusAuraColor;
+
+                Debug.Log("EYE OF HORUS ACTIVE! Red aura enabled!");
+            }
+            else
+            {
+                Debug.Log("No artifact selected.");
+            }
         }
     }
 

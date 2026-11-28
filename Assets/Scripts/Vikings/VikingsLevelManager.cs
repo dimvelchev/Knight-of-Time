@@ -44,6 +44,8 @@ public class VikingsLevelManager : MonoBehaviour
     public bool IsPlaying =>
         currentState == LevelState.Playing;
 
+    // ---------- Initialization ----------
+
     private void Awake()
     {
         Time.timeScale = 1f;
@@ -79,6 +81,8 @@ public class VikingsLevelManager : MonoBehaviour
         }
     }
 
+    // ---------- Start Gameplay ----------
+
     public void StartGameplay()
     {
         if (currentState != LevelState.Intro)
@@ -98,11 +102,14 @@ public class VikingsLevelManager : MonoBehaviour
         Debug.Log("Viking Level: Gameplay Started!");
     }
 
+    // ---------- Victory ----------
+
     public void Victory()
     {
         if (!IsPlaying)
             return;
 
+        // Existing armor system
         VikingArmorProgress.GiveArmorToPlayer();
 
         Debug.Log(
@@ -110,14 +117,29 @@ public class VikingsLevelManager : MonoBehaviour
             VikingArmorProgress.CurrentOwner
         );
 
+        // Save result in GameProgressManager
+        if (GameProgressManager.Instance != null)
+        {
+            GameProgressManager.Instance.MarkVillageDefended();
+        }
+        else
+        {
+            Debug.LogError(
+                "GameProgressManager not found!"
+            );
+        }
+
         EndLevel(LevelState.Victory);
     }
+
+    // ---------- Village Captured ----------
 
     public void VillageCaptured()
     {
         if (!IsPlaying)
             return;
 
+        // Existing armor system
         VikingArmorProgress.GiveArmorToBoss();
 
         Debug.Log(
@@ -125,13 +147,30 @@ public class VikingsLevelManager : MonoBehaviour
             VikingArmorProgress.CurrentOwner
         );
 
+        // Save result in GameProgressManager
+        if (GameProgressManager.Instance != null)
+        {
+            GameProgressManager.Instance.MarkVillageCaptured();
+        }
+        else
+        {
+            Debug.LogError(
+                "GameProgressManager not found!"
+            );
+        }
+
         EndLevel(LevelState.VillageCaptured);
     }
+
+    // ---------- Game Over ----------
 
     public void GameOver()
     {
         if (!IsPlaying)
             return;
+
+        // No armor ownership changes on Game Over.
+        // The village result is also left unchanged.
 
         EndLevel(LevelState.GameOver);
     }
@@ -210,7 +249,6 @@ public class VikingsLevelManager : MonoBehaviour
         canvasGroup.alpha = 0f;
 
         float elapsed = 0f;
-
         float firstPhase = 0.7f;
 
         while (elapsed < popupDuration)

@@ -21,8 +21,8 @@ public class VikingEnemyReady : MonoBehaviour
     [Header("Combat")]
     public float attackRange = 0.8f;
     public float attackCooldown = 0.5f;
-    public int minDamage = 1;
-    public int maxDamage = 2;
+    public int minDamage = 5;
+    public int maxDamage = 10;
     public float attackDuration = 0.7f;
     public float damageDelay = 0.3f;
 
@@ -45,6 +45,10 @@ public class VikingEnemyReady : MonoBehaviour
     public Color damageColor = new Color(1f, 0.1f, 0.1f);
     public float flashDuration = 0.12f;
 
+    [Header("Artifact Visual")]
+    [SerializeField] private Color horusEnemyColor =
+        new Color(1f, 0.2f, 0.2f);
+
     [Header("Death Effect")]
     public Color deathColor = Color.red;
     public float deathFallDuration = 0.45f;
@@ -59,11 +63,14 @@ public class VikingEnemyReady : MonoBehaviour
     private bool dead;
     private bool chasingPlayer;
 
+    private bool hasEyeOfHorus;
+
     private float cooldown;
 
     private Coroutine attackCoroutine;
     private Coroutine animationCoroutine;
     private Coroutine flashCoroutine;
+    private Coroutine deathCoroutine;
 
     private Sprite[] currentAnimation;
     private Color originalColor;
@@ -75,9 +82,35 @@ public class VikingEnemyReady : MonoBehaviour
         box = GetComponent<BoxCollider2D>();
 
         currentHealth = maxHealth;
+
         originalColor = sr.color;
 
         rb.freezeRotation = true;
+
+        // Check selected Egyptian artifact
+        GameProgressManager progress =
+            GameProgressManager.Instance;
+
+        hasEyeOfHorus =
+            progress != null &&
+            progress.EgyptChoice ==
+            EgyptArtifactChoice.EyeOfHorus;
+
+        // Eye of Horus: red Vikings
+        if (hasEyeOfHorus)
+        {
+            originalColor = horusEnemyColor;
+            sr.color = originalColor;
+
+            Debug.Log("EYE OF HORUS: Red Viking activated!");
+        }
+        else
+        {
+            // Amulet of Ra: normal Viking appearance
+            sr.color = originalColor;
+
+            Debug.Log("Viking appearance: Normal");
+        }
 
         Play(idle);
 
@@ -248,16 +281,17 @@ public class VikingEnemyReady : MonoBehaviour
                 player.position
             ) <= attackRange + 0.2f)
         {
-            int damage = Random.Range(
-                minDamage,
-                maxDamage + 1
-            );
+            int damage;
 
-            if (hasDamageArtifact)
+            // Eye of Horus: 15-20 damage
+            if (hasEyeOfHorus)
             {
-                damage = Mathf.RoundToInt(
-                    damage * (1f + damageArtifactBonus)
-                );
+                damage = Random.Range(15, 21);
+            }
+            // Amulet of Ra: 5-10 damage
+            else
+            {
+                damage = Random.Range(5, 11);
             }
 
             PlayerHealth health =
@@ -354,122 +388,79 @@ public class VikingEnemyReady : MonoBehaviour
 
     // ---------- Death ----------
 
-    private void Die()
-    {
-        if (dead)
-            return;
-
-        dead = true;
-        attacking = false;
-
-        StopMovement();
-
-        if (attackCoroutine != null)
-            StopCoroutine(attackCoroutine);
-
-        if (animationCoroutine != null)
-            StopCoroutine(animationCoroutine);
-
-        if (flashCoroutine != null)
-            StopCoroutine(flashCoroutine);
-
-        currentAnimation = null;
-
-        // Disable collider.
-        if (box != null)
-            box.enabled = false;
-
-        // Stop physics.
-        rb.linearVelocity = Vector2.zero;
-        rb.angularVelocity = 0f;
-        rb.bodyType = RigidbodyType2D.Kinematic;
-
-        // Make Viking red.
-        sr.color = deathColor;
-
-        Debug.Log("VIKING DIED!");
-
-        StartCoroutine(DeathRoutine());
-    }
-
-    private IEnumerator DeathRoutine()
-    {
-        Quaternion startRotation = transform.localRotation;
-
-        Quaternion targetRotation =
-            startRotation *
-            Quaternion.Euler(0f, 0f, deathRotation);
-
-        Vector3 startScale = transform.localScale;
-
-        Vector3 targetScale = new Vector3(
-            startScale.x,
-            startScale.y * 0.75f,
-            startScale.z
-        );
-
-        int frameCount =
-            death != null ? death.Length : 0;
-
-        float elapsed = 0f;
-
-        // Play death animation while falling.
-        while (elapsed < deathFallDuration)
+   
+        private void Die()
         {
-            float progress = Mathf.Clamp01(
-                elapsed / Mathf.Max(deathFallDuration, 0.01f)
-            );
+            if (dead)
+                return;
 
-            float smooth = Mathf.SmoothStep(
-                0f, 1f, progress
-            );
+            dead = true;
+            attacking = false;
 
-            transform.localRotation = Quaternion.Slerp(
-                startRotation,
-                targetRotation,
-                smooth
-            );
+            StopMovement();
 
-            transform.localScale = Vector3.Lerp(
-                startScale,
-                targetScale,
-                smooth
-            );
-
-            if (frameCount > 0)
+            if (attackCoroutine != null)
             {
-                int frame = Mathf.Min(
-                    Mathf.FloorToInt(progress * frameCount),
-                    frameCount - 1
-                );
-
-                if (death[frame] != null)
-                    sr.sprite = death[frame];
+                StopCoroutine(attackCoroutine);
+                attackCoroutine = null;
             }
 
-            // Keep the Viking red.
-            sr.color = deathColor;
+            if (animationCoroutine != null)
+            {
+                StopCoroutine(animationCoroutine);
+                animationCoroutine = null;
+            }
 
-            elapsed += Time.deltaTime;
+            if (flashCoroutine != null)
+            {
+                StopCoroutine(flashCoroutine);
+                flashCoroutine = null;
+            }
 
-            yield return null;
+            // Disable all colliders
+            Collider2D[] colliders =
+                GetComponentsInChildren<Collider2D>();
+
+            foreach (Collider2D col in colliders)
+                col.enabled = false;
+
+            // Play original death animation
+            deathCoroutine = StartCoroutine(DeathRoutine());
+
+            Debug.Log("Viking died! Playing death animation.");
         }
 
-        transform.localRotation = targetRotation;
-        transform.localScale = targetScale;
 
-        if (frameCount > 0 &&
-            death[frameCount - 1] != null)
+    
+    private IEnumerator DeathRoutine()
+    {
+        if (death == null || death.Length == 0)
         {
-            sr.sprite = death[frameCount - 1];
+            Debug.LogWarning("Death animation is missing!");
+            Destroy(gameObject, deathDestroyDelay);
+            yield break;
         }
 
-        sr.color = deathColor;
+        float frameTime = 1f / Mathf.Max(fps, 1f);
+
+        // Play every death frame exactly once
+        foreach (Sprite frame in death)
+        {
+            if (frame != null)
+                sr.sprite = frame;
+
+            yield return new WaitForSeconds(frameTime);
+        }
+
+        // Keep the final death frame visible
+        if (death[death.Length - 1] != null)
+            sr.sprite = death[death.Length - 1];
 
         yield return new WaitForSeconds(deathDestroyDelay);
 
         Destroy(gameObject);
     }
+
 
     // ---------- Movement ----------
 
