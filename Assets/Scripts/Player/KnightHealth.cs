@@ -25,6 +25,9 @@ public class KnightHealth : MonoBehaviour
     [Header("Death Event")]
     [SerializeField] private UnityEvent onDeath;
 
+    [Header("Level Manager")]
+    [SerializeField] private MedievalLevelManager levelManager;
+
     private KnightController knightController;
     private Color originalColor;
     private Coroutine flashCoroutine;
@@ -39,12 +42,22 @@ public class KnightHealth : MonoBehaviour
         knightController = GetComponent<KnightController>();
 
         maxHealth = Mathf.Max(1, maxHealth);
+
         currentHealth = Mathf.Clamp(
             currentHealth, 0, maxHealth
         );
 
+        if (playerSprite == null)
+            playerSprite = GetComponent<SpriteRenderer>();
+
         if (playerSprite != null)
             originalColor = playerSprite.color;
+
+        if (levelManager == null)
+        {
+            levelManager =
+                FindFirstObjectByType<MedievalLevelManager>();
+        }
     }
 
     private void Start()
@@ -136,7 +149,9 @@ public class KnightHealth : MonoBehaviour
 
         yield return new WaitForSeconds(flashDuration);
 
-        playerSprite.color = originalColor;
+        if (playerSprite != null && !isDead)
+            playerSprite.color = originalColor;
+
         flashCoroutine = null;
     }
 
@@ -156,9 +171,27 @@ public class KnightHealth : MonoBehaviour
 
         isDead = true;
 
+        if (flashCoroutine != null)
+        {
+            StopCoroutine(flashCoroutine);
+            flashCoroutine = null;
+        }
+
         knightController.Die();
 
         Debug.Log("KNIGHT DEFEATED!");
+
+        // Trigger Medieval Game Over
+        if (levelManager != null)
+        {
+            levelManager.GameOver();
+        }
+        else
+        {
+            Debug.LogError(
+                "MedievalLevelManager not found!"
+            );
+        }
 
         onDeath?.Invoke();
     }

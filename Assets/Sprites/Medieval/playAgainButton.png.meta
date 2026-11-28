@@ -1,0 +1,1081 @@
+fileFormatVersion: 2
+guid: 7ff84ada8aa63774d81add5bc2b7ac1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3441061609420612804
+    second: playAgainButton_0
+  - first:
+      213: -7242692158742721364
+    second: playAgainButton_1
+  - first:
+      213: -1730382642663991065
+    second: playAgainButton_2
+  - first:
+      213: 565759063075515697
+    second: playAgainButton_3
+  - first:
+      213: -2952302011984627152
+    second: playAgainButton_4
+  - first:
+      213: 7089484494577967348
+    second: playAgainButton_5
+  - first:
+      213: -8417615330708573139
+    second: playAgainButton_6
+  - first:
+      213: -6990199787486955227
+    second: playAgainButton_7
+  - first:
+      213: 2566611160570971631
+    second: playAgainButton_8
+  - first:
+      213: -3253135613584834910
+    second: playAgainButton_9
+  - first:
+      213: 188707030776487934
+    second: playAgainButton_10
+  - first:
+      213: 7343756059015209472
+    second: playAgainButton_11
+  - first:
+      213: -2932177899130255842
+    second: playAgainButton_12
+  - first:
+      213: -1156289958677819486
+    second: playAgainButton_13
+  - first:
+      213: 4268511988011753241
+    second: playAgainButton_14
+  - first:
+      213: -771553874434005931
+    second: playAgainButton_15
+  - first:
+      213: -1641289361348318906
+    second: playAgainButton_16
+  - first:
+      213: -1306709220765960117
+    second: playAgainButton_17
+  - first:
+      213: 4110114714329893251
+    second: playAgainButton_18
+  - first:
+      213: -710470647810647572
+    second: playAgainButton_19
+  - first:
+      213: 3259682694770484664
+    second: playAgainButton_20
+  - first:
+      213: 21281167703009666
+    second: playAgainButton_21
+  - first:
+      213: -4414122031742791119
+    second: playAgainButton_22
+  - first:
+      213: -2824686278846282286
+    second: playAgainButton_23
+  - first:
+      213: 3645822396939258163
+    second: playAgainButton_24
+  - first:
+      213: 7265506300843213812
+    second: playAgainButton_25
+  - first:
+      213: -4727242603284398071
+    second: playAgainButton_26
+  - first:
+      213: 5846541391604557501
+    second: playAgainButton_27
+  - first:
+      213: 9028704205954399544
+    second: playAgainButton_28
+  - first:
+      213: 1674383703654151886
+    second: playAgainButton_29
+  - first:
+      213: 1704258556762538700
+    second: playAgainButton_30
+  - first:
+      213: -2426164006522478620
+    second: playAgainButton_31
+  - first:
+      213: 3603714423662324841
+    second: playAgainButton_32
+  - first:
+      213: 7336058768289877322
+    second: playAgainButton_33
+  - first:
+      213: -4267499534552333272
+    second: playAgainButton_34
+  - first:
+      213: -8416508476376472440
+    second: playAgainButton_35
+  - first:
+      213: -5493338756039938379
+    second: playAgainButton_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: playAgainButton_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 626
+        width: 65
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c4efbf5d4b11cf20800000000000000
+      internalID: 3441061609420612804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2149
+        height: 717
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac02a4ead9cc7b90800000000000000
+      internalID: -7242692158742721364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_2
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 586
+        width: 182
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e8d28a87227cf7e0800000000000000
+      internalID: -1730382642663991065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_3
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 683
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13de21fcedaf9d700800000000000000
+      internalID: 565759063075515697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_4
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 593
+        width: 132
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a3cf946f05707d0800000000000000
+      internalID: -2952302011984627152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_5
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 683
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0a5fb0698e26260800000000000000
+      internalID: 7089484494577967348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_6
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 683
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24bb35847f9e2b80800000000000000
+      internalID: -8417615330708573139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_7
+      rect:
+        serializedVersion: 2
+        x: 1665
+        y: 691
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52934d53452ddfe90800000000000000
+      internalID: -6990199787486955227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_8
+      rect:
+        serializedVersion: 2
+        x: 1804
+        y: 685
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe5c266804f6e9320800000000000000
+      internalID: 2566611160570971631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_9
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 655
+        width: 58
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ae7a12356a8ad2d0800000000000000
+      internalID: -3253135613584834910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_10
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 677
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff1d007b0c6e9200800000000000000
+      internalID: 188707030776487934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_11
+      rect:
+        serializedVersion: 2
+        x: 1491
+        y: 588
+        width: 135
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00269be0a334ae560800000000000000
+      internalID: 7343756059015209472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 630
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1607107cbfce47d0800000000000000
+      internalID: -2932177899130255842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_13
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 626
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af48aba86804ffe0800000000000000
+      internalID: -1156289958677819486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_14
+      rect:
+        serializedVersion: 2
+        x: 2140
+        y: 612
+        width: 17
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fdfec990dcc3b30800000000000000
+      internalID: 4268511988011753241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 588
+        width: 23
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554e84dc6d3ea45f0800000000000000
+      internalID: -771553874434005931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_16
+      rect:
+        serializedVersion: 2
+        x: 2057
+        y: 577
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649a4339508f839e0800000000000000
+      internalID: -1641289361348318906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_17
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 486
+        width: 61
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48748f03e2addde0800000000000000
+      internalID: -1306709220765960117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_18
+      rect:
+        serializedVersion: 2
+        x: 2107
+        y: 377
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3894dbd6e8f0a0930800000000000000
+      internalID: 4110114714329893251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_19
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 80
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce997e5c5b6e326f0800000000000000
+      internalID: -710470647810647572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_20
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 63
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5684ee328bc3d20800000000000000
+      internalID: 3259682694770484664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_21
+      rect:
+        serializedVersion: 2
+        x: 2138
+        y: 83
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 289e759fb1b9b4000800000000000000
+      internalID: 21281167703009666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_22
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 81
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132debe2663edb2c0800000000000000
+      internalID: -4414122031742791119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_23
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 63
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d582739bc2bcc8d0800000000000000
+      internalID: -2824686278846282286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_24
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 55
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3394ab35720989230800000000000000
+      internalID: 3645822396939258163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_25
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 50
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f34f1f7c7344d460800000000000000
+      internalID: 7265506300843213812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_26
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 29
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9000428f5e5756eb0800000000000000
+      internalID: -4727242603284398071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_27
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 37
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6253b5b66132150800000000000000
+      internalID: 5846541391604557501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_28
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 39
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83dbcf1a3a66c4d70800000000000000
+      internalID: 9028704205954399544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_29
+      rect:
+        serializedVersion: 2
+        x: 1343
+        y: 33
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec632027b1b9c3710800000000000000
+      internalID: 1674383703654151886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_30
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 31
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc24049b02eb6a710800000000000000
+      internalID: 1704258556762538700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_31
+      rect:
+        serializedVersion: 2
+        x: 1842
+        y: 33
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef9360c0b8845ed0800000000000000
+      internalID: -2426164006522478620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_32
+      rect:
+        serializedVersion: 2
+        x: 2081
+        y: 33
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c285ecc27f20230800000000000000
+      internalID: 3603714423662324841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_33
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4dce47e49aeec560800000000000000
+      internalID: 7336058768289877322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_34
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 14
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8240dd398cbc6c4c0800000000000000
+      internalID: -4267499534552333272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_35
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 23
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8842480222e823b80800000000000000
+      internalID: -8416508476376472440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: playAgainButton_36
+      rect:
+        serializedVersion: 2
+        x: 2049
+        y: 17
+        width: 28
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be6a5f918db3c3b0800000000000000
+      internalID: -5493338756039938379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      playAgainButton_0: 3441061609420612804
+      playAgainButton_1: -7242692158742721364
+      playAgainButton_10: 188707030776487934
+      playAgainButton_11: 7343756059015209472
+      playAgainButton_12: -2932177899130255842
+      playAgainButton_13: -1156289958677819486
+      playAgainButton_14: 4268511988011753241
+      playAgainButton_15: -771553874434005931
+      playAgainButton_16: -1641289361348318906
+      playAgainButton_17: -1306709220765960117
+      playAgainButton_18: 4110114714329893251
+      playAgainButton_19: -710470647810647572
+      playAgainButton_2: -1730382642663991065
+      playAgainButton_20: 3259682694770484664
+      playAgainButton_21: 21281167703009666
+      playAgainButton_22: -4414122031742791119
+      playAgainButton_23: -2824686278846282286
+      playAgainButton_24: 3645822396939258163
+      playAgainButton_25: 7265506300843213812
+      playAgainButton_26: -4727242603284398071
+      playAgainButton_27: 5846541391604557501
+      playAgainButton_28: 9028704205954399544
+      playAgainButton_29: 1674383703654151886
+      playAgainButton_3: 565759063075515697
+      playAgainButton_30: 1704258556762538700
+      playAgainButton_31: -2426164006522478620
+      playAgainButton_32: 3603714423662324841
+      playAgainButton_33: 7336058768289877322
+      playAgainButton_34: -4267499534552333272
+      playAgainButton_35: -8416508476376472440
+      playAgainButton_36: -5493338756039938379
+      playAgainButton_4: -2952302011984627152
+      playAgainButton_5: 7089484494577967348
+      playAgainButton_6: -8417615330708573139
+      playAgainButton_7: -6990199787486955227
+      playAgainButton_8: 2566611160570971631
+      playAgainButton_9: -3253135613584834910
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

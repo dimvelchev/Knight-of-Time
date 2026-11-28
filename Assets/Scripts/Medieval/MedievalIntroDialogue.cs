@@ -1,3 +1,4 @@
+
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -42,7 +43,26 @@ public class MedievalIntroDialogue : MonoBehaviour
     private int currentLine;
     private bool dialogueActive;
     private bool isTyping;
+
     private Coroutine typingCoroutine;
+
+    // INITIALIZATION
+
+    private void Awake()
+    {
+        // If this script is on the panel itself,
+        // do not deactivate its own GameObject.
+        if (dialoguePanel != null &&
+            dialoguePanel != gameObject)
+        {
+            dialoguePanel.SetActive(false);
+        }
+    }
+
+    private void Start()
+    {
+        StartDialogue();
+    }
 
     private void Update()
     {
@@ -51,14 +71,29 @@ public class MedievalIntroDialogue : MonoBehaviour
 
         if (ContinuePressed())
         {
-            NextLine();
+            // Enter during typing completes the current line.
+            if (isTyping)
+            {
+                CompleteCurrentLine();
+            }
+            else
+            {
+                NextLine();
+            }
         }
     }
+
+    // START DIALOGUE
 
     public void StartDialogue()
     {
         if (dialogueActive)
             return;
+
+        if (levelManager != null)
+            levelManager.BeginIntro();
+        else
+            Debug.LogError("Level Manager is missing!");
 
         if (dialogueLines == null ||
             dialogueLines.Length == 0)
@@ -70,11 +105,16 @@ public class MedievalIntroDialogue : MonoBehaviour
         currentLine = 0;
         dialogueActive = true;
 
-        dialoguePanel.SetActive(true);
-        speakerName.text = fairyName;
+        if (dialoguePanel != null)
+            dialoguePanel.SetActive(true);
+
+        if (speakerName != null)
+            speakerName.text = fairyName;
 
         ShowCurrentLine();
     }
+
+    // SHOW LINE
 
     private void ShowCurrentLine()
     {
@@ -86,43 +126,55 @@ public class MedievalIntroDialogue : MonoBehaviour
         );
     }
 
+    // TYPEWRITER
+
     private IEnumerator TypeLine(string line)
     {
         isTyping = true;
 
-        dialogueText.text = "";
+        if (dialogueText != null)
+            dialogueText.text = "";
 
         foreach (char letter in line)
         {
-            dialogueText.text += letter;
+            if (dialogueText != null)
+                dialogueText.text += letter;
 
             yield return new WaitForSecondsRealtime(
-                Mathf.Max(0f, typingSpeed)
+                Mathf.Max(0.001f, typingSpeed)
             );
         }
+
+        if (dialogueText != null)
+            dialogueText.text = line;
 
         isTyping = false;
         typingCoroutine = null;
     }
 
+    // COMPLETE CURRENT LINE
+
+    private void CompleteCurrentLine()
+    {
+        if (!isTyping)
+            return;
+
+        if (typingCoroutine != null)
+            StopCoroutine(typingCoroutine);
+
+        if (dialogueText != null)
+            dialogueText.text = dialogueLines[currentLine];
+
+        typingCoroutine = null;
+        isTyping = false;
+    }
+
+    // NEXT LINE
+
     public void NextLine()
     {
-        if (!dialogueActive)
+        if (!dialogueActive || isTyping)
             return;
-
-        if (isTyping)
-        {
-            if (typingCoroutine != null)
-                StopCoroutine(typingCoroutine);
-
-            dialogueText.text =
-                dialogueLines[currentLine];
-
-            typingCoroutine = null;
-            isTyping = false;
-
-            return;
-        }
 
         currentLine++;
 
@@ -135,8 +187,13 @@ public class MedievalIntroDialogue : MonoBehaviour
         ShowCurrentLine();
     }
 
+    // END DIALOGUE
+
     private void EndDialogue()
     {
+        if (!dialogueActive)
+            return;
+
         if (typingCoroutine != null)
             StopCoroutine(typingCoroutine);
 
@@ -145,23 +202,35 @@ public class MedievalIntroDialogue : MonoBehaviour
         dialogueActive = false;
         isTyping = false;
 
-        dialoguePanel.SetActive(false);
+        if (dialoguePanel != null)
+            dialoguePanel.SetActive(false);
 
+        Debug.Log("FAIRY DIALOGUE FINISHED!");
+
+        // Start battle immediately after final Enter.
         if (levelManager != null)
+        {
             levelManager.StartLevel();
+        }
     }
+
+    // INPUT
 
     private bool ContinuePressed()
     {
 #if ENABLE_INPUT_SYSTEM
         return Keyboard.current != null &&
         (
+            Keyboard.current.enterKey.wasPressedThisFrame ||
+            Keyboard.current.numpadEnterKey.wasPressedThisFrame ||
             Keyboard.current.eKey.wasPressedThisFrame ||
-            Keyboard.current.enterKey.wasPressedThisFrame
+            Keyboard.current.spaceKey.wasPressedThisFrame
         );
 #else
-        return Input.GetKeyDown(KeyCode.E) ||
-               Input.GetKeyDown(KeyCode.Return);
+        return Input.GetKeyDown(KeyCode.Return) ||
+               Input.GetKeyDown(KeyCode.KeypadEnter) ||
+               Input.GetKeyDown(KeyCode.E) ||
+               Input.GetKeyDown(KeyCode.Space);
 #endif
     }
 }
