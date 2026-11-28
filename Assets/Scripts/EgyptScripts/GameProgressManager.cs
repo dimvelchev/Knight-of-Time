@@ -63,6 +63,21 @@ public class GameProgressManager : MonoBehaviour
 
     public bool TreasurePuzzleCompleted { get; private set; }
 
+    public bool EgyptLevelCompleted { get; private set; }
+
+    // ======================================
+    // PHARAOH CURSE
+    // ======================================
+
+    [Header("Pharaoh Curse")]
+
+    public bool FirstPuzzleAttemptRecorded { get; private set; }
+
+    public bool FirstPuzzleAttemptSolved { get; private set; }
+
+    public bool PharaohCurse { get; private set; }
+
+    public bool PharaohCurseActivated { get; private set; }
 
     // ======================================
     // VIKINGS PROGRESS
@@ -73,6 +88,10 @@ public class GameProgressManager : MonoBehaviour
     public VillageResult CurrentVillageResult { get; private set; }
 
     public VikingArmorOwner CurrentArmorOwner { get; private set; }
+
+    public bool SecondLevelCompleted { get; private set; }
+
+    public bool SecondLevelWon { get; private set; }
 
     public bool VillageSaved =>
         CurrentVillageResult == VillageResult.Defended;
@@ -86,7 +105,6 @@ public class GameProgressManager : MonoBehaviour
     public bool BossHasArmor =>
         CurrentArmorOwner == VikingArmorOwner.Boss;
 
-
     // ======================================
     // ARTIFACT CHECKS
     // ======================================
@@ -99,6 +117,11 @@ public class GameProgressManager : MonoBehaviour
     public bool HasReviveArtifact =>
         EgyptChoice == EgyptArtifactChoice.EyeOfHorus;
 
+    public bool HasPharaohCurse =>
+        PharaohCurse;
+
+    public bool HasVikingArmor =>
+        PlayerHasArmor;
 
     // ======================================
     // SAVE KEYS
@@ -112,9 +135,18 @@ public class GameProgressManager : MonoBehaviour
     private const string ElixirBrokenKey = "EgyptElixirBroken";
     private const string TreasurePuzzleKey = "EgyptTreasurePuzzleCompleted";
 
+    private const string EgyptCompletedKey = "EgyptLevelCompleted";
+
+    private const string PuzzleRecordedKey = "FirstPuzzleAttemptRecorded";
+    private const string PuzzleSolvedKey = "FirstPuzzleAttemptSolved";
+    private const string CurseKey = "PharaohCurse";
+    private const string CurseActivatedKey = "PharaohCurseActivated";
+
     private const string VillageKey = "VikingsVillageResult";
     private const string ArmorKey = "VikingsArmorOwner";
 
+    private const string SecondCompletedKey = "SecondLevelCompleted";
+    private const string SecondWonKey = "SecondLevelWon";
 
     // ======================================
     // INITIALIZATION
@@ -133,8 +165,9 @@ public class GameProgressManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
 
         LoadProgress();
-    }
 
+        Debug.Log("BUTTERFLY EFFECT SYSTEM READY!");
+    }
 
     // ======================================
     // EGYPT - PHARAOH QUEST
@@ -148,7 +181,6 @@ public class GameProgressManager : MonoBehaviour
 
         Debug.Log("Pharaoh quest completed!");
     }
-
 
     // ======================================
     // EGYPT - ARTIFACT CHOICE
@@ -172,7 +204,6 @@ public class GameProgressManager : MonoBehaviour
         Debug.Log("Selected path: Eye of Horus");
     }
 
-
     // ======================================
     // EGYPT - DOOR CHOICE
     // ======================================
@@ -194,7 +225,6 @@ public class GameProgressManager : MonoBehaviour
 
         Debug.Log("Egypt: Bottom door selected!");
     }
-
 
     // ======================================
     // EGYPT - SERUM / ELIXIR
@@ -229,7 +259,6 @@ public class GameProgressManager : MonoBehaviour
         Debug.Log("Egypt: Elixir bottle is intact!");
     }
 
-
     // ======================================
     // EGYPT - TREASURE PUZZLE
     // ======================================
@@ -252,6 +281,78 @@ public class GameProgressManager : MonoBehaviour
         Debug.Log("Egypt: Treasure puzzle failed!");
     }
 
+    // ======================================
+    // EGYPT - LEVEL COMPLETION
+    // ======================================
+
+    public void MarkEgyptLevelCompleted()
+    {
+        EgyptLevelCompleted = true;
+
+        SaveProgress();
+
+        Debug.Log("Egypt level completed!");
+    }
+
+    // ======================================
+    // FIRST PUZZLE ATTEMPT
+    // ======================================
+
+    public void RegisterFirstPuzzleAttempt(bool solved)
+    {
+        // Record only the FIRST attempt.
+
+        if (FirstPuzzleAttemptRecorded)
+        {
+            Debug.Log("First puzzle attempt already recorded!");
+            return;
+        }
+
+        FirstPuzzleAttemptRecorded = true;
+        FirstPuzzleAttemptSolved = solved;
+
+        if (!solved)
+        {
+            PharaohCurse = true;
+
+            Debug.Log("PHARAOH CURSE RECEIVED!");
+        }
+        else
+        {
+            PharaohCurse = false;
+
+            Debug.Log("Puzzle solved on first attempt!");
+        }
+
+        SaveProgress();
+    }
+
+    // ======================================
+    // PHARAOH CURSE - LEVEL 3
+    // ======================================
+
+    public bool ActivatePharaohCurse()
+    {
+        if (!PharaohCurse)
+        {
+            Debug.Log("Player does not have Pharaoh Curse!");
+            return false;
+        }
+
+        if (PharaohCurseActivated)
+        {
+            Debug.Log("Pharaoh Curse already activated!");
+            return false;
+        }
+
+        PharaohCurseActivated = true;
+
+        SaveProgress();
+
+        Debug.Log("PHARAOH CURSE ACTIVATED IN LEVEL 3!");
+
+        return true;
+    }
 
     // ======================================
     // VIKINGS - VILLAGE RESULT
@@ -262,6 +363,9 @@ public class GameProgressManager : MonoBehaviour
         CurrentVillageResult = VillageResult.Defended;
 
         CurrentArmorOwner = VikingArmorOwner.Player;
+
+        SecondLevelCompleted = true;
+        SecondLevelWon = true;
 
         SaveProgress();
 
@@ -274,11 +378,50 @@ public class GameProgressManager : MonoBehaviour
 
         CurrentArmorOwner = VikingArmorOwner.Boss;
 
+        SecondLevelCompleted = true;
+        SecondLevelWon = false;
+
         SaveProgress();
 
         Debug.Log("Village captured! Armor belongs to Boss.");
     }
 
+    // ======================================
+    // SECOND LEVEL RESULT
+    // ======================================
+
+    public void RecordSecondLevelResult(
+        bool won,
+        bool armorReceived)
+    {
+        SecondLevelCompleted = true;
+        SecondLevelWon = won;
+
+        if (won && armorReceived)
+        {
+            CurrentArmorOwner = VikingArmorOwner.Player;
+        }
+        else if (!won && armorReceived)
+        {
+            CurrentArmorOwner = VikingArmorOwner.Boss;
+        }
+        else
+        {
+            CurrentArmorOwner = VikingArmorOwner.None;
+        }
+
+        CurrentVillageResult = won
+            ? VillageResult.Defended
+            : VillageResult.Captured;
+
+        SaveProgress();
+
+        Debug.Log(
+            "Second Level Completed: " + SecondLevelCompleted +
+            " | Won: " + SecondLevelWon +
+            " | Armor Owner: " + CurrentArmorOwner
+        );
+    }
 
     // ======================================
     // VIKINGS - ARMOR
@@ -301,7 +444,6 @@ public class GameProgressManager : MonoBehaviour
 
         Debug.Log("Armor given to Boss!");
     }
-
 
     // ======================================
     // SAVE PROGRESS
@@ -341,6 +483,32 @@ public class GameProgressManager : MonoBehaviour
             TreasurePuzzleCompleted ? 1 : 0
         );
 
+        PlayerPrefs.SetInt(
+            EgyptCompletedKey,
+            EgyptLevelCompleted ? 1 : 0
+        );
+
+        // PHARAOH CURSE
+
+        PlayerPrefs.SetInt(
+            PuzzleRecordedKey,
+            FirstPuzzleAttemptRecorded ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            PuzzleSolvedKey,
+            FirstPuzzleAttemptSolved ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            CurseKey,
+            PharaohCurse ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            CurseActivatedKey,
+            PharaohCurseActivated ? 1 : 0
+        );
 
         // VIKINGS
 
@@ -354,9 +522,18 @@ public class GameProgressManager : MonoBehaviour
             (int)CurrentArmorOwner
         );
 
+        PlayerPrefs.SetInt(
+            SecondCompletedKey,
+            SecondLevelCompleted ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
+            SecondWonKey,
+            SecondLevelWon ? 1 : 0
+        );
+
         PlayerPrefs.Save();
     }
-
 
     // ======================================
     // LOAD PROGRESS
@@ -384,6 +561,22 @@ public class GameProgressManager : MonoBehaviour
         TreasurePuzzleCompleted =
             PlayerPrefs.GetInt(TreasurePuzzleKey, 0) == 1;
 
+        EgyptLevelCompleted =
+            PlayerPrefs.GetInt(EgyptCompletedKey, 0) == 1;
+
+        // PHARAOH CURSE
+
+        FirstPuzzleAttemptRecorded =
+            PlayerPrefs.GetInt(PuzzleRecordedKey, 0) == 1;
+
+        FirstPuzzleAttemptSolved =
+            PlayerPrefs.GetInt(PuzzleSolvedKey, 0) == 1;
+
+        PharaohCurse =
+            PlayerPrefs.GetInt(CurseKey, 0) == 1;
+
+        PharaohCurseActivated =
+            PlayerPrefs.GetInt(CurseActivatedKey, 0) == 1;
 
         // VIKINGS
 
@@ -393,9 +586,14 @@ public class GameProgressManager : MonoBehaviour
         CurrentArmorOwner = (VikingArmorOwner)
             PlayerPrefs.GetInt(ArmorKey, 0);
 
-        Debug.Log("Game progress loaded!");
-    }
+        SecondLevelCompleted =
+            PlayerPrefs.GetInt(SecondCompletedKey, 0) == 1;
 
+        SecondLevelWon =
+            PlayerPrefs.GetInt(SecondWonKey, 0) == 1;
+
+        Debug.Log("BUTTERFLY EFFECT DATA LOADED!");
+    }
 
     // ======================================
     // RESET ALL PROGRESS
@@ -417,6 +615,17 @@ public class GameProgressManager : MonoBehaviour
 
         TreasurePuzzleCompleted = false;
 
+        EgyptLevelCompleted = false;
+
+        // PHARAOH CURSE
+
+        FirstPuzzleAttemptRecorded = false;
+
+        FirstPuzzleAttemptSolved = false;
+
+        PharaohCurse = false;
+
+        PharaohCurseActivated = false;
 
         // VIKINGS
 
@@ -424,9 +633,12 @@ public class GameProgressManager : MonoBehaviour
 
         CurrentArmorOwner = VikingArmorOwner.None;
 
+        SecondLevelCompleted = false;
+
+        SecondLevelWon = false;
 
         SaveProgress();
 
-        Debug.Log("All game progress reset!");
+        Debug.Log("ALL GAME PROGRESS RESET!");
     }
 }
