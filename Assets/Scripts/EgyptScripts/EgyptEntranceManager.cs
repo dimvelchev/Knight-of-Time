@@ -13,20 +13,41 @@ public class EgyptEntranceManager : MonoBehaviour
     [SerializeField] private GameObject labyrinthScene;
     [SerializeField] private CanvasGroup blackScreen;
 
-    [Header("Knight")]
+    [Header("Characters")]
+    [SerializeField] private GameObject pharaohObject;
     [SerializeField] private Transform knight;
     [SerializeField] private KnightController knightController;
     [SerializeField] private Transform dungeonSpawnPoint;
+
+    [Header("First Room Borders")]
+    [SerializeField] private GameObject startBordersRoot;
+
+    [Header("Dungeon Colliders")]
+    [SerializeField] private GameObject labyrinthColliders;
 
     [Header("Transition Timing")]
     [SerializeField] private float doorOpeningWait = 1f;
     [SerializeField] private float fadeDuration = 1f;
     [SerializeField] private float blackHoldDuration = 1f;
 
-    private bool transitioning;
+    private bool transitioning = false;
+
+    // =========================================
+    // INITIALIZATION
+    // =========================================
 
     private void Awake()
     {
+        // First room borders ON.
+        SetBorderColliders(startBordersRoot, true);
+
+        // Labyrinth colliders OFF at the beginning.
+        if (labyrinthColliders != null)
+        {
+            labyrinthColliders.SetActive(false);
+        }
+
+        // Black screen initially invisible.
         if (blackScreen != null)
         {
             blackScreen.alpha = 0f;
@@ -35,15 +56,19 @@ public class EgyptEntranceManager : MonoBehaviour
         }
     }
 
-    // ---------- TOP DOOR: EYE OF HORUS ----------
+    // =========================================
+    // TOP DOOR - EYE OF HORUS
+    // =========================================
 
     public void EnterTopDoor()
     {
-        if (GameProgressManager.Instance == null)
+        if (transitioning)
             return;
 
-        if (!GameProgressManager.Instance.PharaohQuestCompleted)
+        if (!CanEnter())
             return;
+
+        Debug.Log("TOP DOOR SELECTED - EYE OF HORUS");
 
         BeginEntrance(
             topDoorAnimation,
@@ -51,15 +76,19 @@ public class EgyptEntranceManager : MonoBehaviour
         );
     }
 
-    // ---------- BOTTOM DOOR: SUN AMULET OF RA ----------
+    // =========================================
+    // BOTTOM DOOR - SUN AMULET OF RA
+    // =========================================
 
     public void EnterBottomDoor()
     {
-        if (GameProgressManager.Instance == null)
+        if (transitioning)
             return;
 
-        if (!GameProgressManager.Instance.PharaohQuestCompleted)
+        if (!CanEnter())
             return;
+
+        Debug.Log("BOTTOM DOOR SELECTED - SUN AMULET OF RA");
 
         BeginEntrance(
             bottomDoorAnimation,
@@ -67,7 +96,30 @@ public class EgyptEntranceManager : MonoBehaviour
         );
     }
 
-    // ---------- START ENTRANCE ----------
+    // =========================================
+    // CHECK PERMISSION
+    // =========================================
+
+    private bool CanEnter()
+    {
+        if (GameProgressManager.Instance == null)
+        {
+            Debug.LogError("GameProgressManager is missing!");
+            return false;
+        }
+
+        if (!GameProgressManager.Instance.PharaohQuestCompleted)
+        {
+            Debug.Log("Pharaoh quest is not completed!");
+            return false;
+        }
+
+        return true;
+    }
+
+    // =========================================
+    // START ENTRANCE
+    // =========================================
 
     private void BeginEntrance(
         EgyptDoorController door,
@@ -78,7 +130,7 @@ public class EgyptEntranceManager : MonoBehaviour
 
         if (door == null)
         {
-            Debug.LogError("Entrance door is missing!");
+            Debug.LogError("Selected door controller is missing!");
             return;
         }
 
@@ -86,7 +138,8 @@ public class EgyptEntranceManager : MonoBehaviour
             labyrinthScene == null ||
             blackScreen == null ||
             knight == null ||
-            dungeonSpawnPoint == null)
+            dungeonSpawnPoint == null ||
+            labyrinthColliders == null)
         {
             Debug.LogError(
                 "EgyptEntranceManager has missing references!"
@@ -96,7 +149,7 @@ public class EgyptEntranceManager : MonoBehaviour
 
         transitioning = true;
 
-        // Save artifact choice.
+        // SAVE PLAYER CHOICE
         if (choice == EgyptArtifactChoice.EyeOfHorus)
         {
             GameProgressManager.Instance.ChooseHorusPath();
@@ -106,36 +159,73 @@ public class EgyptEntranceManager : MonoBehaviour
             GameProgressManager.Instance.ChooseRaPath();
         }
 
-        // Stop knight movement.
-        if (knightController != null)
-            knightController.CanControl = false;
+        Debug.Log(
+            "Opening door: " + door.name +
+            " | Artifact: " + choice
+        );
 
-        // Play existing door animation.
+        // Freeze Knight.
+        if (knightController != null)
+        {
+            knightController.CanControl = false;
+        }
+
+        // Open the selected door.
         door.OpenDoor();
 
         StartCoroutine(EnterDungeon());
     }
 
-    // ---------- DUNGEON TRANSITION ----------
+    // =========================================
+    // DUNGEON TRANSITION
+    // =========================================
 
     private IEnumerator EnterDungeon()
     {
-        // Wait for door animation.
+        // Wait for door opening animation.
         yield return new WaitForSecondsRealtime(
             doorOpeningWait
         );
 
-        // Show black screen.
+        // START BLACK SCREEN
         blackScreen.gameObject.SetActive(true);
         blackScreen.blocksRaycasts = true;
 
         yield return Fade(1f);
 
-        // Switch rooms.
+        // HIDE PHARAOH
+        if (pharaohObject != null)
+        {
+            pharaohObject.SetActive(false);
+
+            Debug.Log("PHARAOH DISABLED!");
+        }
+
+        // SWITCH ROOMS
         startScene.SetActive(false);
         labyrinthScene.SetActive(true);
 
-        // Spawn knight inside dungeon.
+        Debug.Log("LabyrinthScene ACTIVATED!");
+
+        // DISABLE FIRST ROOM BORDERS
+        SetBorderColliders(startBordersRoot, false);
+
+        Debug.Log("FIRST ROOM BORDERS DISABLED!");
+
+        // =====================================
+        // ACTIVATE LABYRINTH COLLIDERS
+        // =====================================
+
+        labyrinthColliders.SetActive(true);
+
+        Physics2D.SyncTransforms();
+
+        Debug.Log("LABYRINTH COLLIDERS ACTIVATED!");
+
+        // =====================================
+        // MOVE KNIGHT INTO DUNGEON
+        // =====================================
+
         Rigidbody2D rb = knight.GetComponent<Rigidbody2D>();
 
         if (rb != null)
@@ -148,27 +238,64 @@ public class EgyptEntranceManager : MonoBehaviour
             knight.position = dungeonSpawnPoint.position;
         }
 
-        // Hold black screen.
+        Physics2D.SyncTransforms();
+
+        Debug.Log("KNIGHT MOVED TO DUNGEON SPAWN!");
+
+        // HOLD BLACK SCREEN
         yield return new WaitForSecondsRealtime(
             blackHoldDuration
         );
 
-        // Return visibility.
+        // FADE BACK INTO DUNGEON
         yield return Fade(0f);
 
         blackScreen.blocksRaycasts = false;
         blackScreen.gameObject.SetActive(false);
 
-        // Restore knight control.
+        // RESTORE KNIGHT CONTROL
         if (knightController != null)
+        {
             knightController.CanControl = true;
+        }
 
         transitioning = false;
 
-        Debug.Log("Knight entered the Egyptian dungeon!");
+        Debug.Log("DUNGEON TRANSITION COMPLETED!");
     }
 
-    // ---------- FADE ANIMATION ----------
+    // =========================================
+    // FIRST ROOM BORDER COLLIDERS
+    // =========================================
+
+    private void SetBorderColliders(
+        GameObject borderRoot,
+        bool enabledState)
+    {
+        if (borderRoot == null)
+        {
+            Debug.LogWarning("First room border root is not assigned!");
+            return;
+        }
+
+        Collider2D[] colliders =
+            borderRoot.GetComponentsInChildren<Collider2D>(true);
+
+        foreach (Collider2D col in colliders)
+        {
+            col.enabled = enabledState;
+        }
+
+        Debug.Log(
+            borderRoot.name +
+            " | Colliders: " + colliders.Length +
+            " | Enabled: " + enabledState
+        );
+    }
+
+    // =========================================
+    // BLACK SCREEN FADE
+    // =========================================
 
     private IEnumerator Fade(float targetAlpha)
     {
@@ -190,7 +317,9 @@ public class EgyptEntranceManager : MonoBehaviour
             );
 
             progress = Mathf.SmoothStep(
-                0f, 1f, progress
+                0f,
+                1f,
+                progress
             );
 
             blackScreen.alpha = Mathf.Lerp(
