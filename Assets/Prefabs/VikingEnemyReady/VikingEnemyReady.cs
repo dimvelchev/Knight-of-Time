@@ -1,3 +1,4 @@
+
 using System.Collections;
 using UnityEngine;
 
@@ -8,21 +9,18 @@ public class VikingEnemyReady : MonoBehaviour
 {
     [Header("Health")]
     public int maxHealth = 2;
+    private int currentHealth;
 
     [Header("Movement")]
     public float walkSpeed = 1.6f;
     public float detectionRange = 4f;
     public float chaseRange = 6f;
-    private bool chasingPlayer;
-
-    [Header("Runtime Debug (read only during gameplay)")]
-    [SerializeField] private string aiState;
-    [SerializeField] private float playerDistance;
-    [SerializeField] private Vector2 requestedVelocity;
 
     [Header("Combat")]
     public float attackRange = 0.8f;
     public float attackCooldown = 1f;
+    public float attackDuration = 0.7f;
+    public float damageDelay = 0.3f;
     public int minDamage = 5;
     public int maxDamage = 10;
 
@@ -45,480 +43,290 @@ public class VikingEnemyReady : MonoBehaviour
     public Color damageColor =
         new Color(1f, 0.35f, 0.35f);
 
-    public float flashDuration = 0.12f;
+    private Rigidbody2D rb;
+    private SpriteRenderer sr;
 
-    private int hp;
-    private int frame;
-    private float elapsed;
+    private bool attacking;
+    private bool dead;
+    private bool chasingPlayer;
+
     private float cooldown;
 
-    private bool dead;
-    private bool attacking;
-    private bool hitApplied;
-
-    private Sprite[] current;
-    private SpriteRenderer sr;
-    private Rigidbody2D rb;
-    private Collider2D col;
-
-    private Color originalColor;
-    private Coroutine flashRoutine;
-    private Transform target;
-
-    private PlayerHealth playerHealth;
-    private VikingsLevelManager levelManager;
-
-    public bool IsDead => dead;
-
-    private bool GameplayActive =>
-        levelManager == null || levelManager.IsPlaying;
+    private Coroutine attackCoroutine;
+    private Coroutine animationCoroutine;
 
     private void Awake()
     {
-        sr = GetComponent<SpriteRenderer>();
         rb = GetComponent<Rigidbody2D>();
-        col = GetComponent<Collider2D>();
+        sr = GetComponent<SpriteRenderer>();
 
-        hp = maxHealth;
-        originalColor = sr.color;
+        currentHealth = maxHealth;
 
-        rb.gravityScale = 0f;
         rb.freezeRotation = true;
-
-        int enemyLayer = LayerMask.NameToLayer("Enemy");
-
-        if (enemyLayer >= 0)
-            gameObject.layer = enemyLayer;
-
-        sr.sortingLayerName = "WorldObjects";
-
-        levelManager =
-            FindFirstObjectByType<VikingsLevelManager>();
 
         Play(idle);
     }
 
-    private void Start()
-    {
-        FindTargets();
-    }
 
-    // ---------- Targets ----------
-
-    private void FindTargets()
-    {
-        if (player != null)
-        {
-            playerHealth =
-                player.GetComponentInParent<PlayerHealth>();
-        }
-
-        if (playerHealth == null)
-        {
-            playerHealth =
-                FindFirstObjectByType<PlayerHealth>();
-        }
-
-        if (playerHealth != null)
-            player = playerHealth.transform;
-
-        if (gate == null)
-        {
-            GameObject gateObject =
-                GameObject.Find("GateTarget");
-
-            if (gateObject != null)
-                gate = gateObject.transform;
-        }
-    }
-
-    public void SetTargets(
-        Transform gateTarget,
-        Transform playerTarget)
+    public void SetTargets(Transform gateTarget, Transform playerTarget)
     {
         gate = gateTarget;
         player = playerTarget;
-
-        FindTargets();
     }
 
-    public void SetDamageArtifact(bool hasArtifact)
+
+    private void Start()
     {
-        hasDamageArtifact = hasArtifact;
+        if (player == null)
+        {
+            GameObject knight =
+                GameObject.FindGameObjectWithTag("Player");
+
+            if (knight != null)
+                player = knight.transform;
+        }
     }
 
-    // ---------- Main Update ----------
+
 
     private void Update()
     {
         if (dead)
-        {
-            UpdateAnimation();
             return;
-        }
-
-        if (!GameplayActive)
-        {
-            attacking = false;
-            target = null;
-
-            Play(idle);
-            UpdateAnimation();
-
-            return;
-        }
 
         cooldown -= Time.deltaTime;
 
         SelectTarget();
 
-        if (attacking && (target != player || player == null ||
-            Vector2.Distance(transform.position, player.position) > attackRange + 0.02f))
+        if (attacking)
         {
-            attacking = false;
-            cooldown = attackCooldown;
-            Play(idle);
-        }
-
-        if (!attacking)
-        {
-
-            if (target != null)
+            if (player != null &&
+                chasingPlayer &&
+                Vector2.Distance(transform.position,
+                    player.position) > attackRange + 0.1f)
             {
-                Face(target.position);
-
-                float distance = Vector2.Distance(
-                    transform.position,
-                    target.position
-                );
-
-                if (target == player &&
-                    distance <= attackRange + 0.02f)
-                {
-                    if (cooldown <= 0f)
-                        StartAttack();
-                    else
-                        Play(idle);
-                }
-                else if (distance > 0.05f)
-                {
-                    Play(walk);
-                }
-                else
-                {
-                    Play(idle);
-                }
+                CancelAttack();
             }
-            else
-            {
-                Play(idle);
-            }
-        }
 
-        UpdateAnimation();
-    }
-
-    // ---------- Enemy AI ----------
-
-    private void SelectTarget()
-    {
-        if (player == null || playerHealth == null ||
-            playerHealth.IsDead || !player.gameObject.activeInHierarchy)
-        {
-            chasingPlayer = false;
-            target = gate;
             return;
         }
 
-        float distance = Vector2.Distance(transform.position, player.position);
-        if (distance <= detectionRange)
-            chasingPlayer = true;
-        else if (distance > Mathf.Max(detectionRange, chaseRange))
-            chasingPlayer = false;
+        if (chasingPlayer && player != null)
+        {
+            float distance = Vector2.Distance(
+                transform.position,
+                player.position
+            );
 
-        target = chasingPlayer ? player : gate;
+            Face(player.position);
+
+            if (distance <= attackRange && cooldown <= 0f)
+            {
+                attackCoroutine =
+                    StartCoroutine(AttackRoutine());
+            }
+            else if (distance > attackRange)
+            {
+                Play(walk);
+            }
+        }
+        else if (gate != null)
+        {
+            Play(walk);
+            Face(gate.position);
+        }
+        else
+        {
+            Play(idle);
+        }
     }
 
     private void FixedUpdate()
     {
-        if (dead) return;
-
-        if (!GameplayActive)
+        if (dead || attacking || !GameplayActive)
         {
-            StopMovement("Waiting");
+            StopMovement();
             return;
         }
 
         SelectTarget();
-        playerDistance = player != null
-            ? Vector2.Distance(rb.position, player.position) : -1f;
+
+        Transform target = chasingPlayer ? player : gate;
 
         if (target == null)
         {
-            StopMovement("No target");
+            StopMovement();
             return;
         }
-
-        Vector2 delta = (Vector2)target.position - rb.position;
-        float distance = delta.magnitude;
-        bool pursuing = target == player;
-        float stopDistance = pursuing ? attackRange : 0.05f;
-
-        if (attacking && (!pursuing || distance > attackRange + 0.02f))
-        {
-            attacking = false;
-            cooldown = attackCooldown;
-            Play(idle);
-        }
-
-        if (attacking || distance <= stopDistance + 0.02f)
-        {
-            StopMovement(pursuing ? "Attack / cooldown" : "At gate");
-            return;
-        }
-
-        aiState = pursuing ? "Chasing Knight" : "Walking to gate";
-        float speed = Mathf.Min(walkSpeed,
-            Mathf.Max(0f, distance - stopDistance) / Time.fixedDeltaTime);
-        requestedVelocity = delta.normalized * speed;
-        rb.linearVelocity = requestedVelocity;
-    }
-
-    private void StopMovement(string state)
-    {
-        aiState = state;
-        requestedVelocity = Vector2.zero;
-        rb.linearVelocity = Vector2.zero;
-    }
-
-    // ---------- Combat ----------
-
-    private void StartAttack()
-    {
-        if (dead || attacking || !GameplayActive)
-            return;
-
-        attacking = true;
-        hitApplied = false;
-
-        rb.linearVelocity = Vector2.zero;
-
-        if (attack == null || attack.Length == 0)
-        {
-            ApplyAttackDamage();
-
-            attacking = false;
-            cooldown = attackCooldown;
-
-            Play(idle);
-            return;
-        }
-
-        Play(attack);
-
-        if (attack.Length == 1)
-            ApplyAttackDamage();
-    }
-
-    private void ApplyAttackDamage()
-    {
-        if (hitApplied || dead || !GameplayActive)
-            return;
-
-        hitApplied = true;
-
-        if (player == null ||
-            playerHealth == null ||
-            playerHealth.IsDead)
-            return;
 
         float distance = Vector2.Distance(
-            transform.position,
-            player.position
+            rb.position,
+            target.position
         );
 
-        if (distance > attackRange + 0.05f)
-            return;
+        float stopDistance =
+            chasingPlayer ? attackRange : 0.05f;
 
-        int finalDamage = Random.Range(
-            minDamage,
-            maxDamage + 1
-        );
-
-        if (hasDamageArtifact)
+        if (distance <= stopDistance)
         {
-            finalDamage = Mathf.FloorToInt(
-                finalDamage *
-                (1f + damageArtifactBonus) + 0.5f
-            );
+            StopMovement();
+            return;
         }
 
-        playerHealth.TakeDamage(finalDamage);
+        Vector2 direction =
+            ((Vector2)target.position - rb.position).normalized;
 
-        Debug.Log(
-            "Viking attacked Knight for " +
-            finalDamage + " HP"
+        float movement = Mathf.Min(
+            walkSpeed * Time.fixedDeltaTime,
+            distance - stopDistance
+        );
+
+        rb.MovePosition(
+            rb.position + direction * movement
         );
     }
 
-    // ---------- Direction ----------
+    private void SelectTarget()
+    {
+        if (player != null &&
+            player.gameObject.activeInHierarchy)
+        {
+            float distance = Vector2.Distance(
+                transform.position,
+                player.position
+            );
+
+            if (distance <= detectionRange)
+                chasingPlayer = true;
+            else if (distance > chaseRange)
+                chasingPlayer = false;
+        }
+        else
+        {
+            chasingPlayer = false;
+        }
+    }
+
+    private IEnumerator AttackRoutine()
+    {
+        attacking = true;
+        StopMovement();
+
+        Face(player.position);
+        Play(attack);
+
+        yield return new WaitForSeconds(damageDelay);
+
+        if (!dead && player != null &&
+            Vector2.Distance(transform.position,
+                player.position) <= attackRange + 0.2f)
+        {
+            int damage = hasDamageArtifact ? 10 : 5;
+
+            // Uses the existing PlayerHealth script.
+            PlayerHealth health =
+                player.GetComponent<PlayerHealth>();
+
+            if (health != null)
+                health.TakeDamage(damage);
+        }
+
+        yield return new WaitForSeconds(
+            Mathf.Max(0f, attackDuration - damageDelay)
+        );
+
+        attacking = false;
+        cooldown = attackCooldown;
+        attackCoroutine = null;
+
+        if (!dead)
+            Play(idle);
+    }
+
+    private void CancelAttack()
+    {
+        if (attackCoroutine != null)
+            StopCoroutine(attackCoroutine);
+
+        attackCoroutine = null;
+        attacking = false;
+        cooldown = 0.2f;
+
+        Play(walk);
+    }
+
+    private void StopMovement()
+    {
+        rb.linearVelocity = Vector2.zero;
+    }
 
     private void Face(Vector3 position)
     {
-        float dx = position.x - transform.position.x;
-
-        if (Mathf.Abs(dx) > 0.01f)
-            sr.flipX = dx < 0f;
+        sr.flipX = position.x < transform.position.x;
     }
 
-    // ---------- Animations ----------
-
-    private void Play(Sprite[] sprites)
+    private void Play(Sprite[] frames)
     {
-        if (current == sprites)
+        if (frames == null || frames.Length == 0)
             return;
 
-        current = sprites;
-        frame = 0;
-        elapsed = 0f;
+        if (animationCoroutine != null)
+            StopCoroutine(animationCoroutine);
 
-        if (current != null && current.Length > 0)
-            sr.sprite = current[0];
+        animationCoroutine =
+            StartCoroutine(Animate(frames));
     }
 
-    private void UpdateAnimation()
+    private IEnumerator Animate(Sprite[] frames)
     {
-        if (current == null || current.Length == 0)
-            return;
+        int index = 0;
 
-        elapsed += Time.deltaTime;
-
-        float frameDuration =
-            1f / Mathf.Max(1f, fps);
-
-        if (elapsed < frameDuration)
-            return;
-
-        elapsed -= frameDuration;
-
-        if (dead && frame == current.Length - 1)
-            return;
-
-        frame++;
-
-        if (frame >= current.Length)
+        while (true)
         {
-            if (attacking)
-            {
-                attacking = false;
-                cooldown = attackCooldown;
+            sr.sprite = frames[index];
 
-                Play(idle);
-                return;
-            }
+            yield return new WaitForSeconds(
+                1f / Mathf.Max(fps, 1f)
+            );
 
-            frame = 0;
-        }
-
-        sr.sprite = current[frame];
-
-        if (attacking &&
-            frame == Mathf.Max(1, current.Length / 2))
-        {
-            ApplyAttackDamage();
+            index = (index + 1) % frames.Length;
         }
     }
 
-    // ---------- Enemy Health ----------
-
-    public void TakeDamage(int amount)
-    {
-        if (dead || amount <= 0 || !GameplayActive)
-            return;
-
-        hp -= amount;
-
-        if (hp <= 0)
-        {
-            Die();
-            return;
-        }
-
-        if (flashRoutine != null)
-            StopCoroutine(flashRoutine);
-
-        flashRoutine =
-            StartCoroutine(DamageFlash());
-    }
-
-    private IEnumerator DamageFlash()
-    {
-        sr.color = damageColor;
-
-        yield return new WaitForSeconds(
-            flashDuration
-        );
-
-        sr.color = originalColor;
-        flashRoutine = null;
-    }
-
-    private void Die()
+    public void TakeDamage(int damage)
     {
         if (dead)
             return;
 
+        currentHealth -= damage;
+
+        if (currentHealth <= 0)
+            Die();
+    }
+
+    private void Die()
+    {
         dead = true;
         attacking = false;
-        target = null;
 
-        if (flashRoutine != null)
-            StopCoroutine(flashRoutine);
+        StopMovement();
 
-        sr.color = originalColor;
+        if (attackCoroutine != null)
+            StopCoroutine(attackCoroutine);
 
-        rb.linearVelocity = Vector2.zero;
-
-        col.enabled = false;
-        rb.simulated = false;
+        if (animationCoroutine != null)
+            StopCoroutine(animationCoroutine);
 
         Play(death);
 
-        Destroy(gameObject, 3f);
+        Destroy(gameObject, 1f);
     }
 
-    // ---------- Sorting ----------
-
-    private void LateUpdate()
+    private bool GameplayActive
     {
-        sr.sortingOrder =
-            Mathf.RoundToInt(
-                -transform.position.y * 100
-            );
-    }
-
-    public void PreviewAttack()
-    {
-        if (!dead && !attacking)
-            StartAttack();
-    }
-
-    // ---------- Gizmos ----------
-
-    private void OnDrawGizmosSelected()
-    {
-        Gizmos.color = Color.yellow;
-
-        Gizmos.DrawWireSphere(
-            transform.position,
-            detectionRange
-        );
-
-        Gizmos.color = Color.red;
-
-        Gizmos.DrawWireSphere(
-            transform.position,
-            attackRange
-        );
+        get
+        {
+            return gameObject.activeInHierarchy;
+        }
     }
 }
