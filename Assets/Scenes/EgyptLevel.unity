@@ -2774,7 +2774,7 @@ MonoBehaviour:
   targetOff: {fileID: 21300000, guid: c768f576f1327574d83ae54497d9df18, type: 3}
   targetOn: {fileID: 21300000, guid: c9552de9d9d598442b073521ffbe764c, type: 3}
   knight: {fileID: 1873305125}
-  timeLimit: 60
+  timeLimit: 10
   treasurePuzzleFlow: {fileID: 1185130486}
   onWrongAttempt:
     m_PersistentCalls:
@@ -4459,6 +4459,11 @@ MonoBehaviour:
   dialogueText: {fileID: 2039306639}
   angryPharaohLine: You have failed me! I will come for you!"
   victoryPanel: {fileID: 1452063095}
+  vikingsSceneName: VikingLevel
+  transitionGroup: {fileID: 0}
+  transitionDelay: 0.5
+  fadeDuration: 1
+  blackScreenHold: 0.3
 --- !u!1 &1185180485
 GameObject:
   m_ObjectHideFlags: 0
