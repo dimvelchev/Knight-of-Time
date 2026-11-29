@@ -4,12 +4,12 @@ using UnityEngine.UI;
 
 public class ArtifactHUD : MonoBehaviour
 {
-    [Header("Artifact Icon")]
+    [Header("Artifact Slot")]
     [SerializeField] private Image artifactIcon;
 
     [Header("Artifact Sprites")]
-    [SerializeField] private Sprite raAmuletSprite;
-    [SerializeField] private Sprite horusEyeSprite;
+    [SerializeField] private Sprite eyeOfHorusSprite;
+    [SerializeField] private Sprite sunAmuletSprite;
 
     private void Start()
     {
@@ -20,40 +20,46 @@ public class ArtifactHUD : MonoBehaviour
     {
         if (artifactIcon == null)
         {
-            Debug.LogError("Artifact Icon is missing!");
+            Debug.LogError("ArtifactHUD: ItemSlot_1 is missing!");
             return;
         }
 
         if (GameProgressManager.Instance == null)
         {
-            Debug.LogError("GameProgressManager not found!");
+            Debug.LogError("ArtifactHUD: GameProgressManager not found!");
             artifactIcon.enabled = false;
             return;
         }
 
-        switch (GameProgressManager.Instance.EgyptChoice)
+        EgyptArtifactChoice choice =
+            GameProgressManager.Instance.EgyptChoice;
+
+        switch (choice)
         {
-            case EgyptArtifactChoice.SunAmuletOfRa:
-
-                artifactIcon.sprite = raAmuletSprite;
-                artifactIcon.enabled = raAmuletSprite != null;
-                Debug.Log("HUD: Amulet of Ra displayed!");
-                break;
-
             case EgyptArtifactChoice.EyeOfHorus:
 
-                artifactIcon.sprite = horusEyeSprite;
-                artifactIcon.enabled = horusEyeSprite != null;
+                artifactIcon.sprite = eyeOfHorusSprite;
+                artifactIcon.enabled = eyeOfHorusSprite != null;
+
                 Debug.Log("HUD: Eye of Horus displayed!");
+                break;
+
+            case EgyptArtifactChoice.SunAmuletOfRa:
+
+                artifactIcon.sprite = sunAmuletSprite;
+                artifactIcon.enabled = sunAmuletSprite != null;
+
+                Debug.Log("HUD: Sun Amulet of Ra displayed!");
                 break;
 
             default:
 
                 artifactIcon.enabled = false;
-                Debug.Log("No artifact selected.");
+                Debug.Log("HUD: No artifact selected.");
                 break;
         }
 
         artifactIcon.preserveAspect = true;
+        artifactIcon.color = Color.white;
     }
 }
