@@ -2,18 +2,34 @@
 using UnityEngine;
 using System.Collections;
 
+[RequireComponent(typeof(AudioSource))]
 public class EgyptDoorController : MonoBehaviour
 {
+    [Header("Door Animation")]
     [SerializeField] private float openingDuration = 1f;
 
+    [Header("Door Sound")]
+    [SerializeField] private AudioClip doorOpenSound;
+
+    [Range(0f, 1f)]
+    [SerializeField] private float soundVolume = 1f;
+
     private RectTransform door;
+    private AudioSource audioSource;
+
     private Vector2 closedPosition;
     private bool isOpen = false;
 
     private void Awake()
     {
         door = GetComponent<RectTransform>();
+        audioSource = GetComponent<AudioSource>();
+
         closedPosition = door.anchoredPosition;
+
+        audioSource.playOnAwake = false;
+        audioSource.loop = false;
+        audioSource.spatialBlend = 0f;
     }
 
     [ContextMenu("Open Door")]
@@ -23,6 +39,15 @@ public class EgyptDoorController : MonoBehaviour
             return;
 
         isOpen = true;
+
+        if (doorOpenSound != null)
+        {
+            audioSource.PlayOneShot(
+                doorOpenSound,
+                soundVolume
+            );
+        }
+
         StartCoroutine(OpenAnimation());
     }
 
@@ -40,12 +65,16 @@ public class EgyptDoorController : MonoBehaviour
             elapsedTime += Time.deltaTime;
 
             float progress = Mathf.Clamp01(
-                elapsedTime / openingDuration);
+                elapsedTime / openingDuration
+            );
 
             progress = Mathf.SmoothStep(0f, 1f, progress);
 
             door.anchoredPosition = Vector2.Lerp(
-                startPosition, targetPosition, progress);
+                startPosition,
+                targetPosition,
+                progress
+            );
 
             yield return null;
         }

@@ -40,13 +40,26 @@ public class TreasurePuzzleFlow : MonoBehaviour
     [TextArea(3, 5)]
     [SerializeField]
     private string angryPharaohLine =
-    "You have failed me! You did not bring me the Elixir of Eternal Life! You will pay for this! I swear I will have my revenge!";
+        "You have failed me! You did not bring me the Elixir of Eternal Life! You will pay for this! I swear I will have my revenge!";
 
     [Header("Victory")]
     [SerializeField] private GameObject victoryPanel;
 
+    [Header("Item Gain Sound")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip itemGainSound;
+
     private bool resultResolved;
     private bool sequenceRunning;
+
+    private void Awake()
+    {
+        if (sfxSource == null)
+            sfxSource = GetComponent<AudioSource>();
+
+        if (sfxSource != null)
+            sfxSource.playOnAwake = false;
+    }
 
     private void Start()
     {
@@ -55,6 +68,24 @@ public class TreasurePuzzleFlow : MonoBehaviour
 
         if (victoryPanel != null)
             victoryPanel.SetActive(false);
+    }
+
+    // =====================================
+    // SOUND EFFECTS
+    // =====================================
+
+    private void PlayItemGain()
+    {
+        if (sfxSource == null || itemGainSound == null)
+        {
+            Debug.LogWarning(
+                "TreasurePuzzleFlow: Item Gain sound is missing!"
+            );
+
+            return;
+        }
+
+        sfxSource.PlayOneShot(itemGainSound);
     }
 
     // =====================================
@@ -122,7 +153,8 @@ public class TreasurePuzzleFlow : MonoBehaviour
         if (failureDialoguePanel != null)
             failureDialoguePanel.SetActive(true);
 
-        speakerText.text = "PHARAOH";
+        if (speakerText != null)
+            speakerText.text = "PHARAOH";
 
         if (dialogueText != null)
             dialogueText.text = angryPharaohLine;
@@ -192,7 +224,6 @@ public class TreasurePuzzleFlow : MonoBehaviour
         Vector3 originalScale = bottle.localScale;
         Quaternion originalRotation = bottle.localRotation;
 
-        // Supports both UI Image and SpriteRenderer.
         Graphic uiGraphic =
             elixirBottle.GetComponentInChildren<Graphic>(true);
 
@@ -266,9 +297,6 @@ public class TreasurePuzzleFlow : MonoBehaviour
         StartCoroutine(SuccessSequence());
     }
 
-
-
-
     private IEnumerator SuccessSequence()
     {
         sequenceRunning = true;
@@ -296,7 +324,6 @@ public class TreasurePuzzleFlow : MonoBehaviour
         // Wait another 2 seconds
         yield return new WaitForSecondsRealtime(2f);
 
-
         // HIDE KNIGHT
         if (knight != null)
             knight.gameObject.SetActive(false);
@@ -306,6 +333,9 @@ public class TreasurePuzzleFlow : MonoBehaviour
         {
             victoryPanel.SetActive(true);
             victoryPanel.transform.SetAsLastSibling();
+
+            // PLAY ITEM GAIN SOUND
+            PlayItemGain();
 
             // Restore CanvasGroup visibility if present
             CanvasGroup[] groups =
@@ -348,11 +378,7 @@ public class TreasurePuzzleFlow : MonoBehaviour
         }
 
         sequenceRunning = false;
-
     }
-
-
-
 
     // =====================================
     // INPUT
