@@ -2,7 +2,6 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
-using UnityEngine.SceneManagement;
 using TMPro;
 
 #if ENABLE_INPUT_SYSTEM
@@ -41,19 +40,10 @@ public class TreasurePuzzleFlow : MonoBehaviour
     [TextArea(3, 5)]
     [SerializeField]
     private string angryPharaohLine =
-        "You have failed me! I will come for you!";
+        "You have failed me! You did not bring me the Elixir of Eternal Life! You will pay for this! I swear I will have my revenge!";
 
     [Header("Victory")]
     [SerializeField] private GameObject victoryPanel;
-
-    [Header("Next Level")]
-    [SerializeField] private string vikingsSceneName = "VikingLevel";
-
-    [Header("Screen Transition")]
-    [SerializeField] private CanvasGroup transitionGroup;
-    [SerializeField] private float transitionDelay = 0.5f;
-    [SerializeField] private float fadeDuration = 1f;
-    [SerializeField] private float blackScreenHold = 0.3f;
 
     private bool resultResolved;
     private bool sequenceRunning;
@@ -69,16 +59,6 @@ public class TreasurePuzzleFlow : MonoBehaviour
 
         if (victoryPanel != null)
             victoryPanel.SetActive(false);
-
-        // Prepare black screen transition
-        if (transitionGroup != null)
-        {
-            transitionGroup.gameObject.SetActive(true);
-
-            transitionGroup.alpha = 0f;
-            transitionGroup.blocksRaycasts = false;
-            transitionGroup.interactable = false;
-        }
     }
 
     // =====================================
@@ -92,14 +72,11 @@ public class TreasurePuzzleFlow : MonoBehaviour
 
         knight.CanControl = !freeze;
 
-        if (freeze)
-        {
-            Rigidbody2D rb =
-                knight.GetComponent<Rigidbody2D>();
+        Rigidbody2D rb =
+            knight.GetComponent<Rigidbody2D>();
 
-            if (rb != null)
-                rb.linearVelocity = Vector2.zero;
-        }
+        if (freeze && rb != null)
+            rb.linearVelocity = Vector2.zero;
     }
 
     // =====================================
@@ -112,146 +89,68 @@ public class TreasurePuzzleFlow : MonoBehaviour
             return;
 
         resultResolved = true;
+        sequenceRunning = true;
 
         StartCoroutine(FailureSequence());
     }
 
     private IEnumerator FailureSequence()
     {
-        sequenceRunning = true;
-
         FreezeKnight(true);
 
         if (puzzlePanel != null)
             puzzlePanel.SetActive(false);
 
-        // SAVE FAILURE
+        // SAVE FAILURE AND PHARAOH CURSE
+
         if (GameProgressManager.Instance != null)
         {
-            GameProgressManager.Instance.MarkElixirBottleBroken();
-
             GameProgressManager.Instance.MarkTreasurePuzzleFailed();
+
+            Debug.Log("PHARAOH CURSE SAVED!");
         }
         else
         {
-            Debug.LogError("GameProgressManager is missing!");
+            Debug.LogError(
+                "GameProgressManager is missing!"
+            );
         }
 
         // GROUND SHAKE
+
         yield return StartCoroutine(ShakeGround());
 
         // BOTTLE BREAK
+
         yield return StartCoroutine(BreakBottle());
 
         // PHARAOH DIALOGUE
+
         if (failureDialoguePanel != null)
+        {
             failureDialoguePanel.SetActive(true);
 
-        if (speakerText != null)
-            speakerText.text = "PHARAOH";
+            if (speakerText != null)
+                speakerText.text = "PHARAOH";
 
-        if (dialogueText != null)
-            dialogueText.text = angryPharaohLine;
+            if (dialogueText != null)
+                dialogueText.text = angryPharaohLine;
 
-        Debug.Log("PHARAOH FAILURE DIALOGUE SHOWN!");
+            // Wait for player input.
 
-        // WAIT FOR ENTER
-        yield return null;
-
-        while (!NextPressed())
             yield return null;
 
-        // CLOSE DIALOGUE
-        if (failureDialoguePanel != null)
+            while (!NextPressed())
+                yield return null;
+
             failureDialoguePanel.SetActive(false);
-
-        FreezeKnight(true);
-
-        Debug.Log("EGYPT FAILED - STARTING TRANSITION!");
-
-        // FADE TO BLACK AND LOAD VIKINGS
-        yield return StartCoroutine(LoadVikingsWithFade());
-    }
-
-    // =====================================
-    // LOAD VIKINGS WITH FADE
-    // =====================================
-
-    private IEnumerator LoadVikingsWithFade()
-    {
-        // Check scene
-        if (string.IsNullOrEmpty(vikingsSceneName))
-        {
-            Debug.LogError("Vikings scene name is empty!");
-            yield break;
         }
 
-        if (!Application.CanStreamedLevelBeLoaded(vikingsSceneName))
-        {
-            Debug.LogError(
-                "VIKINGS SCENE NOT FOUND! Check Build Profiles: "
-                + vikingsSceneName
-            );
+        FreezeKnight(false);
 
-            yield break;
-        }
+        sequenceRunning = false;
 
-        // Short delay
-        yield return new WaitForSecondsRealtime(transitionDelay);
-
-        if (transitionGroup != null)
-        {
-            // Activate transition panel
-            transitionGroup.gameObject.SetActive(true);
-
-            transitionGroup.transform.SetAsLastSibling();
-
-            transitionGroup.alpha = 0f;
-            transitionGroup.blocksRaycasts = true;
-            transitionGroup.interactable = true;
-
-            Debug.Log("FADE TRANSITION STARTED!");
-
-            // FADE TO BLACK
-            if (fadeDuration <= 0f)
-            {
-                transitionGroup.alpha = 1f;
-            }
-            else
-            {
-                float elapsed = 0f;
-
-                while (elapsed < fadeDuration)
-                {
-                    elapsed += Time.unscaledDeltaTime;
-
-                    float progress =
-                        Mathf.Clamp01(elapsed / fadeDuration);
-
-                    transitionGroup.alpha = progress;
-
-                    yield return null;
-                }
-
-                transitionGroup.alpha = 1f;
-            }
-
-            Debug.Log("SCREEN COMPLETELY BLACK!");
-        }
-        else
-        {
-            Debug.LogWarning(
-                "Transition Group is not assigned! Loading without fade."
-            );
-        }
-
-        // HOLD BLACK SCREEN
-        yield return new WaitForSecondsRealtime(blackScreenHold);
-
-        Debug.Log("LOADING VIKING LEVEL!");
-
-        // LOAD NEXT SCENE
-        SceneManager.LoadScene(vikingsSceneName);
+        Debug.Log("TREASURE FAILURE COMPLETED!");
     }
 
     // =====================================
@@ -304,7 +203,8 @@ public class TreasurePuzzleFlow : MonoBehaviour
 
         Vector3 originalScale = bottle.localScale;
 
-        Quaternion originalRotation = bottle.localRotation;
+        Quaternion originalRotation =
+            bottle.localRotation;
 
         Graphic uiGraphic =
             elixirBottle.GetComponentInChildren<Graphic>(true);
@@ -328,7 +228,6 @@ public class TreasurePuzzleFlow : MonoBehaviour
             float progress =
                 Mathf.Clamp01(elapsed / bottleBreakDuration);
 
-            // SHAKE AND ROTATE
             float rotation =
                 Mathf.Sin(elapsed * 35f) *
                 15f * (1f - progress);
@@ -337,30 +236,22 @@ public class TreasurePuzzleFlow : MonoBehaviour
                 originalRotation *
                 Quaternion.Euler(0f, 0f, rotation);
 
-            // SHRINK
-            float scale =
-                Mathf.Lerp(1f, 0f, progress);
+            float scale = Mathf.Lerp(1f, 0f, progress);
 
             bottle.localScale =
                 originalScale * scale;
 
-            // FADE UI IMAGE
             if (uiGraphic != null)
             {
                 Color color = originalColor;
-
                 color.a = 1f - progress;
-
                 uiGraphic.color = color;
             }
 
-            // FADE SPRITE RENDERER
             if (sprite != null)
             {
                 Color color = originalColor;
-
                 color.a = 1f - progress;
-
                 sprite.color = color;
             }
 
@@ -382,67 +273,104 @@ public class TreasurePuzzleFlow : MonoBehaviour
             return;
 
         resultResolved = true;
+        sequenceRunning = true;
 
         StartCoroutine(SuccessSequence());
     }
 
     private IEnumerator SuccessSequence()
     {
-        sequenceRunning = true;
-
-        // FREEZE KNIGHT
         FreezeKnight(true);
 
-        // CLOSE PUZZLE
         if (puzzlePanel != null)
             puzzlePanel.SetActive(false);
 
-        Debug.Log("PUZZLE SOLVED - OPENING DOOR!");
+        // SAVE SUCCESSFUL PUZZLE
 
-        // SAVE SUCCESS
         if (GameProgressManager.Instance != null)
         {
             GameProgressManager.Instance.MarkTreasurePuzzleCompleted();
-        }
 
-        // OPEN TREASURE DOOR
-        if (treasureDoor != null)
-        {
-            treasureDoor.OpenDoor();
+            GameProgressManager.Instance.MarkPharaohQuestCompleted();
+
+            GameProgressManager.Instance.MarkEgyptLevelCompleted();
+
+            Debug.Log("EGYPT PROGRESS SAVED!");
+            Debug.Log("ELIXIR COLLECTED!");
+            Debug.Log("PHARAOH QUEST COMPLETED!");
         }
         else
         {
-            Debug.LogError("Treasure Door is missing!");
+            Debug.LogError(
+                "GameProgressManager is missing!"
+            );
         }
 
-        // WAIT FOR DOOR ANIMATION
+        Debug.Log("PUZZLE SOLVED - OPENING DOOR!");
+
+        // OPEN TREASURE DOOR
+
+        if (treasureDoor != null)
+            treasureDoor.OpenDoor();
+
         yield return new WaitForSecondsRealtime(
             doorOpeningDuration
         );
 
         // DISABLE DOOR COLLIDER
+
         if (doorCollider != null)
             doorCollider.enabled = false;
 
-        // WAIT ANOTHER 2 SECONDS
         yield return new WaitForSecondsRealtime(2f);
 
         // HIDE KNIGHT
+
         if (knight != null)
             knight.gameObject.SetActive(false);
 
         // SHOW VICTORY PANEL
+
         if (victoryPanel != null)
         {
             victoryPanel.SetActive(true);
 
             victoryPanel.transform.SetAsLastSibling();
 
+            CanvasGroup[] groups =
+                victoryPanel.GetComponentsInChildren<CanvasGroup>(true);
+
+            foreach (CanvasGroup group in groups)
+            {
+                group.alpha = 1f;
+                group.interactable = true;
+                group.blocksRaycasts = true;
+            }
+
+            Canvas parentCanvas =
+                victoryPanel.GetComponentInParent<Canvas>(true);
+
+            if (parentCanvas == null)
+            {
+                Debug.LogError(
+                    "VICTORY PANEL IS NOT INSIDE A CANVAS!"
+                );
+            }
+            else
+            {
+                Debug.Log(
+                    "VICTORY CANVAS: " +
+                    parentCanvas.name
+                );
+            }
+
             Debug.Log("VICTORY PANEL SHOWN!");
         }
         else
         {
-            Debug.LogError("VICTORY PANEL IS NOT ASSIGNED!");
+            Debug.LogError(
+                "VICTORY PANEL IS NOT ASSIGNED!"
+            );
         }
 
         sequenceRunning = false;
@@ -458,11 +386,15 @@ public class TreasurePuzzleFlow : MonoBehaviour
         var kb = Keyboard.current;
 
         return kb != null &&
-            (kb.enterKey.wasPressedThisFrame ||
-             kb.eKey.wasPressedThisFrame ||
-             kb.spaceKey.wasPressedThisFrame);
+        (
+            kb.enterKey.wasPressedThisFrame ||
+            kb.numpadEnterKey.wasPressedThisFrame ||
+            kb.eKey.wasPressedThisFrame ||
+            kb.spaceKey.wasPressedThisFrame
+        );
 #else
         return Input.GetKeyDown(KeyCode.Return) ||
+               Input.GetKeyDown(KeyCode.KeypadEnter) ||
                Input.GetKeyDown(KeyCode.E) ||
                Input.GetKeyDown(KeyCode.Space);
 #endif

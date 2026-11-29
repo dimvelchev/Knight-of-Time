@@ -1,10 +1,10 @@
 
+using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.Events;
-using TMPro;
 using System.Collections.Generic;
-using System.Collections;
 
 public class EgyptEnergyPuzzle : MonoBehaviour
 {
@@ -57,6 +57,8 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         Target
     }
 
+    // 0 = Up, 1 = Right, 2 = Down, 3 = Left
+
     private readonly TileType[] types =
     {
         TileType.Sun,
@@ -72,7 +74,6 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         TileType.Target
     };
 
-    // 0 = Up, 1 = Right, 2 = Down, 3 = Left
     private readonly int[] rowOffsets = { -1, 0, 1, 0 };
     private readonly int[] colOffsets = { 0, 1, 0, -1 };
 
@@ -88,6 +89,10 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
     private Image[] tileImages = new Image[9];
     private Button[] tileButtons = new Button[9];
+
+    // =====================================
+    // INITIALIZATION
+    // =====================================
 
     private void Start()
     {
@@ -127,8 +132,10 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     [ContextMenu("Open Puzzle")]
     public void OpenPuzzle()
     {
-        if (!Application.isPlaying || IsSolved ||
-            isPlaying || hasEnded)
+        if (!Application.isPlaying ||
+            IsSolved ||
+            isPlaying ||
+            hasEnded)
             return;
 
         if (puzzlePanel == null)
@@ -151,6 +158,7 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         isPlaying = true;
 
         SetResult("");
+
         UpdateTimer();
         UpdateEnergy();
 
@@ -172,6 +180,41 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     }
 
     // =====================================
+    // FIRST ATTEMPT - PHARAOH CURSE
+    // =====================================
+
+    private void RecordFirstAttempt(bool solved)
+    {
+        if (GameProgressManager.Instance == null)
+        {
+            Debug.LogWarning(
+                "GameProgressManager is missing! " +
+                "Puzzle result was not saved."
+            );
+
+            return;
+        }
+
+        if (GameProgressManager.Instance.FirstPuzzleAttemptRecorded)
+            return;
+
+        GameProgressManager.Instance.RegisterFirstPuzzleAttempt(solved);
+
+        if (solved)
+        {
+            Debug.Log(
+                "FIRST ATTEMPT SUCCESS! NO PHARAOH CURSE!"
+            );
+        }
+        else
+        {
+            Debug.Log(
+                "FIRST ATTEMPT FAILED! PHARAOH CURSE RECEIVED!"
+            );
+        }
+    }
+
+    // =====================================
     // TIMER FAILURE
     // =====================================
 
@@ -184,6 +227,9 @@ public class EgyptEnergyPuzzle : MonoBehaviour
         hasEnded = true;
 
         ElixirBroken = true;
+
+        // Failed to solve before time expired.
+        RecordFirstAttempt(false);
 
         SetResult("Time is up! The elixir has shattered!");
 
@@ -207,7 +253,6 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     // TILE ROTATION
     // =====================================
 
-
     private void CheckAutomaticSolution()
     {
         if (!isPlaying || IsSolved)
@@ -224,20 +269,21 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
     private void RotateTile(int index)
     {
-        if (!isPlaying || IsSolved)
+        if (!isPlaying || IsSolved || hasEnded)
             return;
 
         if (index == 0 || index == 8)
             return;
 
-        rotations[index] = (rotations[index] + 1) % 4;
+        rotations[index] =
+            (rotations[index] + 1) % 4;
 
         SetResult("");
+
         UpdateEnergy();
 
         CheckAutomaticSolution();
     }
-
 
     private bool HasPort(int index, int direction)
     {
@@ -272,7 +318,9 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     private void UpdateEnergy()
     {
         System.Array.Clear(
-            powered, 0, powered.Length
+            powered,
+            0,
+            powered.Length
         );
 
         Queue<int> queue = new Queue<int>();
@@ -343,11 +391,14 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
             tileImages[i].rectTransform.localRotation =
                 Quaternion.Euler(
-                    0, 0, -90f * rotations[i]
+                    0,
+                    0,
+                    -90f * rotations[i]
                 );
 
             tileButtons[i].interactable =
-                isPlaying && i != 0 && i != 8;
+                isPlaying && !hasEnded &&
+                i != 0 && i != 8;
         }
     }
 
@@ -397,9 +448,9 @@ public class EgyptEnergyPuzzle : MonoBehaviour
             image.preserveAspect = true;
 
             Button button = tile.GetComponent<Button>();
+
             button.targetGraphic = image;
-            button.transition =
-                Selectable.Transition.None;
+            button.transition = Selectable.Transition.None;
 
             tileImages[i] = image;
             tileButtons[i] = button;
@@ -432,7 +483,7 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
         if (allPowered)
         {
-            SolvePuzzle();
+            StartCoroutine(SolvePuzzle());
         }
         else
         {
@@ -444,8 +495,11 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     {
         SetResult("Wrong connection! Try again!");
 
-        // A wrong connection does NOT break the bottle.
-        // The timer continues running.
+        // FIRST WRONG CHECK = PHARAOH CURSE
+
+        RecordFirstAttempt(false);
+
+        // Timer continues running.
 
         onWrongAttempt?.Invoke();
 
@@ -456,14 +510,17 @@ public class EgyptEnergyPuzzle : MonoBehaviour
     // SUCCESS
     // =====================================
 
-
-
     private IEnumerator SolvePuzzle()
     {
         if (IsSolved || hasEnded)
             yield break;
 
+        // RECORD SUCCESS ONLY IF NO ATTEMPT WAS RECORDED
+
+        RecordFirstAttempt(true);
+
         // STOP TIMER IMMEDIATELY
+
         IsSolved = true;
         isPlaying = false;
         hasEnded = true;
@@ -476,7 +533,8 @@ public class EgyptEnergyPuzzle : MonoBehaviour
 
         yield return new WaitForSecondsRealtime(0.3f);
 
-        // DIRECTLY START TREASURE SUCCESS SEQUENCE
+        // START TREASURE SUCCESS SEQUENCE
+
         if (treasurePuzzleFlow != null)
         {
             Debug.Log("STARTING TREASURE VICTORY SEQUENCE!");
@@ -490,11 +548,10 @@ public class EgyptEnergyPuzzle : MonoBehaviour
             );
         }
 
-        // Preserve other UnityEvent listeners
+        // PRESERVE UNITY EVENT LISTENERS
+
         onPuzzleSolved?.Invoke();
     }
-
-
 
     // =====================================
     // UI
