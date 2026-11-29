@@ -17,13 +17,13 @@ public class MedievalIntroDialogue : MonoBehaviour
     [Header("Level Manager")]
     [SerializeField] private MedievalLevelManager levelManager;
 
-    [Header("Pharaoh Curse UI")]
-    [SerializeField] private GameObject pharaohCursePanel;
+    [Header("Pharaoh Curse Popup")]
+    [SerializeField] private GameObject pharaohCursePopup;
     [SerializeField] private KnightHealth knightHealth;
 
-    [Header("Curse Settings")]
     [SerializeField] private int curseDamage = 30;
-    [SerializeField] private float cursePopupDuration = 3f;
+    [SerializeField] private float popupDuration = 2.5f;
+    [SerializeField] private float damageDelay = 0.5f;
 
     [Header("Dialogue Settings")]
     [SerializeField] private float typingSpeed = 0.035f;
@@ -34,29 +34,19 @@ public class MedievalIntroDialogue : MonoBehaviour
     [SerializeField] private string[] dialogueLines =
     {
         "Welcome, Knight! We have arrived in the medieval age.",
-
         "A powerful Dark Sorcerer has taken control of this kingdom.",
-
         "His corrupted archers guard the fortress. Keep moving to avoid their arrows.",
-
         "Be careful when approaching the sorcerer. His dark magic is extremely dangerous.",
-
         "The weaker he becomes, the more dangerous his magic will grow.",
-
         "Defeat the Dark Sorcerer and restore peace to this kingdom.",
-
         "Good luck, Knight!"
     };
 
     private int currentLine;
     private bool dialogueActive;
     private bool isTyping;
-    private bool endingStarted;
 
     private Coroutine typingCoroutine;
-    private Coroutine curseCoroutine;
-
-    // INITIALIZATION
 
     private void Awake()
     {
@@ -66,16 +56,14 @@ public class MedievalIntroDialogue : MonoBehaviour
             dialoguePanel.SetActive(false);
         }
 
-        if (pharaohCursePanel != null)
-            pharaohCursePanel.SetActive(false);
-
-        if (levelManager == null)
-            levelManager =
-                FindFirstObjectByType<MedievalLevelManager>();
+        if (pharaohCursePopup != null)
+            pharaohCursePopup.SetActive(false);
 
         if (knightHealth == null)
-            knightHealth =
-                FindFirstObjectByType<KnightHealth>();
+            knightHealth = FindFirstObjectByType<KnightHealth>();
+
+        if (levelManager == null)
+            levelManager = FindFirstObjectByType<MedievalLevelManager>();
     }
 
     private void Start()
@@ -106,6 +94,8 @@ public class MedievalIntroDialogue : MonoBehaviour
 
         if (levelManager != null)
             levelManager.BeginIntro();
+        else
+            Debug.LogError("Level Manager is missing!");
 
         if (dialogueLines == null ||
             dialogueLines.Length == 0)
@@ -164,7 +154,7 @@ public class MedievalIntroDialogue : MonoBehaviour
         typingCoroutine = null;
     }
 
-    // COMPLETE CURRENT LINE
+    // COMPLETE LINE
 
     private void CompleteCurrentLine()
     {
@@ -203,10 +193,8 @@ public class MedievalIntroDialogue : MonoBehaviour
 
     private void EndDialogue()
     {
-        if (!dialogueActive || endingStarted)
+        if (!dialogueActive)
             return;
-
-        endingStarted = true;
 
         if (typingCoroutine != null)
             StopCoroutine(typingCoroutine);
@@ -221,97 +209,77 @@ public class MedievalIntroDialogue : MonoBehaviour
 
         Debug.Log("FAIRY DIALOGUE FINISHED!");
 
-        curseCoroutine = StartCoroutine(
-            CheckPharaohCurse()
-        );
+        StartCoroutine(ShowCurseAndStartBattle());
     }
 
-    // PHARAOH CURSE CHECK
+    // PHARAOH CURSE SEQUENCE
 
-    private IEnumerator CheckPharaohCurse()
+    private IEnumerator ShowCurseAndStartBattle()
     {
-        GameProgressManager progress =
-            GameProgressManager.Instance;
+        Debug.Log("PHARAOH CURSE SEQUENCE STARTED!");
 
-        if (progress == null)
+        // Always show the curse.
+
+        if (pharaohCursePopup != null)
         {
-            Debug.LogError("GameProgressManager missing!");
-
-            StartBattle();
-            yield break;
-        }
-
-        // No curse - start battle normally.
-
-        if (!progress.HasPharaohCurse)
-        {
-            Debug.Log("NO PHARAOH CURSE!");
-
-            StartBattle();
-            yield break;
-        }
-
-        // Activate curse only once.
-
-        if (!progress.ActivatePharaohCurse())
-        {
-            Debug.Log("PHARAOH CURSE ALREADY ACTIVATED!");
-
-            StartBattle();
-            yield break;
-        }
-
-        Debug.Log("PHARAOH CURSE DETECTED!");
-
-        // Show the actual UI GameObject.
-
-        if (pharaohCursePanel != null)
-        {
-            pharaohCursePanel.SetActive(true);
+            pharaohCursePopup.SetActive(true);
+            pharaohCursePopup.transform.SetAsLastSibling();
         }
         else
         {
-            Debug.LogError("Pharaoh Curse Panel is missing!");
+            Debug.LogError(
+                "PHARAOH CURSE POPUP IS NOT ASSIGNED!"
+            );
         }
 
-        // Wait even when Time.timeScale is zero.
-
-        yield return new WaitForSecondsRealtime(
-            cursePopupDuration
+        float duration = Mathf.Max(0f, popupDuration);
+        float delay = Mathf.Clamp(
+            damageDelay, 0f, duration
         );
 
-        // Hide popup.
+        // Give the player time to see the popup.
 
-        if (pharaohCursePanel != null)
-            pharaohCursePanel.SetActive(false);
+        yield return new WaitForSecondsRealtime(delay);
 
-        // Start battle.
+        // Always deduct 30 HP.
 
-        StartBattle();
-
-        // Apply exactly 30 damage.
+        if (knightHealth == null)
+            knightHealth = FindFirstObjectByType<KnightHealth>();
 
         if (knightHealth != null)
         {
             knightHealth.TakeDamage(curseDamage);
 
             Debug.Log(
-                "PHARAOH CURSE: -" +
+                "PHARAOH CURSE! -" +
                 curseDamage + " HP!"
             );
         }
         else
         {
-            Debug.LogError("KnightHealth missing!");
+            Debug.LogError(
+                "KNIGHT HEALTH NOT FOUND!"
+            );
         }
 
-        curseCoroutine = null;
-    }
+        // Keep popup visible.
 
-    // START BATTLE
+        yield return new WaitForSecondsRealtime(
+            Mathf.Max(0f, duration - delay)
+        );
 
-    private void StartBattle()
-    {
+        if (pharaohCursePopup != null)
+            pharaohCursePopup.SetActive(false);
+
+        Debug.Log("PHARAOH CURSE POPUP HIDDEN!");
+
+        // Do not start battle if the curse killed the player.
+
+        if (knightHealth != null && knightHealth.IsDead)
+            yield break;
+
+        // Start battle.
+
         if (levelManager != null)
         {
             levelManager.StartLevel();
@@ -320,7 +288,7 @@ public class MedievalIntroDialogue : MonoBehaviour
         }
         else
         {
-            Debug.LogError("Level Manager missing!");
+            Debug.LogError("LEVEL MANAGER MISSING!");
         }
     }
 

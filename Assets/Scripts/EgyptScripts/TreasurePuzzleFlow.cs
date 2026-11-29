@@ -2,6 +2,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 using TMPro;
 
 #if ENABLE_INPUT_SYSTEM
@@ -45,8 +46,14 @@ public class TreasurePuzzleFlow : MonoBehaviour
     [Header("Victory")]
     [SerializeField] private GameObject victoryPanel;
 
-    private bool resultResolved;
-    private bool sequenceRunning;
+    [Header("Next Level")]
+    [SerializeField] private string nextSceneName = "VikingLevel";
+
+    [Header("Runtime")]
+    [SerializeField] private bool resultResolved;
+    [SerializeField] private bool sequenceRunning;
+
+    private bool failureAlreadyRegistered;
 
     // =====================================
     // INITIALIZATION
@@ -80,6 +87,57 @@ public class TreasurePuzzleFlow : MonoBehaviour
     }
 
     // =====================================
+    // REGISTER PUZZLE FAILURE
+    // =====================================
+
+    private void RegisterPuzzleFailure()
+    {
+        if (failureAlreadyRegistered)
+            return;
+
+        GameProgressManager progress =
+            GameProgressManager.Instance;
+
+        if (progress == null)
+        {
+            progress =
+                FindFirstObjectByType<GameProgressManager>();
+        }
+
+        if (progress == null)
+        {
+            Debug.LogError(
+                "PUZZLE FAILURE: GameProgressManager NOT FOUND!"
+            );
+
+            return;
+        }
+
+        // SAVE PUZZLE FAILURE.
+        // This also registers the first failed attempt
+        // and awards Pharaoh Curse when appropriate.
+
+        progress.MarkTreasurePuzzleFailed();
+
+        failureAlreadyRegistered = true;
+
+        Debug.Log("==============================");
+        Debug.Log("PUZZLE FAILURE REGISTERED!");
+
+        Debug.Log(
+            "TREASURE PUZZLE FAILED: " +
+            progress.TreasurePuzzleFailed
+        );
+
+        Debug.Log(
+            "PHARAOH CURSE: " +
+            progress.HasPharaohCurse
+        );
+
+        Debug.Log("==============================");
+    }
+
+    // =====================================
     // PUZZLE FAILURE
     // =====================================
 
@@ -101,34 +159,25 @@ public class TreasurePuzzleFlow : MonoBehaviour
         if (puzzlePanel != null)
             puzzlePanel.SetActive(false);
 
-        // SAVE FAILURE AND PHARAOH CURSE
+        // 1. SAVE FAILURE AND CURSE
 
-        if (GameProgressManager.Instance != null)
-        {
-            GameProgressManager.Instance.MarkTreasurePuzzleFailed();
+        RegisterPuzzleFailure();
 
-            Debug.Log("PHARAOH CURSE SAVED!");
-        }
-        else
-        {
-            Debug.LogError(
-                "GameProgressManager is missing!"
-            );
-        }
-
-        // GROUND SHAKE
+        // 2. GROUND SHAKE
 
         yield return StartCoroutine(ShakeGround());
 
-        // BOTTLE BREAK
+        // 3. BREAK ELIXIR
 
         yield return StartCoroutine(BreakBottle());
 
-        // PHARAOH DIALOGUE
+        // 4. PHARAOH DIALOGUE
 
         if (failureDialoguePanel != null)
         {
             failureDialoguePanel.SetActive(true);
+
+            failureDialoguePanel.transform.SetAsLastSibling();
 
             if (speakerText != null)
                 speakerText.text = "PHARAOH";
@@ -146,11 +195,70 @@ public class TreasurePuzzleFlow : MonoBehaviour
             failureDialoguePanel.SetActive(false);
         }
 
-        FreezeKnight(false);
+        // 5. LOAD NEXT LEVEL
 
-        sequenceRunning = false;
+        Debug.Log(
+            "PHARAOH DIALOGUE FINISHED! LOADING NEXT LEVEL..."
+        );
 
-        Debug.Log("TREASURE FAILURE COMPLETED!");
+        yield return StartCoroutine(LoadNextLevel());
+    }
+
+    // =====================================
+    // LOAD NEXT LEVEL
+    // =====================================
+
+    private IEnumerator LoadNextLevel()
+    {
+        if (string.IsNullOrEmpty(nextSceneName))
+        {
+            Debug.LogError(
+                "NEXT SCENE NAME IS EMPTY!"
+            );
+
+            FreezeKnight(false);
+            sequenceRunning = false;
+
+            yield break;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(nextSceneName))
+        {
+            Debug.LogError(
+                "CANNOT LOAD SCENE: " + nextSceneName +
+                ". Check Build Profiles!"
+            );
+
+            FreezeKnight(false);
+            sequenceRunning = false;
+
+            yield break;
+        }
+
+        // Make sure progress is saved before transition.
+
+        if (GameProgressManager.Instance != null)
+        {
+            Debug.Log(
+                "SAVED PHARAOH CURSE: " +
+                GameProgressManager.Instance.HasPharaohCurse
+            );
+
+            Debug.Log(
+                "SAVED PUZZLE FAILURE: " +
+                GameProgressManager.Instance.TreasurePuzzleFailed
+            );
+        }
+
+        Time.timeScale = 1f;
+
+        Debug.Log(
+            "LOADING SCENE: " + nextSceneName
+        );
+
+        yield return null;
+
+        SceneManager.LoadScene(nextSceneName);
     }
 
     // =====================================
@@ -287,13 +395,16 @@ public class TreasurePuzzleFlow : MonoBehaviour
 
         // SAVE SUCCESSFUL PUZZLE
 
-        if (GameProgressManager.Instance != null)
+        GameProgressManager progress =
+            GameProgressManager.Instance;
+
+        if (progress != null)
         {
-            GameProgressManager.Instance.MarkTreasurePuzzleCompleted();
+            progress.MarkTreasurePuzzleCompleted();
 
-            GameProgressManager.Instance.MarkPharaohQuestCompleted();
+            progress.MarkPharaohQuestCompleted();
 
-            GameProgressManager.Instance.MarkEgyptLevelCompleted();
+            progress.MarkEgyptLevelCompleted();
 
             Debug.Log("EGYPT PROGRESS SAVED!");
             Debug.Log("ELIXIR COLLECTED!");

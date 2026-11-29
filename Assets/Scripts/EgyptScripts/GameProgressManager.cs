@@ -82,6 +82,10 @@ public class GameProgressManager : MonoBehaviour
 
     public bool PharaohCurseActivated { get; private set; }
 
+    public bool PharaohCurseActive => PharaohCurse;
+
+    public bool HasPharaohCurse => PharaohCurse;
+
     // ======================================
     // VIKINGS PROGRESS
     // ======================================
@@ -109,7 +113,7 @@ public class GameProgressManager : MonoBehaviour
         CurrentArmorOwner == VikingArmorOwner.Boss;
 
     // ======================================
-    // ARTIFACT / PROGRESS CHECKS
+    // ARTIFACT CHECKS
     // ======================================
 
     [Header("Artifact Checks")]
@@ -119,9 +123,6 @@ public class GameProgressManager : MonoBehaviour
 
     public bool HasReviveArtifact =>
         EgyptChoice == EgyptArtifactChoice.EyeOfHorus;
-
-    public bool HasPharaohCurse =>
-        PharaohCurse;
 
     public bool HasVikingArmor =>
         PlayerHasArmor;
@@ -193,6 +194,12 @@ public class GameProgressManager : MonoBehaviour
         LoadProgress();
 
         Debug.Log("BUTTERFLY EFFECT SYSTEM READY!");
+    }
+
+    private void OnDestroy()
+    {
+        if (Instance == this)
+            Instance = null;
     }
 
     // ======================================
@@ -294,14 +301,32 @@ public class GameProgressManager : MonoBehaviour
 
         SerumCollected = false;
 
+        // Record the first failed attempt.
         if (!FirstPuzzleAttemptRecorded)
         {
-            RegisterFirstPuzzleAttempt(false);
+            FirstPuzzleAttemptRecorded = true;
+
+            FirstPuzzleAttemptSolved = false;
+        }
+
+        // Failed first attempt gives Pharaoh Curse.
+        if (!FirstPuzzleAttemptSolved)
+        {
+            PharaohCurse = true;
+
+            Debug.Log("PHARAOH CURSE RECEIVED!");
         }
 
         SaveProgress();
 
+        Debug.Log("================================");
         Debug.Log("TREASURE PUZZLE FAILED!");
+        Debug.Log("FIRST ATTEMPT RECORDED: " +
+            FirstPuzzleAttemptRecorded);
+        Debug.Log("FIRST ATTEMPT SOLVED: " +
+            FirstPuzzleAttemptSolved);
+        Debug.Log("PHARAOH CURSE: " + PharaohCurse);
+        Debug.Log("================================");
     }
 
     // ======================================
@@ -318,6 +343,7 @@ public class GameProgressManager : MonoBehaviour
 
         SerumCollected = true;
 
+        // Only the first attempt is recorded.
         if (!FirstPuzzleAttemptRecorded)
         {
             RegisterFirstPuzzleAttempt(true);
@@ -347,12 +373,9 @@ public class GameProgressManager : MonoBehaviour
 
     public void RegisterFirstPuzzleAttempt(bool solved)
     {
-        // Record only the FIRST attempt.
-
         if (FirstPuzzleAttemptRecorded)
         {
             Debug.Log("First puzzle attempt already recorded!");
-
             return;
         }
 
@@ -385,14 +408,12 @@ public class GameProgressManager : MonoBehaviour
         if (!PharaohCurse)
         {
             Debug.Log("Player does not have Pharaoh Curse!");
-
             return false;
         }
 
         if (PharaohCurseActivated)
         {
             Debug.Log("Pharaoh Curse already activated!");
-
             return false;
         }
 
@@ -505,9 +526,7 @@ public class GameProgressManager : MonoBehaviour
 
     private void SaveProgress()
     {
-        // ----------------------------------
         // EGYPT
-        // ----------------------------------
 
         PlayerPrefs.SetInt(
             QuestKey,
@@ -556,9 +575,7 @@ public class GameProgressManager : MonoBehaviour
             SerumCollected ? 1 : 0
         );
 
-        // ----------------------------------
-        // PUZZLE AND PHARAOH CURSE
-        // ----------------------------------
+        // PHARAOH CURSE
 
         PlayerPrefs.SetInt(
             PuzzleRecordedKey,
@@ -576,13 +593,16 @@ public class GameProgressManager : MonoBehaviour
         );
 
         PlayerPrefs.SetInt(
+            "PharaohCurseActive",
+            PharaohCurse ? 1 : 0
+        );
+
+        PlayerPrefs.SetInt(
             CurseActivatedKey,
             PharaohCurseActivated ? 1 : 0
         );
 
-        // ----------------------------------
         // VIKINGS
-        // ----------------------------------
 
         PlayerPrefs.SetInt(
             VillageKey,
@@ -613,9 +633,7 @@ public class GameProgressManager : MonoBehaviour
 
     private void LoadProgress()
     {
-        // ----------------------------------
         // EGYPT
-        // ----------------------------------
 
         PharaohQuestCompleted =
             PlayerPrefs.GetInt(QuestKey, 0) == 1;
@@ -644,9 +662,7 @@ public class GameProgressManager : MonoBehaviour
         EgyptLevelCompleted =
             PlayerPrefs.GetInt(EgyptCompletedKey, 0) == 1;
 
-        // ----------------------------------
-        // PUZZLE AND PHARAOH CURSE
-        // ----------------------------------
+        // PHARAOH CURSE
 
         FirstPuzzleAttemptRecorded =
             PlayerPrefs.GetInt(PuzzleRecordedKey, 0) == 1;
@@ -655,14 +671,15 @@ public class GameProgressManager : MonoBehaviour
             PlayerPrefs.GetInt(PuzzleSolvedKey, 0) == 1;
 
         PharaohCurse =
-            PlayerPrefs.GetInt(CurseKey, 0) == 1;
+            PlayerPrefs.GetInt(
+                CurseKey,
+                PlayerPrefs.GetInt("PharaohCurseActive", 0)
+            ) == 1;
 
         PharaohCurseActivated =
             PlayerPrefs.GetInt(CurseActivatedKey, 0) == 1;
 
-        // ----------------------------------
         // VIKINGS
-        // ----------------------------------
 
         CurrentVillageResult = (VillageResult)
             PlayerPrefs.GetInt(VillageKey, 0);
@@ -677,17 +694,28 @@ public class GameProgressManager : MonoBehaviour
             PlayerPrefs.GetInt(SecondWonKey, 0) == 1;
 
         Debug.Log("BUTTERFLY EFFECT DATA LOADED!");
+
+        Debug.Log("PHARAOH CURSE LOADED: " + PharaohCurse);
+
+        Debug.Log(
+            "PHARAOH CURSE ALREADY ACTIVATED: " +
+            PharaohCurseActivated
+        );
+
+        Debug.Log(
+            "FIRST PUZZLE ATTEMPT SOLVED: " +
+            FirstPuzzleAttemptSolved
+        );
     }
 
     // ======================================
     // RESET ALL PROGRESS
     // ======================================
 
+    [ContextMenu("RESET ALL GAME PROGRESS")]
     public void ResetProgress()
     {
-        // ----------------------------------
         // EGYPT
-        // ----------------------------------
 
         PharaohQuestCompleted = false;
 
@@ -705,9 +733,7 @@ public class GameProgressManager : MonoBehaviour
 
         EgyptLevelCompleted = false;
 
-        // ----------------------------------
         // PHARAOH CURSE
-        // ----------------------------------
 
         FirstPuzzleAttemptRecorded = false;
 
@@ -717,9 +743,7 @@ public class GameProgressManager : MonoBehaviour
 
         PharaohCurseActivated = false;
 
-        // ----------------------------------
         // VIKINGS
-        // ----------------------------------
 
         CurrentVillageResult = VillageResult.NotPlayed;
 

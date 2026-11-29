@@ -12,16 +12,15 @@ public class ThirdLevelProgressEffects : MonoBehaviour
     [Header("Viking Armor Bonus")]
     [SerializeField] private int armorHealthBonus = 50;
 
-    [Header("Pharaoh Curse")]
-    [SerializeField] private int curseDamage = 30;
-
     [Header("Runtime")]
     [SerializeField] private bool effectsApplied;
 
+    // =====================================
+    // INITIALIZATION
+    // =====================================
+
     private void Start()
     {
-        // Find missing references automatically.
-
         if (knightHealth == null)
             knightHealth = FindFirstObjectByType<KnightHealth>();
 
@@ -29,7 +28,8 @@ public class ThirdLevelProgressEffects : MonoBehaviour
             boss = FindFirstObjectByType<DarkSorcererAI>();
 
         if (levelManager == null)
-            levelManager = FindFirstObjectByType<MedievalLevelManager>();
+            levelManager =
+                FindFirstObjectByType<MedievalLevelManager>();
 
         if (levelManager == null)
         {
@@ -44,12 +44,14 @@ public class ThirdLevelProgressEffects : MonoBehaviour
     }
 
     // =====================================
-    // WAIT FOR FAIRY DIALOGUE
+    // WAIT FOR FAIRY DIALOGUE AND CURSE
     // =====================================
 
     private IEnumerator WaitForBattleStart()
     {
-        Debug.Log("WAITING FOR FAIRY DIALOGUE TO FINISH...");
+        Debug.Log(
+            "WAITING FOR FAIRY DIALOGUE AND PHARAOH CURSE..."
+        );
 
         while (!levelManager.LevelStarted &&
                levelManager.IsPlaying)
@@ -64,15 +66,13 @@ public class ThirdLevelProgressEffects : MonoBehaviour
     }
 
     // =====================================
-    // APPLY ALL PROGRESS EFFECTS
+    // APPLY PROGRESS EFFECTS
     // =====================================
 
     public void ApplyProgressEffects()
     {
         if (effectsApplied)
             return;
-
-        effectsApplied = true;
 
         GameProgressManager progress =
             GameProgressManager.Instance;
@@ -86,15 +86,22 @@ public class ThirdLevelProgressEffects : MonoBehaviour
             return;
         }
 
+        effectsApplied = true;
+
         Debug.Log("================================");
         Debug.Log("THIRD LEVEL BUTTERFLY EFFECTS");
         Debug.Log("================================");
 
+        // Viking armor
         ApplyVikingArmor(progress);
 
-        ApplyPharaohCurse(progress);
-
+        // Egyptian artifact information
         ApplyEgyptArtifact(progress);
+
+        // Pharaoh Curse is handled by MedievalIntroDialogue.
+        Debug.Log(
+            "PHARAOH CURSE HANDLED BY INTRO DIALOGUE."
+        );
 
         Debug.Log("ALL PROGRESS EFFECTS APPLIED!");
     }
@@ -107,7 +114,10 @@ public class ThirdLevelProgressEffects : MonoBehaviour
     {
         if (!progress.SecondLevelCompleted)
         {
-            Debug.Log("Viking level has not been completed.");
+            Debug.Log(
+                "Viking level has not been completed."
+            );
+
             return;
         }
 
@@ -117,7 +127,10 @@ public class ThirdLevelProgressEffects : MonoBehaviour
         {
             if (knightHealth == null)
             {
-                Debug.LogError("KnightHealth is missing!");
+                Debug.LogError(
+                    "KnightHealth is missing!"
+                );
+
                 return;
             }
 
@@ -138,7 +151,10 @@ public class ThirdLevelProgressEffects : MonoBehaviour
         {
             if (boss == null)
             {
-                Debug.LogError("DarkSorcererAI is missing!");
+                Debug.LogError(
+                    "DarkSorcererAI is missing!"
+                );
+
                 return;
             }
 
@@ -151,47 +167,10 @@ public class ThirdLevelProgressEffects : MonoBehaviour
         }
         else
         {
-            Debug.Log("No Viking armor awarded.");
-        }
-    }
-
-    // =====================================
-    // PHARAOH CURSE
-    // =====================================
-
-    private void ApplyPharaohCurse(GameProgressManager progress)
-    {
-        if (!progress.HasPharaohCurse)
-        {
-            Debug.Log("NO PHARAOH CURSE!");
-            return;
-        }
-
-        if (knightHealth == null)
-        {
-            Debug.LogError(
-                "Cannot apply Pharaoh Curse: KnightHealth missing!"
+            Debug.Log(
+                "No Viking armor awarded."
             );
-
-            return;
         }
-
-        // Activate only once throughout the game.
-
-        bool activated = progress.ActivatePharaohCurse();
-
-        if (!activated)
-        {
-            Debug.Log("Pharaoh Curse was already activated.");
-            return;
-        }
-
-        knightHealth.TakeDamage(curseDamage);
-
-        Debug.Log(
-            "PHARAOH CURSE ACTIVATED! -" +
-            curseDamage + " HP!"
-        );
     }
 
     // =====================================
@@ -205,7 +184,7 @@ public class ThirdLevelProgressEffects : MonoBehaviour
             case EgyptArtifactChoice.SunAmuletOfRa:
 
                 Debug.Log(
-                    "SUN AMULET OF RA: Damage bonus is handled by KnightController."
+                    "SUN AMULET OF RA SELECTED!"
                 );
 
                 break;
@@ -213,14 +192,16 @@ public class ThirdLevelProgressEffects : MonoBehaviour
             case EgyptArtifactChoice.EyeOfHorus:
 
                 Debug.Log(
-                    "EYE OF HORUS: Artifact bonus is handled by KnightController."
+                    "EYE OF HORUS SELECTED!"
                 );
 
                 break;
 
             default:
 
-                Debug.Log("No Egyptian artifact selected.");
+                Debug.Log(
+                    "No Egyptian artifact selected."
+                );
 
                 break;
         }

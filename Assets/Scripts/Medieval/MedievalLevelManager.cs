@@ -27,6 +27,9 @@ public class MedievalLevelManager : MonoBehaviour
     [Header("Scene Settings")]
     [SerializeField] private string nextSceneName = "";
 
+    [SerializeField] private string homeSceneName = "MainMenu";
+    [SerializeField] private string egyptSceneName = "EgyptLevel";
+
     [Header("Popup Animation")]
     [SerializeField] private float popupDuration = 0.4f;
     [SerializeField] private float startScale = 0.7f;
@@ -47,11 +50,12 @@ public class MedievalLevelManager : MonoBehaviour
     public bool IsPlaying => currentState == LevelState.Playing;
     public bool LevelStarted => levelStarted;
 
+    // =====================================
     // INITIALIZATION
+    // =====================================
 
     private void Awake()
     {
-        // Do NOT freeze time here.
         Time.timeScale = 1f;
 
         gamePaused = false;
@@ -66,7 +70,6 @@ public class MedievalLevelManager : MonoBehaviour
         if (gameOverPanel != null)
             gameOverPanel.SetActive(false);
 
-        // Disable all gameplay scripts.
         originalStates.Clear();
 
         if (gameplayScripts != null)
@@ -83,7 +86,6 @@ public class MedievalLevelManager : MonoBehaviour
             }
         }
 
-        // Disable player.
         if (playerMovement != null)
         {
             if (!originalStates.ContainsKey(playerMovement))
@@ -95,7 +97,6 @@ public class MedievalLevelManager : MonoBehaviour
             playerMovement.enabled = false;
         }
 
-        // Disable boss.
         if (boss != null)
         {
             if (!originalStates.ContainsKey(boss))
@@ -107,7 +108,9 @@ public class MedievalLevelManager : MonoBehaviour
         Debug.Log("MEDIEVAL LEVEL: Waiting for dialogue!");
     }
 
+    // =====================================
     // BEGIN INTRO
+    // =====================================
 
     public void BeginIntro()
     {
@@ -124,7 +127,9 @@ public class MedievalLevelManager : MonoBehaviour
         Debug.Log("INTRO STARTED - GAME FROZEN!");
     }
 
-    // START GAME AFTER DIALOGUE
+    // =====================================
+    // START LEVEL
+    // =====================================
 
     public void StartLevel()
     {
@@ -134,11 +139,9 @@ public class MedievalLevelManager : MonoBehaviour
         levelStarted = true;
         introStarted = false;
 
-        // Start gameplay immediately.
         Time.timeScale = 1f;
         gamePaused = false;
 
-        // Restore gameplay scripts.
         foreach (KeyValuePair<MonoBehaviour, bool> entry
             in originalStates)
         {
@@ -146,18 +149,18 @@ public class MedievalLevelManager : MonoBehaviour
                 entry.Key.enabled = entry.Value;
         }
 
-        // Enable player.
         if (playerMovement != null)
             playerMovement.enabled = true;
 
-        // Enable boss.
         if (boss != null)
             boss.enabled = true;
 
         Debug.Log("MEDIEVAL BATTLE STARTED!");
     }
 
+    // =====================================
     // GAME OVER
+    // =====================================
 
     public void GameOver()
     {
@@ -167,7 +170,9 @@ public class MedievalLevelManager : MonoBehaviour
         EndLevel(LevelState.GameOver);
     }
 
+    // =====================================
     // VICTORY
+    // =====================================
 
     public void Victory()
     {
@@ -177,7 +182,9 @@ public class MedievalLevelManager : MonoBehaviour
         EndLevel(LevelState.Victory);
     }
 
+    // =====================================
     // END LEVEL
+    // =====================================
 
     private void EndLevel(LevelState result)
     {
@@ -220,7 +227,9 @@ public class MedievalLevelManager : MonoBehaviour
         }
     }
 
+    // =====================================
     // POPUP ANIMATION
+    // =====================================
 
     private IEnumerator ShowPopup(GameObject panel)
     {
@@ -293,40 +302,86 @@ public class MedievalLevelManager : MonoBehaviour
         group.alpha = 1f;
     }
 
-    // RETRY
+    // =====================================
+    // BUTTON 1 - HOME / MAIN MENU
+    // =====================================
+
+    public void GoToMainMenu()
+    {
+        LoadSceneByName(homeSceneName);
+    }
+
+    // =====================================
+    // BUTTON 2 - EGYPT LEVEL
+    // =====================================
+
+    public void GoToEgyptLevel()
+    {
+        LoadSceneByName(egyptSceneName);
+    }
+
+    // =====================================
+    // BUTTON 3 - RETRY CURRENT LEVEL
+    // =====================================
 
     public void RetryLevel()
     {
         Time.timeScale = 1f;
         gamePaused = false;
 
-        SceneManager.LoadScene(
-            SceneManager.GetActiveScene().name
-        );
+        string currentScene =
+            SceneManager.GetActiveScene().name;
+
+        Debug.Log("RESTARTING LEVEL: " + currentScene);
+
+        SceneManager.LoadScene(currentScene);
     }
 
-    // CONTINUE
+    // =====================================
+    // CONTINUE TO NEXT LEVEL
+    // =====================================
 
     public void ContinueToNextLevel()
     {
         if (currentState != LevelState.Victory)
             return;
 
-        if (string.IsNullOrEmpty(nextSceneName))
+        LoadSceneByName(nextSceneName);
+    }
+
+    // =====================================
+    // GENERAL SCENE LOADER
+    // =====================================
+
+    private void LoadSceneByName(string sceneName)
+    {
+        if (string.IsNullOrEmpty(sceneName))
+        {
+            Debug.LogError("SCENE NAME IS EMPTY!");
+            return;
+        }
+
+        if (!Application.CanStreamedLevelBeLoaded(sceneName))
         {
             Debug.LogError(
-                "Next Scene Name is empty!"
+                "SCENE NOT FOUND IN BUILD PROFILES: " +
+                sceneName
             );
+
             return;
         }
 
         Time.timeScale = 1f;
         gamePaused = false;
 
-        SceneManager.LoadScene(nextSceneName);
+        Debug.Log("LOADING SCENE: " + sceneName);
+
+        SceneManager.LoadScene(sceneName);
     }
 
+    // =====================================
     // TESTING
+    // =====================================
 
     [ContextMenu("TEST - Victory")]
     private void TestVictory()
@@ -342,7 +397,9 @@ public class MedievalLevelManager : MonoBehaviour
             GameOver();
     }
 
+    // =====================================
     // CLEANUP
+    // =====================================
 
     private void OnDestroy()
     {
