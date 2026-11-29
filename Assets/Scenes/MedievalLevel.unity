@@ -1980,6 +1980,11 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.4, y: 6.5}
   m_EdgeRadius: 0
+--- !u!1 &699661342 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 3743133511919031794, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+  m_PrefabInstance: {fileID: 823379737}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &740925107 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
@@ -2158,7 +2163,13 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 3743133511919031794, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 949536562}
+    - targetCorrespondingSourceObject: {fileID: 3743133511919031794, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 949536563}
   m_SourcePrefab: {fileID: 100100000, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
 --- !u!4 &823379738 stripped
 Transform:
@@ -2175,7 +2186,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3569882820953544322, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
   m_PrefabInstance: {fileID: 823379737}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 699661342}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 988191236b200644fb96d8e2a0d94c0b, type: 3}
@@ -2298,12 +2309,52 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1450567862378707605, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
   m_PrefabInstance: {fileID: 823379737}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 699661342}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5e0b473268279474c998bdeb489038a5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::KnightController
+--- !u!114 &949536562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699661342}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c64ce453003e9b2418f76645c71c3723, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PharaohAppearance
+  pharaohPrefab: {fileID: 7273133141584696512, guid: 50c0e0bc434c0d942b9c8f7f9ee8450e, type: 3}
+  playerHealth: {fileID: 949536563}
+  damageAmount: 35
+  visibleDuration: 1
+  spawnOffset: {x: 0, y: 1.2, z: 0}
+--- !u!114 &949536563
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699661342}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fd511fc603f00364c8143a870f45ae28, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  maxHealth: 100
+  currentHealth: 0
+  healthFill: {fileID: 0}
+  healthText: {fileID: 0}
+  damageColor: {r: 1, g: 0.15, b: 0.15, a: 1}
+  flashDuration: 0.12
+  reviveHealth: 50
+  reviveGlow: {fileID: 0}
+  reviveDuration: 1.2
+  invisibleDuration: 0.45
+  levelManager: {fileID: 0}
 --- !u!1 &1006076028
 GameObject:
   m_ObjectHideFlags: 0

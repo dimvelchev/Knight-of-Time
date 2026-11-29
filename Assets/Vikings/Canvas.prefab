@@ -780,9 +780,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5976029503975125201, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5976029503975125201, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6127760218569758173, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
       propertyPath: m_Name
       value: PauseMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 6127760218569758173, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6491432026049891796, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6491432026049891796, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6491432026049891796, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7251821517900801850, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7251821517900801850, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7694010387128423202, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7694010387128423202, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7694010387128423202, guid: b6678dcf5f0369f418f04c70eeb2484d, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
