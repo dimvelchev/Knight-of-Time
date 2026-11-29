@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 [RequireComponent(typeof(Animator))]
@@ -15,12 +16,31 @@ public class ArcherController : MonoBehaviour
     [SerializeField] private ArrowProjectile arrowPrefab;
     [SerializeField] private Transform arrowSpawnPoint;
 
+    [Header("Shoot Sound")]
+    [SerializeField] private AudioClip rangedAttackSound;
+    [Range(0f, 1f)]
+    [SerializeField] private float rangedAttackVolume = 0.3f;
+
     private Animator animator;
+    private AudioSource audioSource;
     private float timer;
+
+    private void Awake()
+    {
+        animator = GetComponent<Animator>();
+
+        audioSource = GetComponent<AudioSource>();
+
+        if (audioSource == null)
+            audioSource = gameObject.AddComponent<AudioSource>();
+
+        audioSource.playOnAwake = false;
+        audioSource.loop = false;
+        audioSource.spatialBlend = 0f;
+    }
 
     private void Start()
     {
-        animator = GetComponent<Animator>();
         timer = -initialDelay;
     }
 
@@ -77,6 +97,15 @@ public class ArcherController : MonoBehaviour
         );
 
         arrow.LaunchAt(player);
+
+        // Play shooting sound
+        if (rangedAttackSound != null)
+        {
+            audioSource.PlayOneShot(
+                rangedAttackSound,
+                rangedAttackVolume
+            );
+        }
     }
 
     private void OnDrawGizmosSelected()

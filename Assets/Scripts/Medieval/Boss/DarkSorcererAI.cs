@@ -51,6 +51,13 @@ public class DarkSorcererAI : MonoBehaviour
     public float castDelay = 0.3f;
     public float castDuration = 1f;
 
+    [Header("Boss Audio")]
+    [SerializeField] private AudioSource attackAudioSource;
+    [SerializeField] private AudioClip magicShotSound;
+
+    [Range(0f, 1f)]
+    [SerializeField] private float magicShotVolume = 1f;
+
     [Header("Summoning - Phase 3")]
     public GameObject blackKnightPrefab;
     public Transform[] summonPoints;
@@ -105,6 +112,18 @@ public class DarkSorcererAI : MonoBehaviour
         body = GetComponent<Rigidbody2D>();
 
         originalSpriteColor = spriteRenderer.color;
+
+        if (attackAudioSource == null)
+        {
+            attackAudioSource = GetComponent<AudioSource>();
+        }
+
+        if (attackAudioSource == null)
+        {
+            attackAudioSource = gameObject.AddComponent<AudioSource>();
+            attackAudioSource.playOnAwake = false;
+            attackAudioSource.loop = false;
+        }
 
         maxHealth = Mathf.Max(1, maxHealth);
         currentHealth = maxHealth;
@@ -409,6 +428,16 @@ public class DarkSorcererAI : MonoBehaviour
                     player,
                     damageMethod
                 );
+
+                // BOSS SHOOT SOUND
+                if (attackAudioSource != null &&
+                    magicShotSound != null)
+                {
+                    attackAudioSource.PlayOneShot(
+                        magicShotSound,
+                        magicShotVolume
+                    );
+                }
             }
             else
             {

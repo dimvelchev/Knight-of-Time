@@ -23,6 +23,13 @@ public class EgyptDoorController : MonoBehaviour
             return;
 
         isOpen = true;
+
+        // Play door opening sound
+        if (EgyptSoundManager.Instance != null)
+        {
+            EgyptSoundManager.Instance.PlayDoorOpen();
+        }
+
         StartCoroutine(OpenAnimation());
     }
 

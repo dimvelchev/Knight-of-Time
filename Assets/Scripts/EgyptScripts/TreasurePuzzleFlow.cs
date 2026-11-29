@@ -417,6 +417,13 @@ public class TreasurePuzzleFlow : MonoBehaviour
             );
         }
 
+        // PLAY ITEM GAIN SOUND
+
+        if (EgyptSoundManager.Instance != null)
+        {
+            EgyptSoundManager.Instance.PlayItemGain();
+        }
+
         Debug.Log("PUZZLE SOLVED - OPENING DOOR!");
 
         // OPEN TREASURE DOOR
