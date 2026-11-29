@@ -640,53 +640,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &373209175
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 373209177}
-  - component: {fileID: 373209176}
-  m_Layer: 0
-  m_Name: ThirdLevelArmorBonus
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &373209176
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 373209175}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b2efdbf7db58cff4b89ffb103f6fe6db, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ThirdLevelArmorBonus
-  playerHealth: {fileID: 823379740}
-  bossHealthObject: {fileID: 1119274491}
-  bonusHealth: 30
---- !u!4 &373209177
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 373209175}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 932.57983, y: 571.7045, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &379038795
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1985,6 +1938,81 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 3743133511919031794, guid: 0ffbb60284ed9d948b737602d8da17ae, type: 3}
   m_PrefabInstance: {fileID: 823379737}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &724031292
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 724031293}
+  - component: {fileID: 724031295}
+  - component: {fileID: 724031294}
+  m_Layer: 5
+  m_Name: Pharaoh curse
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &724031293
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724031292}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1983930092}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 958.00964, y: 226.52454}
+  m_SizeDelta: {x: 1209.5562, y: 491.1055}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &724031294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724031292}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 0b78187259eadb44687deb2afe5fe983, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 1
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &724031295
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 724031292}
+  m_CullTransparentMesh: 1
 --- !u!1 &740925107 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 100, guid: 3307ba4e92284328bb71c184093e8dc3, type: 3}
@@ -2559,6 +2587,7 @@ GameObject:
   - component: {fileID: 1119274496}
   - component: {fileID: 1119274499}
   - component: {fileID: 1119274498}
+  - component: {fileID: 1119274500}
   m_Layer: 8
   m_Name: DarkSorcerer
   m_TagString: Untagged
@@ -2834,6 +2863,43 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   itemsLabel: {fileID: 0}
+--- !u!70 &1119274500
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1119274491}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.033816516, y: 0.33091727}
+  m_Size: {x: 0.25603586, y: 0.5265683}
+  m_Direction: 0
 --- !u!1 &1174526841
 GameObject:
   m_ObjectHideFlags: 0
@@ -4323,6 +4389,10 @@ MonoBehaviour:
   speakerName: {fileID: 1665243517}
   dialogueText: {fileID: 1601931735}
   levelManager: {fileID: 1839172422}
+  pharaohCursePanel: {fileID: 724031292}
+  knightHealth: {fileID: 823379740}
+  curseDamage: 30
+  cursePopupDuration: 3
   typingSpeed: 0.035
   fairyName: FAIRY
   dialogueLines:
@@ -4542,6 +4612,57 @@ Transform:
   m_Children: []
   m_Father: {fileID: 881209522}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1983930090
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1983930092}
+  - component: {fileID: 1983930091}
+  m_Layer: 0
+  m_Name: ThirdLevelProgressEffects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1983930091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983930090}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89bbde67af9a65140bba277b7f16729a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ThirdLevelProgressEffects
+  knightHealth: {fileID: 823379740}
+  boss: {fileID: 1119274495}
+  levelManager: {fileID: 1839172422}
+  armorHealthBonus: 30
+  curseDamage: 30
+  effectsApplied: 0
+--- !u!4 &1983930092
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1983930090}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.99037, y: -0.52455, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 724031293}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1999976484 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 203, guid: 5523721a815f481e8188b80a713fc33d, type: 3}
@@ -4649,4 +4770,4 @@ SceneRoots:
   - {fileID: 823379737}
   - {fileID: 1839172420}
   - {fileID: 1537142060}
-  - {fileID: 373209177}
+  - {fileID: 1983930092}
