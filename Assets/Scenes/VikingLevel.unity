@@ -3302,7 +3302,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9027065879068103713, guid: 46d697ada7de62e4db514f4d006226ee, type: 3}
       propertyPath: durationSeconds
-      value: 10
+      value: 20
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3417,7 +3417,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4627573342171301630, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
       propertyPath: firstSpawnDelay
-      value: 0.7
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 4627573342171301630, guid: 6ecfb9406003e63489a3c0cb3649f667, type: 3}
       propertyPath: difficultyDuration
