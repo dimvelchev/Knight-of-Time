@@ -8,6 +8,18 @@ Knight of Time is a story-driven adventure game inspired by **The Butterfly Effe
 
 The player takes control of a knight who travels through different historical eras. Decisions and actions made in the past influence the challenges and events of the future.
 
+
+## Screenshots
+
+| Main Menu | Ancient Egypt |
+|---|---|
+| ![Main Menu](screenshots/GitHubPhoto0.png) | ![Ancient Egypt](screenshots/GitHubPhoto1.png) |
+
+| Viking Village | Final Boss Battle |
+|---|---|
+| ![Viking Village](screenshots/GitHubPhoto2.png) | ![Final Boss Battle](screenshots/GitHubPhoto3.png) |
+
+
 ## Game Levels
 
 **Ancient Egypt**  
