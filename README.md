@@ -13,7 +13,7 @@ The player takes control of a knight who travels through different historical er
 
 | Main Menu | Ancient Egypt |
 |---|---|
-| ![Main Menu](screenshots/GitHubPhoto0.png) | ![Ancient Egypt](screenshots/GitHubPhoto1.png) |
+| ![Main Menu](screenshots/GItHubPhoto0.png) | ![Ancient Egypt](screenshots/GItHubPhoto1.png) |
 
 | Viking Village | Final Boss Battle |
 |---|---|
